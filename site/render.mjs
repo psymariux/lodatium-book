@@ -20,6 +20,8 @@ const escAttr = s => esc(s).replace(/"/g, '&quot;');
 const slug = s => s.toLowerCase().replace(/<[^>]+>|`/g, '').replace(/[^\p{L}\p{N}\s_-]/gu, '').trim().replace(/\s+/g, '-');
 
 const CUSTOM_ICONS = {
+  // Outlined lens: the duotone one is a filled disc that reads as a blob at 17px
+  'magnifying-glass': '<svg class="fa solar" aria-hidden="true" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="10.75" cy="10.75" r="7.25" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m16.25 16.25 5 5"/></svg>',
   // Official hexagonal C emblem (crisp monochrome currentColor for nav/tabs, brand-tinted in card badges)
   'c-lang': '<svg class="fa" aria-hidden="true" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M117.5 33.5L68.4 5.1c-2.7-1.6-6.1-1.6-8.8 0L10.5 33.5C7.8 35.1 6.1 38 6.1 41.1v56.8c0 3.1 1.7 6 4.4 7.6l49.1 28.4c2.7 1.6 6.1 1.6 8.8 0l49.1-28.4c2.7-1.6 4.4-4.5 4.4-7.6V41.1c0-3.1-1.7-6-4.4-7.6zM64 103c-18.8 0-34-15.2-34-34s15.2-34 34-34c12.1 0 22.8 6.4 28.8 16l-14.7 8.5C75.2 54.4 70 51 64 51c-9.9 0-18 8.1-18 18s8.1 18 18 18c6.2 0 11.7-3.2 14.9-8l14.7 8.5C87.6 96.9 76.6 103 64 103z"/></svg>',
   // Official hexagonal C++ emblem
@@ -99,7 +101,6 @@ const SOLAR_MAP = {
   vial: 'test-tube-bold-duotone',
   'screwdriver-wrench': 'tuning-square-2-bold-duotone',
   // UI controls & hints
-  'magnifying-glass': 'magnifer-bold-duotone',
   sun: 'sun-2-bold-duotone',
   moon: 'moon-stars-bold-duotone',
   bars: 'hamburger-menu-linear',
@@ -733,7 +734,7 @@ flat.forEach((it, n) => {
   const pageIcon = PAGE_ICON_OVERRIDE[it.f] || fm.icon;
   const page = `<!doctype html><html lang="en" data-root="${up}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)} | Lodatium plugins</title><link rel="icon" href="${up}_/lodatium-mark.svg"><link rel="stylesheet" href="${up}_/theme.css"><script>try{document.documentElement.dataset.theme=localStorage.theme||'dark'}catch{document.documentElement.dataset.theme='dark'}</script></head><body>
 <header><button class="menu" type="button" aria-label="Menu">${icon('bars')}</button><a class="logo" href="${up}index.html"><img src="${up}_/lodatium-logo.svg" alt="Lodatium" height="34"><span class="logo-docs">Docs</span></a><button class="search" type="button">${icon('magnifying-glass')}<span>Search events, calls, guides</span><kbd>Ctrl K</kbd></button>${themeBtn}</header>
-<div class="shell"><nav aria-label="Pages">${N}</nav><main data-kind="${kind}">${cov}<article>${crumb}<h1>${pageIcon && !fm.cover ? brandIcon(pageIcon) : ''}<span>${esc(title)}</span></h1>${fm.description ? `<p class="lead">${esc(fm.description)}</p>` : ''}${html}<footer>${foot}</footer></article></main><aside aria-label="On this page">${outline.length > 1 ? `<div><h2>On this page</h2>${asideLinks}</div>` : ''}</aside></div>
+<div class="shell"><nav aria-label="Pages">${N}</nav><script>try{document.querySelector("nav").scrollTop=JSON.parse(sessionStorage.nav).scroll}catch{}</script><main data-kind="${kind}">${cov}<article>${crumb}<h1>${pageIcon && !fm.cover ? brandIcon(pageIcon) : ''}<span>${esc(title)}</span></h1>${fm.description ? `<p class="lead">${esc(fm.description)}</p>` : ''}${html}<footer>${foot}</footer></article></main><aside aria-label="On this page">${outline.length > 1 ? `<div><h2>On this page</h2>${asideLinks}</div>` : ''}</aside></div>
 <dialog class="finder" aria-label="Search documentation"><div class="finder-head">${icon('magnifying-glass')}<input type="search" placeholder="Try block-break, BlockBreakEvent, or teleport" aria-label="Search"><button class="finder-close" type="button" aria-label="Close search"><kbd>Esc</kbd></button></div><ul></ul><div class="finder-foot"><span><kbd>↑</kbd><kbd>↓</kbd> navigate</span><span><kbd>↵</kbd> open</span><span><kbd>Esc</kbd> close</span></div></dialog>
 <script src="${up}_/theme.js"></script></body></html>`;
 

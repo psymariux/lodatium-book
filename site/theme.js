@@ -5,8 +5,15 @@ const escHtml = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').repl
 const getStore = k => { try { return localStorage.getItem(k); } catch { return null; } };
 const setStore = (k, v) => { try { localStorage.setItem(k, v); } catch { /* ignore */ } };
 
+const calm = matchMedia('(prefers-reduced-motion: reduce)');
+const EASE = 'cubic-bezier(.22,.7,.3,1)';
+// Softens a list that has just been filtered
+const settle = els => {
+  if (!calm.matches) els.forEach(el => el.animate([{ opacity: .3 }, { opacity: 1 }], { duration: 200, easing: 'ease-out' }));
+};
+
 // Solar icons used in dynamically injected filter bars
-const SEARCH_SVG = '<svg class="fa solar" aria-hidden="true" viewBox="0 0 24 24"><circle cx="11.5" cy="11.5" r="9.5" fill="currentColor" opacity=".5"/><path fill="currentColor" d="M20.21 18.8a1 1 0 0 1-1.41 1.41l-2.06-2.06a9.6 9.6 0 0 0 1.41-1.41z"/></svg>';
+const SEARCH_SVG = '<svg class="fa solar" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.75" cy="10.75" r="7.25" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m16.25 16.25 5 5"/></svg>';
 const CLEAR_SVG = '<svg class="fa solar" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor" opacity=".45"/><path fill="currentColor" d="M14.5 9.5a.75.75 0 0 0-1.06 0L12 10.94l-1.44-1.44a.75.75 0 1 0-1.06 1.06L10.94 12l-1.44 1.44a.75.75 0 1 0 1.06 1.06L12 13.06l1.44 1.44a.75.75 0 1 0 1.06-1.06L13.06 12l1.44-1.44a.75.75 0 0 0 0-1.06Z"/></svg>';
 
 // Theme toggle
@@ -324,6 +331,7 @@ if (kind === 'events-index') {
       mode = b.dataset.filter;
       ui.pillBtns.forEach(x => x.setAttribute('aria-pressed', String(x === b)));
       apply();
+      settle([table.tBodies[0]]);
     }));
     $('.filter-reset-btn', emptyRow).addEventListener('click', reset);
   }
@@ -423,6 +431,7 @@ if (kind === 'events-cat') {
       mode = b.dataset.filter;
       ui.pillBtns.forEach(x => x.setAttribute('aria-pressed', String(x === b)));
       apply();
+      settle(entries.filter(el => !el.hidden).slice(0, 12));
     }));
     $('.filter-reset-btn', emptyBox).addEventListener('click', reset);
   }
@@ -544,6 +553,7 @@ if (kind === 'api-page') {
       mode = b.dataset.filter;
       ui.pillBtns.forEach(x => x.setAttribute('aria-pressed', String(x === b)));
       apply();
+      settle(calls.filter(c => !c.hidden).slice(0, 20));
     }));
     $('.filter-reset-btn', emptyBox).addEventListener('click', reset);
 
@@ -584,8 +594,42 @@ if (asideLinks.length) {
   }));
 }
 
-const curNav = $('nav [aria-current]');
-if (curNav) {
-  const navEl = $('nav');
-  if (navEl) navEl.scrollTop = Math.max(0, curNav.offsetTop - navEl.clientHeight / 2 + curNav.offsetHeight / 2);
+// The sidebar stays where it was between pages, and its highlight slides to the new page.
+// An inline script after <nav> has already restored the scroll before the first paint.
+const navEl = $('nav');
+const curNav = $('a[aria-current]', navEl || document);
+if (navEl && curNav) {
+  let last = null;
+  try { last = JSON.parse(sessionStorage.getItem('nav')); } catch { /* ignore */ }
+  const top = curNav.offsetTop - navEl.scrollTop;
+  if (!last) {
+    navEl.scrollTop = Math.max(0, curNav.offsetTop - navEl.clientHeight / 2 + curNav.offsetHeight / 2);
+  } else if (top < 0 || top + curNav.offsetHeight > navEl.clientHeight) {
+    curNav.scrollIntoView({ block: 'nearest' });
+  }
+  if (last && last.top !== curNav.offsetTop && !calm.matches && navEl.clientHeight) {
+    const pill = document.createElement('span');
+    pill.className = 'nav-pill';
+    pill.style.cssText = `top:${curNav.offsetTop}px;left:${curNav.offsetLeft}px;width:${curNav.offsetWidth}px;height:${curNav.offsetHeight}px`;
+    navEl.classList.add('sliding');
+    navEl.append(pill);
+    // A long way off, it only covers the last stretch: a pill crossing the whole menu is noise.
+    const from = Math.max(-240, Math.min(240, last.top - curNav.offsetTop));
+    const done = () => { navEl.classList.remove('sliding'); pill.remove(); };
+    pill.animate([{ transform: `translateY(${from}px)` }, { transform: 'none' }], { duration: 360, easing: EASE }).finished.then(done, done);
+  }
+  addEventListener('pagehide', () => {
+    try { sessionStorage.setItem('nav', JSON.stringify({ scroll: navEl.scrollTop, top: curNav.offsetTop })); } catch { /* ignore */ }
+  });
 }
+
+// In-page links glide when the target is near. Far targets jump, and the target lights up.
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[href^="#"]');
+  const target = a && document.getElementById(decodeURIComponent(a.hash.slice(1)));
+  if (!target || calm.matches) return;
+  if (Math.abs(target.getBoundingClientRect().top) > innerHeight * 3) return;
+  const d = document.documentElement;
+  d.style.scrollBehavior = 'smooth';
+  setTimeout(() => { d.style.scrollBehavior = ''; }, 700);
+});
