@@ -22,7 +22,7 @@ The plugin exports functions. The server calls them.
 4. `handle-event`, `handle-command`, `handle-task` and others: called while the plugin runs.
 5. `on-unload`: save data and clean up. It also runs after a failed `on-load`.
 
-Every callback in the contract must be exported, even the ones you do not use. The example projects have a helper file with empty versions. The Rust SDK does this for you.
+Every callback in the contract must be exported, even the ones you do not use. Who does that depends on the language. The Rust SDK does it for you. The Lua build exports every callback, and skips one you leave out (see [Lua](languages/lua.md)). C, C++, Go, JavaScript and Python need a helper file with an empty version of each callback. Their language pages show it.
 
 ## Metadata
 

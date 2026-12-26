@@ -33,7 +33,6 @@ def find_wasm_tools(explicit: str | None) -> Path:
         explicit,
         os.environ.get("WASM_TOOLS"),
         shutil.which("wasm-tools"),
-        str(Path.home() / ".cache/lodatium-plugin-langs/wasm-tools/wasm-tools"),
     ]
     for c in candidates:
         if c and Path(c).is_file():
@@ -47,7 +46,6 @@ def find_wasi_sdk(explicit: str | None) -> Path:
         os.environ.get("WASI_SDK_PATH"),
         os.environ.get("WASI_SDK"),
         "/opt/wasi-sdk",
-        str(Path.home() / ".cache/lodatium-plugin-langs/wasi-sdk"),
     ]
     for c in candidates:
         if c and (Path(c) / "bin/clang").is_file():
@@ -70,10 +68,6 @@ def ensure_lua_source(cache_dir: Path) -> Path:
     src_dir = cache_dir / f"lua-{LUA_VERSION}" / "src"
     if (src_dir / "lua.h").is_file():
         return src_dir
-    # Reuse pre-downloaded tarball/directory if present in local cache
-    alt = Path.home() / ".cache/lodatium-plugin-langs/lua-builder" / f"lua-{LUA_VERSION}" / "src"
-    if (alt / "lua.h").is_file():
-        return alt
     tar_path = cache_dir / f"lua-{LUA_VERSION}.tar.gz"
     cache_dir.mkdir(parents=True, exist_ok=True)
     print(f"Downloading Lua {LUA_VERSION}...", file=sys.stderr)
@@ -236,9 +230,6 @@ def main() -> None:
     wasi_sdk = find_wasi_sdk(args.wasi_sdk)
 
     env = os.environ.copy()
-    extra_lib = Path.home() / ".cache/lodatium-plugin-langs/lib"
-    if extra_lib.is_dir():
-        env["LD_LIBRARY_PATH"] = f"{extra_lib}:{env.get('LD_LIBRARY_PATH', '')}".rstrip(":")
 
     args.cache_dir.mkdir(parents=True, exist_ok=True)
     rt_so = build_runtime(args.cache_dir, wasi_sdk, env)

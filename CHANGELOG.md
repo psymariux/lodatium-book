@@ -4,6 +4,7 @@ Changes to the book, newest first.
 
 ## 2026-12-26
 
+- Corrections found by writing the same plugin in Rust, Python and Lua: how Lua plugins store data, where the Lua build looks for its tools, Python editor stubs, the Rust toolchain, playing sounds, and what the data folder is called.
 - The book is published at <https://psymariux.github.io/lodatium-book/>, rebuilt on every push.
 - First publication of the Lodatium plugin book: getting started, seven language pages, guides, and the event and call reference.
 - The book describes a plugin API that is not on Lodatium's `master` branch yet.

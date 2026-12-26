@@ -13,7 +13,11 @@ You have two places: your own folder, and persistent data on game objects.
 
 ## Your folder
 
-The folder is `plugins/data/<name>`. A Wasm plugin needs `fs.read.data` or `fs.write.data` in its metadata. Without it the plugin has no files at all. Inside the sandbox the folder is called `data`. `context.get-data-folder` returns its path.
+The folder is `plugins/data/<name>` on the server. A Wasm plugin needs `fs.read.data` or `fs.write.data` in its metadata. Without it the plugin has no files at all, and the server does not create the folder. With one of them, the server creates the folder when the plugin loads.
+
+Inside the sandbox the folder is called `data`. For a Wasm plugin, `context.get-data-folder` returns that name, not the path on the server. Use it as the start of a file path, such as `data/count.txt`, as the examples below do.
+
+Lua plugins have no file access at all. They keep their data in persistent data, as described below.
 
 {% tabs %}
 {% tab title="Rust" icon="rust" %}
@@ -106,6 +110,19 @@ function addKill(player) {
   });
 }
 ```
+{% endtab %}
+
+{% tab title="Lua" icon="lua" %}
+A player is reached through its entity. Lua has no file access, so this is where its data lives. This stores a string:
+
+```lua
+player:as_entity():set_custom_data("my_plugin", "home", {
+    root = 0,
+    tags = { { tag = "string-tag", val = "my value" } },
+})
+```
+
+The [Lua page](../languages/lua.md#store-data) has a save and a load function you can copy.
 {% endtab %}
 {% endtabs %}
 

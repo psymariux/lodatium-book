@@ -121,11 +121,13 @@ The server checks the command's permission node. An unregistered node is refused
 
 ## Editor stubs
 
-The `wit` package you import is generated. To let your editor see it:
+The `wit` package you import is generated. Generate it into your project folder, the folder your editor opens, so that `wit` sits at the top of the import path:
 
 ```sh
-componentize-py -d <wit> -w plugin bindings stubs
+componentize-py -d <wit> -w plugin bindings .
 ```
+
+This also writes `componentize_py_async_support/`, `componentize_py_types.py` and a few other helper files next to your plugin. They are generated, so do not edit them. Leave them out of git.
 
 ## Build
 
@@ -143,7 +145,7 @@ Copy `hello_python.wasm` to `plugins/`. The first load compiles for a long time.
 
 ## Common errors
 
-- `ModuleNotFoundError` for `wit` in your editor: generate the stubs. It does not affect the build.
+- `ModuleNotFoundError` for `wit` in your editor: generate the stubs in the project folder, as in [Editor stubs](#editor-stubs). It does not affect the build.
 - `Calling get_metadata failed`: `get_metadata` must not call the server.
 - A setter raises: the handler was registered as non-blocking.
 - An error about a handle after `set_...` or a similar call: you used a value you had already given away.
@@ -155,3 +157,4 @@ Copy `hello_python.wasm` to `plugins/`. The first load compiles for a long time.
 - A `result` returns its value or raises `Err` from `componentize_py_types`.
 - A `variant` is a dataclass per case: `ArgumentType_Players()`, `Arg_Simple`.
 - Functions of an interface are imported as a module: `from wit.imports.lodatium.plugin_v0_2 import scheduler`.
+- **Shared state:** keep it in a module-level variable that `on_load` sets. It is still there in later callbacks. It is lost when the server stops, so write what must last to a file (see [Storing data](../guides/storage.md)).

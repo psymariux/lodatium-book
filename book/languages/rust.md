@@ -13,11 +13,15 @@ Rust has an official SDK, `lodatium-plugin-api`. It hides handler ids and fills 
 
 ## Install
 
+You need Rust 1.97 or newer. Check with `rustc --version`, then add the Wasm target:
+
 ```sh
 rustup target add wasm32-wasip3
 ```
 
-The SDK is not on crates.io. Depend on it through Git. It is licensed MIT OR Apache-2.0.
+The target belongs to one toolchain. If your default toolchain is older than 1.97, add the target to `stable` with `rustup target add --toolchain stable wasm32-wasip3` and build with `cargo +stable`.
+
+The SDK is not on crates.io. Depend on it through Git, at the revision of the Lodatium repository that has the API this book describes. It is licensed MIT OR Apache-2.0.
 
 ## Project layout
 
@@ -121,6 +125,16 @@ impl Plugin for HelloPlugin {
 }
 
 register_plugin!(HelloPlugin);
+```
+
+## Play a sound
+
+The sound enums are in `lodatium_plugin_api::host::sounds`. Inside a handler that has a `player`:
+
+```rust
+use lodatium_plugin_api::host::sounds::{Sound, SoundCategory};
+
+player.play_sound(Sound::EntityEndermanTeleport, SoundCategory::Players, 1.0, 1.0);
 ```
 
 ## Build
