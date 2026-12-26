@@ -21,7 +21,7 @@ rustup target add wasm32-wasip3
 
 The target belongs to one toolchain. If your default toolchain is older than 1.97, add the target to `stable` with `rustup target add --toolchain stable wasm32-wasip3` and build with `cargo +stable`.
 
-The SDK is not on crates.io. Depend on it through Git, at the revision of the Lodatium repository that has the API this book describes. It is licensed MIT OR Apache-2.0.
+The SDK is not on crates.io. Depend on it through Git, at the same revision as your server. It is licensed MIT OR Apache-2.0.
 
 ## Project layout
 

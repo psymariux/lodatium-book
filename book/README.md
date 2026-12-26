@@ -8,7 +8,7 @@ coverY: 0
 # Lodatium plugins
 
 {% hint style="warning" %}
-This book describes the plugin API that is being finished on a development branch. It is not on Lodatium's `master` branch yet, so some examples do not compile against `master` today.
+The plugin API is still changing. Rebuild your plugins when you update the server: one built for an older API does not load, and the log says why.
 {% endhint %}
 
 A plugin listens to the game, adds commands, runs tasks and changes the world. Lodatium runs each one in its own sandbox and lets you write it in Rust, Python, JavaScript, Go, Lua, C or C++.

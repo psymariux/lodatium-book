@@ -17,7 +17,7 @@ The plugin book for [Lodatium](https://github.com/psymariux/Lodatium), a Minecra
 </div>
 
 > [!IMPORTANT]
-> This book describes the plugin API that is being finished on a development branch. It is not on Lodatium's `master` branch yet, so some examples do not compile against `master` today.
+> The plugin API is still changing. Rebuild your plugins when you update the server: one built for an older API does not load, and the log says why.
 
 Read it at **<https://psymariux.github.io/lodatium-book/>**, or browse the Markdown here on GitHub. The site is built by `site/render.mjs` from `book/` and published with GitHub Pages.
 

@@ -8,7 +8,7 @@ coverY: 0
 # Getting started
 
 {% hint style="warning" %}
-This book describes the plugin API that is being finished on a development branch. It is not on Lodatium's `master` branch yet, so some examples do not compile against `master` today.
+The plugin API is still changing. Rebuild your plugins when you update the server: one built for an older API does not load, and the log says why.
 {% endhint %}
 
 {% stepper %}
@@ -144,7 +144,7 @@ Your own plugins are unsigned, so this is expected. If you set `allow_unsigned =
 They need operator level 3. The node for `/plugin` is `lodatium:command.plugin`.
 
 {% hint style="info" %}
-`/plugin load` takes the file name inside `plugins/`, for example `/plugin load hello.wasm`. Live `/plugin load` behavior on this branch has not been tested on a running server yet.
+`/plugin load` takes the file name inside `plugins/`, for example `/plugin load hello.wasm`.
 {% endhint %}
 
 {% content-ref url="how-plugins-work.md" %}
