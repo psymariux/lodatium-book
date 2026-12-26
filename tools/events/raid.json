@@ -1,26 +1,26 @@
 {
   "raid-finish": {
-    "summary": "A raid ends in victory or defeat. The server has raids but never fires this event yet.",
-    "cancel": "Nothing yet: the server never fires this event.",
+    "summary": "A raid is won. Fires once the last wave is beaten and the short countdown after it has ended. Defeat does not fire it.",
+    "cancel": "Nothing: the cancel is ignored, since the raid is already won.",
     "bukkit": "RaidFinishEvent",
-    "fired": false
+    "fired": true
   },
   "raid-spawn-wave": {
-    "summary": "A new raid wave spawns. The server never fires this event yet, so handlers are not called.",
-    "cancel": "Nothing yet: the server never fires this event.",
+    "summary": "A raid wave is about to spawn. wave is its number, and pos can be changed to spawn it somewhere else.",
+    "cancel": "The wave is postponed until the next countdown ends.",
     "bukkit": "RaidSpawnWaveEvent",
-    "fired": false
+    "fired": true
   },
   "raid-stop": {
-    "summary": "A raid is stopped before finishing. The server never fires this event yet.",
-    "cancel": "Nothing yet: the server never fires this event.",
+    "summary": "A raid stops before it is over. reason says why: command, peace, timeout, finished or raids_disabled.",
+    "cancel": "A stop from /raid stop is refused and the raid goes on. For any other reason the cancel has no effect.",
     "bukkit": "RaidStopEvent",
-    "fired": false
+    "fired": true
   },
   "raid-trigger": {
-    "summary": "A player starts a raid. The server never fires this event yet, so it cannot be used to block raids.",
-    "cancel": "Nothing yet: the server never fires this event.",
+    "summary": "A player starts a raid, or adds to one, with /raid or a raid omen. Fires only when a raid would really start or grow.",
+    "cancel": "The raid does not start or grow.",
     "bukkit": "RaidTriggerEvent",
-    "fired": false
+    "fired": true
   }
 }

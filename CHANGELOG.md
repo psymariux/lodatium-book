@@ -9,3 +9,4 @@ Changes to the book, newest first.
 - The book is published at <https://psymariux.github.io/lodatium-book/>, rebuilt on every push.
 - First publication of the Lodatium plugin book: getting started, seven language pages, guides, and the event and call reference.
 - The book describes a plugin API that is not on Lodatium's `master` branch yet.
+- The event reference marks 33 more events as fired, and says for each one what a cancel does. Four stay unfired: sculk-bloom, vault-display-item, experience-orb-merge and player-armor-stand-manipulate.

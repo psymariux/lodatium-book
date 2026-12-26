@@ -1,33 +1,33 @@
 {
   "async-structure-generate": {
-    "summary": "Meant for a structure being generated off the main tick. Not fired yet.",
-    "cancel": "Nothing happens, since the server never fires it.",
+    "summary": "A structure is placed into a chunk during generation. Fires on the next tick, after the structure exists.",
+    "cancel": "Nothing: the cancel is ignored, since the structure is already placed.",
     "bukkit": "AsyncStructureGenerateEvent",
-    "fired": false
+    "fired": true
   },
   "async-structure-spawn": {
-    "summary": "Meant for a generated structure being placed in the world. Not fired yet.",
-    "cancel": "Nothing happens, since the server never fires it.",
+    "summary": "Generation finds a structure start at a position. Fires on the next tick, after generation has found it.",
+    "cancel": "Nothing: the cancel is ignored, since generation has already found the structure.",
     "bukkit": "AsyncStructureSpawnEvent",
-    "fired": false
+    "fired": true
   },
   "chunk-load": {
-    "summary": "Meant for a chunk being loaded. Not fired yet.",
-    "cancel": "Nothing happens, since the server never fires it.",
+    "summary": "A chunk has just been loaded into the world. Fires on the next tick, after the load.",
+    "cancel": "Nothing: the cancel is ignored, since the chunk is already loaded.",
     "bukkit": "ChunkLoadEvent",
-    "fired": false
+    "fired": true
   },
   "chunk-populate": {
-    "summary": "Meant for a new chunk being decorated. Not fired yet.",
-    "cancel": "Nothing happens, since the server never fires it.",
+    "summary": "A new chunk has been decorated with its features. Fires on the next tick, after it happens.",
+    "cancel": "Nothing: the cancel is ignored, since the chunk is already decorated.",
     "bukkit": "ChunkPopulateEvent",
-    "fired": false
+    "fired": true
   },
   "chunk-save": {
-    "summary": "Meant for a chunk being written to disk. Not fired yet.",
-    "cancel": "Nothing happens, since the server never fires it.",
+    "summary": "A chunk has been queued to be written to disk. Fires on the next tick, so the save may already be running.",
+    "cancel": "Nothing: the cancel is ignored, and the chunk is still saved.",
     "bukkit": "",
-    "fired": false
+    "fired": true
   },
   "chunk-send": {
     "summary": "A chunk is about to be sent to a client. Fires once per chunk and per player, so keep the handler cheap. The event does not say which player.",
@@ -36,22 +36,22 @@
     "fired": true
   },
   "chunk-unload": {
-    "summary": "Meant for a chunk being unloaded. Not fired yet.",
-    "cancel": "Nothing happens, since the server never fires it.",
+    "summary": "A chunk has just been unloaded from the world. Fires on the next tick, after the unload.",
+    "cancel": "Nothing: the cancel is ignored, since the chunk is already unloaded.",
     "bukkit": "ChunkUnloadEvent",
-    "fired": false
+    "fired": true
   },
   "entities-load": {
-    "summary": "Meant for a chunk's entities being loaded. Not fired yet.",
-    "cancel": "Nothing happens, since the server never fires it.",
+    "summary": "The entities of a chunk have just been loaded into the world. entity-count says how many.",
+    "cancel": "Nothing: the cancel is ignored, since the entities are already loaded.",
     "bukkit": "EntitiesLoadEvent",
-    "fired": false
+    "fired": true
   },
   "entities-unload": {
-    "summary": "Meant for a chunk's entities being unloaded. Not fired yet.",
-    "cancel": "Nothing happens, since the server never fires it.",
+    "summary": "The entities of a chunk have just been saved and removed from the world. entity-count says how many.",
+    "cancel": "Nothing: the cancel is ignored, since the entities are already removed.",
     "bukkit": "EntitiesUnloadEvent",
-    "fired": false
+    "fired": true
   },
   "generic-game": {
     "summary": "A game event (the signal sculk listens to) is about to be dispatched. Fires very often; you can change its name and position.",
@@ -90,22 +90,22 @@
     "fired": true
   },
   "thunder-change": {
-    "summary": "A plugin is changing the thunder state. The natural weather cycle and /weather do not fire it.",
-    "cancel": "The thunder state does not change.",
+    "summary": "The thunder state is about to change, from the weather cycle, /weather, the night skip or a plugin. Fires only when the state really changes.",
+    "cancel": "The thunder state stays as it was.",
     "bukkit": "ThunderChangeEvent",
-    "fired": false
+    "fired": true
   },
   "time-skip": {
-    "summary": "Meant for world time jumping ahead, as after sleeping. Not fired yet.",
-    "cancel": "Nothing happens, since the server never fires it.",
+    "summary": "The world time is about to jump ahead, from a night skip, /time set or /time add. skip-amount can be changed.",
+    "cancel": "The time does not jump.",
     "bukkit": "TimeSkipEvent",
-    "fired": false
+    "fired": true
   },
   "weather-change": {
-    "summary": "A plugin is changing the rain state. The natural weather cycle and /weather do not fire it.",
-    "cancel": "The rain state does not change.",
+    "summary": "The rain state is about to change, from the weather cycle, /weather, the night skip or a plugin. Fires only when the state really changes.",
+    "cancel": "The rain state stays as it was.",
     "bukkit": "WeatherChangeEvent",
-    "fired": false
+    "fired": true
   },
   "world-border-bounds-change": {
     "summary": "The world border size is about to change; you can change the new size and must keep it within range.",

@@ -138,16 +138,16 @@
     "fired": true
   },
   "entity-dye": {
-    "summary": "Meant for dyeing an entity. Not fired yet; see sheep-dye-wool for sheep.",
-    "cancel": "Nothing happens, since the server never fires it.",
+    "summary": "A dye is applied to a sheep, a wolf's collar or a cat's collar. Sheep fire sheep-dye-wool first. player is empty when no player dyed it.",
+    "cancel": "The colour does not change.",
     "bukkit": "EntityDyeEvent",
-    "fired": false
+    "fired": true
   },
   "entity-enter-block": {
-    "summary": "Meant for an entity moving into a block, like a bee into a hive. Not fired yet.",
-    "cancel": "Nothing happens, since the server never fires it.",
+    "summary": "A bee is about to enter its hive. Fires only when the bee has a hive it can use.",
+    "cancel": "The bee stays out and tries again later.",
     "bukkit": "EntityEnterBlockEvent",
-    "fired": false
+    "fired": true
   },
   "entity-enter-love-mode": {
     "summary": "An animal is about to enter love mode after being fed; you can change the duration.",
@@ -174,10 +174,10 @@
     "fired": true
   },
   "entity-interact": {
-    "summary": "Meant for a non-player entity using a block. Not fired yet.",
-    "cancel": "Nothing happens, since the server never fires it.",
+    "summary": "A villager or piglin is about to open a door. Fires when the mob decides to use it.",
+    "cancel": "The door stays shut.",
     "bukkit": "EntityInteractEvent",
-    "fired": false
+    "fired": true
   },
   "entity-jump": {
     "summary": "A mob is about to jump. Fires often.",
@@ -222,10 +222,10 @@
     "fired": true
   },
   "entity-place": {
-    "summary": "Meant for an entity placed by a player, such as a boat or armor stand. Not fired yet.",
-    "cancel": "Nothing happens, since the server never fires it.",
+    "summary": "A mob is about to place a block: an enderman sets down a block, a frog lays spawn or a turtle lays eggs.",
+    "cancel": "No block is placed. A turtle still uses up its egg, and a frog still ends its pregnancy.",
     "bukkit": "EntityPlaceEvent",
-    "fired": false
+    "fired": true
   },
   "entity-portal": {
     "summary": "An entity is touching a portal. Fires every tick while inside, even during the portal cooldown.",
@@ -348,10 +348,10 @@
     "fired": true
   },
   "entity-transform": {
-    "summary": "Meant for an entity converting into another. Not fired yet.",
-    "cancel": "Nothing happens, since the server never fires it.",
+    "summary": "A mob is about to turn into another mob, including a slime splitting into smaller ones. transform-reason says why.",
+    "cancel": "The mob keeps its form, and a slime does not split.",
     "bukkit": "EntityTransformEvent",
-    "fired": false
+    "fired": true
   },
   "entity-unleash": {
     "summary": "A leash is about to come off an entity. reason is always \"unleashed\".",
@@ -372,7 +372,7 @@
     "fired": true
   },
   "experience-orb-merge": {
-    "summary": "Meant for two experience orbs merging. Not fired yet.",
+    "summary": "Meant for two experience orbs merging. Orbs do not merge on the server yet, so it never fires.",
     "cancel": "Nothing happens, since the server never fires it.",
     "bukkit": "ExperienceOrbMergeEvent",
     "fired": false
@@ -390,10 +390,10 @@
     "fired": true
   },
   "food-level-change": {
-    "summary": "A player's food level is set by a plugin. Eating and hunger do not fire it.",
-    "cancel": "The food level stays the same.",
+    "summary": "A player's food level is about to change: from eating, hunger, the saturation effect, peaceful regeneration or a plugin setting it.",
+    "cancel": "The food level stays as it was.",
     "bukkit": "FoodLevelChangeEvent",
-    "fired": false
+    "fired": true
   },
   "hanging-break": {
     "summary": "A hanging entity such as an item frame, painting or leash knot is about to break.",

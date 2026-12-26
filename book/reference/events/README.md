@@ -31,7 +31,7 @@ Each event has a plain title and a contract slug (`kebab-case`). Here is how a c
 | `player-join` | `PlayerJoinEvent` | `EventType.PLAYER_JOIN` | `'player-join'` | `EventType_PlayerJoin` |
 
 {% hint style="info" %}
-37 events are defined but not fired yet: [player-armor-stand-manipulate](player.md#player-armor-stand-manipulate), [player-trade](player.md#player-trade), [dialog-show](player.md#dialog-show), [entity-transform](entity.md#entity-transform), [food-level-change](entity.md#food-level-change), [entity-interact](entity.md#entity-interact), [entity-enter-block](entity.md#entity-enter-block), [entity-dye](entity.md#entity-dye), [experience-orb-merge](entity.md#experience-orb-merge), [entity-place](entity.md#entity-place), [sculk-bloom](block.md#sculk-bloom), [vault-display-item](block.md#vault-display-item), [weather-change](world.md#weather-change), [thunder-change](world.md#thunder-change), [time-skip](world.md#time-skip), [chunk-load](world.md#chunk-load), [chunk-unload](world.md#chunk-unload), [chunk-populate](world.md#chunk-populate), [chunk-save](world.md#chunk-save), [entities-load](world.md#entities-load), [entities-unload](world.md#entities-unload), [async-structure-generate](world.md#async-structure-generate), [async-structure-spawn](world.md#async-structure-spawn), [vehicle-create](vehicle.md#vehicle-create), [vehicle-move](vehicle.md#vehicle-move), [vehicle-collision](vehicle.md#vehicle-collision), [vehicle-block-collision](vehicle.md#vehicle-block-collision), [vehicle-entity-collision](vehicle.md#vehicle-entity-collision), [raid-trigger](raid.md#raid-trigger), [raid-spawn-wave](raid.md#raid-spawn-wave), [raid-finish](raid.md#raid-finish), [raid-stop](raid.md#raid-stop), [plugin-enable](server.md#plugin-enable), [plugin-disable](server.md#plugin-disable), [service-register](server.md#service-register), [service-unregister](server.md#service-unregister), [tab-complete](server.md#tab-complete).
+4 events are defined but not fired yet: [player-armor-stand-manipulate](player.md#player-armor-stand-manipulate), [experience-orb-merge](entity.md#experience-orb-merge), [sculk-bloom](block.md#sculk-bloom), [vault-display-item](block.md#vault-display-item).
 {% endhint %}
 
 ## Full list
@@ -108,7 +108,7 @@ Each event has a plain title and a contract slug (`kebab-case`). Here is how a c
 | [Sign editor opens for player](player.md#player-open-sign)<br>`player-open-sign` | The sign editor is about to open for a player, after placing or editing a sign. | yes | `PlayerOpenSignEvent` |
 | [Player changes an item frame](player.md#player-item-frame-change)<br>`player-item-frame-change` | A player places, rotates or removes the item in an item frame; action says which. | yes | `PlayerItemFrameChangeEvent` |
 | [Player changes a flower pot](player.md#player-flower-pot-manipulate)<br>`player-flower-pot-manipulate` | A player puts a plant into a flower pot or takes it out. placing says which. | yes | `PlayerFlowerPotManipulateEvent` |
-| [Player changes an armor stand](player.md#player-armor-stand-manipulate)<br>`player-armor-stand-manipulate` | Meant for a player placing, taking or swapping an item on an armor stand. Not fired yet. | yes | `PlayerArmorStandManipulateEvent` |
+| [Player changes an armor stand](player.md#player-armor-stand-manipulate)<br>`player-armor-stand-manipulate` | Meant for a player putting an item on, taking one off or swapping one on an armor stand. Players cannot do that on the server yet, so it never fires. | yes | `PlayerArmorStandManipulateEvent` |
 | [Player fills an empty map](player.md#player-map-filled)<br>`player-map-filled` | A player uses an empty map. A blocking handler can change the filled map that is handed over. |  | `PlayerMapFilledEvent` |
 | [Player middle-clicks a block](player.md#player-pick-block)<br>`player-pick-block` | A Java player middle clicks a block. A blocking handler can change the target and source slots. | yes | `PlayerPickBlockEvent` |
 | [Player middle-clicks an entity](player.md#player-pick-entity)<br>`player-pick-entity` | A Java player middle clicks an entity. A blocking handler can change the target and source slots. | yes | `PlayerPickEntityEvent` |
@@ -126,14 +126,14 @@ Each event has a plain title and a contract slug (`kebab-case`). Here is how a c
 | [Player statistic increases](player.md#player-statistic-increment)<br>`player-statistic-increment` | A statistic is about to go up; fires often. A handler can change the amount. Play time and jump counts do not fire it. | yes | `PlayerStatisticIncrementEvent` |
 | [Player clicks in an inventory](player.md#inventory-click)<br>`inventory-click` | A Java player clicks in an inventory, before the click is applied. Fires very often; spectators do not trigger it. | yes | `InventoryClickEvent` |
 | [Player inventory screen closes](player.md#inventory-close)<br>`inventory-close` | A player's inventory or container screen closes, by the player or the server. window-type is empty for the own inventory. |  | `InventoryCloseEvent` |
-| [Player trades with a villager](player.md#player-trade)<br>`player-trade` | Meant for a player completing a trade with a villager. Not fired yet. | yes | `PlayerTradeEvent` |
+| [Player trades with a villager](player.md#player-trade)<br>`player-trade` | A player completes a trade with a villager or other merchant. A handler can change the experience reward and whether the offer's uses go up. | yes | `PlayerTradeEvent` |
 | [Player selects stonecutter recipe](player.md#player-stonecutter-recipe-select)<br>`player-stonecutter-recipe-select` | A player picks an output in a stonecutter. A blocking handler can choose another listed one. | yes | `PlayerStonecutterRecipeSelectEvent` |
 | [Player selects loom banner pattern](player.md#player-loom-pattern-select)<br>`player-loom-pattern-select` | A player picks a banner pattern in a loom. A blocking handler can choose another listed pattern. | yes | `PlayerLoomPatternSelectEvent` |
 | [Player clicks recipe book entry](player.md#player-recipe-book-click)<br>`player-recipe-book-click` | A Java player clicks a recipe in the recipe book. recipe-id is a display number like display_12. | yes | `PlayerRecipeBookClickEvent` |
 | [Player toggles recipe book settings](player.md#player-recipe-book-settings-change)<br>`player-recipe-book-settings-change` | A Java player opens, closes or filters a recipe book. | yes | `PlayerRecipeBookSettingsChangeEvent` |
 | [Client sees new recipe](player.md#player-recipe-discover)<br>`player-recipe-discover` | Fires when a Java client marks a recipe as seen, not when the recipe is unlocked. recipe-id is a display number. | yes | `PlayerRecipeDiscoverEvent` |
 | [Player clicks custom dialog action](player.md#dialog-click-action)<br>`dialog-click-action` | A player uses a custom click action, from a dialog button or a sign. Check the id to know which one. | yes | `PlayerCustomClickEvent` |
-| [Plugin shows dialog to player](player.md#dialog-show)<br>`dialog-show` | Fires only when a plugin shows a dialog through the plugin API. The server itself never fires it, /dialog show included. | yes |  |
+| [Plugin shows dialog to player](player.md#dialog-show)<br>`dialog-show` | A plugin shows a dialog to a player. Dialogs from signs and /dialog show do not fire it. A handler can change the dialog. | yes |  |
 | [Player dialog is cleared](player.md#dialog-clear)<br>`dialog-clear` | A dialog is about to be cleared for a player, by the /dialog command or a plugin. | yes |  |
 | [Bedrock player submits custom form](player.md#bedrock-form-response)<br>`bedrock-form-response` | A Bedrock player answers or closes a custom form. response-data is empty when the form was closed. |  |  |
 | [Player hidden from another player](player.md#player-hide-entity)<br>`player-hide-entity` | Another player is about to be hidden from this one. Only happens when a plugin asks to hide a player. | yes | `PlayerHideEntityEvent` |
@@ -162,7 +162,7 @@ Each event has a plain title and a contract slug (`kebab-case`). Here is how a c
 | [Non-player entity is removed](entity.md#entity-remove)<br>`entity-remove` | A non-player entity is being removed, with the cause. | yes | `EntityRemoveEvent` |
 | [Entity leaves a world](entity.md#entity-remove-from-world)<br>`entity-remove-from-world` | An entity is leaving a world, including when it is unloaded. |  | `EntityRemoveFromWorldEvent` |
 | [Slime or magma cube splits](entity.md#slime-split)<br>`slime-split` | A slime or magma cube is about to split on death; you can change the count. | yes | `SlimeSplitEvent` |
-| [Entity transforms into another](entity.md#entity-transform)<br>`entity-transform` | Meant for an entity converting into another. Not fired yet. | yes | `EntityTransformEvent` |
+| [Entity transforms into another](entity.md#entity-transform)<br>`entity-transform` | A mob is about to turn into another mob, including a slime splitting into smaller ones. transform-reason says why. | yes | `EntityTransformEvent` |
 | [Lightning converts a mob](entity.md#entity-zap)<br>`entity-zap` | Lightning is about to convert a villager or pig, or change a mooshroom's color. | yes | `EntityZapEvent` |
 | [Lightning turns pig into piglin](entity.md#pig-zap)<br>`pig-zap` | Lightning is about to turn a pig into a zombified piglin. Runs after entity-zap. | yes | `PigZapEvent` |
 | [Lightning charges a creeper](entity.md#creeper-power)<br>`creeper-power` | Lightning is about to charge a creeper. | yes | `CreeperPowerEvent` |
@@ -181,7 +181,7 @@ Each event has a plain title and a contract slug (`kebab-case`). Here is how a c
 | [TNT entity is primed](entity.md#explosion-prime)<br>`explosion-prime` | A TNT block is about to be primed, right after tnt-prime. Editing radius or fire has no effect. | yes | `ExplosionPrimeEvent` |
 | [Creeper ignited or calmed](entity.md#creeper-ignite)<br>`creeper-ignite` | A creeper is about to be ignited or calmed. | yes | `CreeperIgniteEvent` |
 | [Living entity heals](entity.md#entity-regain-health)<br>`entity-regain-health` | A living entity is about to heal. Fires often; changing the amount has no effect. | yes | `EntityRegainHealthEvent` |
-| [Player hunger level changes](entity.md#food-level-change)<br>`food-level-change` | A player's food level is set by a plugin. Eating and hunger do not fire it. | yes | `FoodLevelChangeEvent` |
+| [Player hunger level changes](entity.md#food-level-change)<br>`food-level-change` | A player's food level is about to change: from eating, hunger, the saturation effect, peaceful regeneration or a plugin setting it. | yes | `FoodLevelChangeEvent` |
 | [Player gains hunger exhaustion](entity.md#entity-exhaustion)<br>`entity-exhaustion` | A player is about to gain hunger exhaustion. Fires very often; you can change the amount. | yes | `EntityExhaustionEvent` |
 | [Entity receives status effect](entity.md#entity-potion-effect)<br>`entity-potion-effect` | A living entity is about to receive a status effect. Editing duration or amplifier has no effect. | yes | `EntityPotionEffectEvent` |
 | [Entity air supply changes](entity.md#entity-air-change)<br>`entity-air-change` | An entity's air supply is about to change. Fires often while diving or surfacing; you can change the amount. | yes | `EntityAirChangeEvent` |
@@ -214,8 +214,8 @@ Each event has a plain title and a contract slug (`kebab-case`). Here is how a c
 | [Mob heads toward block](entity.md#entity-target-block)<br>`entity-target-block` | A mob is about to head for a block it chose; you can change the position. | yes | `EntityTargetBlockEvent` |
 | [Mob or falling block alters world](entity.md#entity-change-block)<br>`entity-change-block` | A mob or falling block is about to change a block, such as an enderman taking one or sand landing. | yes | `EntityChangeBlockEvent` |
 | [Mob breaks down a door](entity.md#entity-break-door)<br>`entity-break-door` | A mob has finished breaking a door and is about to remove it. | yes | `EntityBreakDoorEvent` |
-| [Mob interacts with a block](entity.md#entity-interact)<br>`entity-interact` | Meant for a non-player entity using a block. Not fired yet. | yes | `EntityInteractEvent` |
-| [Entity enters a block](entity.md#entity-enter-block)<br>`entity-enter-block` | Meant for an entity moving into a block, like a bee into a hive. Not fired yet. | yes | `EntityEnterBlockEvent` |
+| [Mob interacts with a block](entity.md#entity-interact)<br>`entity-interact` | A villager or piglin is about to open a door. Fires when the mob decides to use it. | yes | `EntityInteractEvent` |
+| [Entity enters a block](entity.md#entity-enter-block)<br>`entity-enter-block` | A bee is about to enter its hive. Fires only when the bee has a hive it can use. | yes | `EntityEnterBlockEvent` |
 | [Enderman angered by player gaze](entity.md#enderman-attack-player)<br>`enderman-attack-player` | An enderman is about to get angry because a player looked at it. Other attack causes do not fire it. | yes | `EndermanAttackPlayerEvent` |
 | [Zombified piglin becomes angry](entity.md#pig-zombie-anger)<br>`pig-zombie-anger` | A zombified piglin is about to get angry at a target; you can change the duration. | yes | `PigZombieAngerEvent` |
 | [Warden anger level changes](entity.md#warden-anger-change)<br>`warden-anger-change` | A warden's anger at a target is about to rise; you can change the new value. | yes | `WardenAngerChangeEvent` |
@@ -232,13 +232,13 @@ Each event has a plain title and a contract slug (`kebab-case`). Here is how a c
 | [Turtle lays eggs](entity.md#turtle-lay-egg)<br>`turtle-lay-egg` | A turtle is about to lay eggs; you can change the egg count. | yes | `TurtleLayEggEvent` |
 | [Bat hangs or wakes](entity.md#bat-toggle-sleep)<br>`bat-toggle-sleep` | A bat is about to start or stop hanging from a block. | yes | `BatToggleSleepEvent` |
 | [Strider shivers or warms up](entity.md#strider-temperature-change)<br>`strider-temperature-change` | A strider is about to start or stop shivering. | yes | `StriderTemperatureChangeEvent` |
-| [Entity is dyed](entity.md#entity-dye)<br>`entity-dye` | Meant for dyeing an entity. Not fired yet; see sheep-dye-wool for sheep. | yes | `EntityDyeEvent` |
+| [Entity is dyed](entity.md#entity-dye)<br>`entity-dye` | A dye is applied to a sheep, a wolf's collar or a cat's collar. Sheep fire sheep-dye-wool first. player is empty when no player dyed it. | yes | `EntityDyeEvent` |
 | [Entity picks up an item](entity.md#entity-pickup-item)<br>`entity-pickup-item` | A player or mob is about to pick up an item. Also fires when players collect arrows, tridents and orbs. | yes | `EntityPickupItemEvent` |
 | [Mob drops an item](entity.md#entity-drop-item)<br>`entity-drop-item` | A mob is about to drop a gift or held item (dolphin, panda, gift loot). Ordinary death drops do not fire it. | yes | `EntityDropItemEvent` |
 | [Dropped item appears](entity.md#item-spawn)<br>`item-spawn` | A dropped item is about to appear in the world. | yes | `ItemSpawnEvent` |
 | [Dropped item stacks merge](entity.md#item-merge)<br>`item-merge` | Two dropped item stacks are about to merge. | yes | `ItemMergeEvent` |
 | [Dropped item despawns](entity.md#item-despawn)<br>`item-despawn` | A dropped item reaches its lifetime and is about to disappear. | yes | `ItemDespawnEvent` |
-| [Experience orbs merge](entity.md#experience-orb-merge)<br>`experience-orb-merge` | Meant for two experience orbs merging. Not fired yet. | yes | `ExperienceOrbMergeEvent` |
+| [Experience orbs merge](entity.md#experience-orb-merge)<br>`experience-orb-merge` | Meant for two experience orbs merging. Orbs do not merge on the server yet, so it never fires. | yes | `ExperienceOrbMergeEvent` |
 | [Villager changes profession](entity.md#villager-career-change)<br>`villager-career-change` | A villager is about to change profession; you can change the new one. | yes | `VillagerCareerChangeEvent` |
 | [Villager unlocks a new trade](entity.md#villager-acquire-trade)<br>`villager-acquire-trade` | A villager is about to unlock a new trade. Fires once per offer. | yes | `VillagerAcquireTradeEvent` |
 | [Villager restocks trades](entity.md#villager-replenish-trade)<br>`villager-replenish-trade` | A villager is about to restock. restock-quantity is the restock count for the day. | yes | `VillagerReplenishTradeEvent` |
@@ -248,7 +248,7 @@ Each event has a plain title and a contract slug (`kebab-case`). Here is how a c
 | [Player hangs frame or painting](entity.md#hanging-place)<br>`hanging-place` | A player is about to hang an item frame, painting or leash knot. | yes | `HangingPlaceEvent` |
 | [Item frame or painting breaks](entity.md#hanging-break)<br>`hanging-break` | A hanging entity such as an item frame, painting or leash knot is about to break. | yes | `HangingBreakEvent` |
 | [Entity breaks hanging item](entity.md#hanging-break-by-entity)<br>`hanging-break-by-entity` | An entity is about to break a hanging entity. Runs after hanging-break. | yes | `HangingBreakByEntityEvent` |
-| [Player places boat or armor stand](entity.md#entity-place)<br>`entity-place` | Meant for an entity placed by a player, such as a boat or armor stand. Not fired yet. | yes | `EntityPlaceEvent` |
+| [Player places boat or armor stand](entity.md#entity-place)<br>`entity-place` | A mob is about to place a block: an enderman sets down a block, a frog lays spawn or a turtle lays eggs. | yes | `EntityPlaceEvent` |
 | [Player breaks a block](block.md#block-break)<br>`block-break` | A block is about to be broken. The player can be absent. The exp field is only set for creaking hearts; ore experience goes through block-exp. | yes | `BlockBreakEvent` |
 | [Player places a block](block.md#block-place)<br>`block-place` | A player places a block, before it is set in the world. can-build is always true here. | yes | `BlockPlaceEvent` |
 | [Check if block can be placed](block.md#block-can-build)<br>`block-can-build` | A player tries to place a block, before block-place. buildable is false when an entity is in the way, and you can override it. | yes | `BlockCanBuildEvent` |
@@ -263,7 +263,7 @@ Each event has a plain title and a contract slug (`kebab-case`). Here is how a c
 | [Piston retracts](block.md#block-piston-retract)<br>`block-piston-retract` | A piston is about to retract, with the list of blocks it would pull. | yes | `BlockPistonRetractEvent` |
 | [Projectile hits target block](block.md#target-hit)<br>`target-hit` | A projectile hits a target block, before it emits redstone. | yes | `TargetHitEvent` |
 | [Sculk sensor receives vibration](block.md#block-receive-game)<br>`block-receive-game` | A vibration listener block, such as a sculk sensor, is about to receive a game event. | yes | `BlockReceiveGameEvent` |
-| [Sculk catalyst blooms](block.md#sculk-bloom)<br>`sculk-bloom` | Meant for a sculk catalyst blooming. Not fired yet. | yes | `SculkBloomEvent` |
+| [Sculk catalyst blooms](block.md#sculk-bloom)<br>`sculk-bloom` | Meant for a sculk catalyst blooming. Sculk catalysts do not bloom on the server yet, so it never fires. | yes | `SculkBloomEvent` |
 | [Note block plays](block.md#note-play)<br>`note-play` | A note block is about to play. Editing instrument or note does not change the sound. | yes | `NotePlayEvent` |
 | [Player ignites a block](block.md#block-ignite)<br>`block-ignite` | A player uses flint and steel or a fire charge on a block. Fire spreading on its own does not fire it. | yes | `BlockIgniteEvent` |
 | [Fire burns away a block](block.md#block-burn)<br>`block-burn` | Fire is about to burn away a block. The igniting block is always fire. | yes | `BlockBurnEvent` |
@@ -302,23 +302,23 @@ Each event has a plain title and a contract slug (`kebab-case`). Here is how a c
 | [Dispenser shears an entity](block.md#block-shear-entity)<br>`block-shear-entity` | A dispenser with shears is about to shear an entity. | yes | `BlockShearEntityEvent` |
 | [Vault or spawner ejects loot](block.md#block-dispense-loot)<br>`block-dispense-loot` | A trial spawner or a vault is about to eject loot. You can change the item list. | yes | `BlockDispenseLootEvent` |
 | [Player unlocks a vault](block.md#vault-change-state)<br>`vault-change-state` | A player inserts a valid key and the vault is about to start ejecting. Other state changes do not fire it. | yes | `VaultChangeStateEvent` |
-| [Vault changes displayed item](block.md#vault-display-item)<br>`vault-display-item` | Meant for a vault changing its displayed item. Not fired yet. | yes | `VaultDisplayItemEvent` |
+| [Vault changes displayed item](block.md#vault-display-item)<br>`vault-display-item` | Meant for a vault changing the item it shows. Vaults do not show a rotating item on the server yet, so it never fires. | yes | `VaultDisplayItemEvent` |
 | [World loads at startup](world.md#world-load)<br>`world-load` | A world is loaded at server startup. Worlds created later do not fire it. |  | `WorldLoadEvent` |
 | [World is created](world.md#world-init)<br>`world-init` | A world has been created, at startup or later at runtime. |  | `WorldInitEvent` |
 | [World finishes saving](world.md#world-save)<br>`world-save` | Runs at the end of a world save, such as /save-all. world-name holds the dimension, not the world's name. | yes | `WorldSaveEvent` |
 | [World is unloaded](world.md#world-unload)<br>`world-unload` | A plugin is unloading a world, before it is saved and closed. | yes | `WorldUnloadEvent` |
 | [World spawn point moves](world.md#spawn-change)<br>`spawn-change` | The world spawn is about to be moved with /setworldspawn. |  | `SpawnChangeEvent` |
-| [Plugin changes rain state](world.md#weather-change)<br>`weather-change` | A plugin is changing the rain state. The natural weather cycle and /weather do not fire it. | yes | `WeatherChangeEvent` |
-| [Plugin changes thunder state](world.md#thunder-change)<br>`thunder-change` | A plugin is changing the thunder state. The natural weather cycle and /weather do not fire it. | yes | `ThunderChangeEvent` |
+| [Plugin changes rain state](world.md#weather-change)<br>`weather-change` | The rain state is about to change, from the weather cycle, /weather, the night skip or a plugin. Fires only when the state really changes. | yes | `WeatherChangeEvent` |
+| [Plugin changes thunder state](world.md#thunder-change)<br>`thunder-change` | The thunder state is about to change, from the weather cycle, /weather, the night skip or a plugin. Fires only when the state really changes. | yes | `ThunderChangeEvent` |
 | [Lightning strikes](world.md#lightning-strike)<br>`lightning-strike` | Lightning is about to strike. is-effect marks a bolt that is only visual. | yes | `LightningStrikeEvent` |
-| [World time skips ahead](world.md#time-skip)<br>`time-skip` | Meant for world time jumping ahead, as after sleeping. Not fired yet. | yes | `TimeSkipEvent` |
+| [World time skips ahead](world.md#time-skip)<br>`time-skip` | The world time is about to jump ahead, from a night skip, /time set or /time add. skip-amount can be changed. | yes | `TimeSkipEvent` |
 | [Chunk sent to client](world.md#chunk-send)<br>`chunk-send` | A chunk is about to be sent to a client. Fires once per chunk and per player, so keep the handler cheap. The event does not say which player. | yes |  |
-| [Chunk is loaded](world.md#chunk-load)<br>`chunk-load` | Meant for a chunk being loaded. Not fired yet. | yes | `ChunkLoadEvent` |
-| [Chunk is unloaded](world.md#chunk-unload)<br>`chunk-unload` | Meant for a chunk being unloaded. Not fired yet. | yes | `ChunkUnloadEvent` |
-| [New chunk is decorated](world.md#chunk-populate)<br>`chunk-populate` | Meant for a new chunk being decorated. Not fired yet. | yes | `ChunkPopulateEvent` |
-| [Chunk is saved to disk](world.md#chunk-save)<br>`chunk-save` | Meant for a chunk being written to disk. Not fired yet. | yes |  |
-| [Chunk entities are loaded](world.md#entities-load)<br>`entities-load` | Meant for a chunk's entities being loaded. Not fired yet. | yes | `EntitiesLoadEvent` |
-| [Chunk entities are unloaded](world.md#entities-unload)<br>`entities-unload` | Meant for a chunk's entities being unloaded. Not fired yet. | yes | `EntitiesUnloadEvent` |
+| [Chunk is loaded](world.md#chunk-load)<br>`chunk-load` | A chunk has just been loaded into the world. Fires on the next tick, after the load. | yes | `ChunkLoadEvent` |
+| [Chunk is unloaded](world.md#chunk-unload)<br>`chunk-unload` | A chunk has just been unloaded from the world. Fires on the next tick, after the unload. | yes | `ChunkUnloadEvent` |
+| [New chunk is decorated](world.md#chunk-populate)<br>`chunk-populate` | A new chunk has been decorated with its features. Fires on the next tick, after it happens. | yes | `ChunkPopulateEvent` |
+| [Chunk is saved to disk](world.md#chunk-save)<br>`chunk-save` | A chunk has been queued to be written to disk. Fires on the next tick, so the save may already be running. | yes |  |
+| [Chunk entities are loaded](world.md#entities-load)<br>`entities-load` | The entities of a chunk have just been loaded into the world. entity-count says how many. | yes | `EntitiesLoadEvent` |
+| [Chunk entities are unloaded](world.md#entities-unload)<br>`entities-unload` | The entities of a chunk have just been saved and removed from the world. entity-count says how many. | yes | `EntitiesUnloadEvent` |
 | [Sculk game signal dispatched](world.md#generic-game)<br>`generic-game` | A game event (the signal sculk listens to) is about to be dispatched. Fires very often; you can change its name and position. | yes | `GenericGameEvent` |
 | [Game rule changes](world.md#world-game-rule-change)<br>`world-game-rule-change` | A game rule is about to change; you can edit the value. sender-name can be empty. | yes | `WorldGameRuleChangeEvent` |
 | [World difficulty changes](world.md#world-difficulty-change)<br>`world-difficulty-change` | A world's difficulty has changed. Notification only. |  | `WorldDifficultyChangeEvent` |
@@ -327,8 +327,8 @@ Each event has a plain title and a contract slug (`kebab-case`). Here is how a c
 | [Sapling or mushroom grows](world.md#structure-grow)<br>`structure-grow` | A sapling, mangrove propagule or mushroom is about to grow into a tree or huge mushroom. bone-meal tells why. | yes | `StructureGrowEvent` |
 | [Player tries lighting a portal](world.md#portal-create)<br>`portal-create` | A player uses flint and steel or a fire charge. Fires even when no portal would form. | yes | `PortalCreateEvent` |
 | [Chest loot table is filled](world.md#loot-generate)<br>`loot-generate` | A chest with a loot table is about to be filled. Only the loot table id is given, not the items. | yes | `LootGenerateEvent` |
-| [Structure generates off main tick](world.md#async-structure-generate)<br>`async-structure-generate` | Meant for a structure being generated off the main tick. Not fired yet. | yes | `AsyncStructureGenerateEvent` |
-| [Generated structure placed in world](world.md#async-structure-spawn)<br>`async-structure-spawn` | Meant for a generated structure being placed in the world. Not fired yet. | yes | `AsyncStructureSpawnEvent` |
+| [Structure generates off main tick](world.md#async-structure-generate)<br>`async-structure-generate` | A structure is placed into a chunk during generation. Fires on the next tick, after the structure exists. | yes | `AsyncStructureGenerateEvent` |
+| [Generated structure placed in world](world.md#async-structure-spawn)<br>`async-structure-spawn` | Generation finds a structure start at a position. Fires on the next tick, after generation has found it. | yes | `AsyncStructureSpawnEvent` |
 | [Container or mount screen opens](inventory.md#inventory-open)<br>`inventory-open` | A container or mount screen is about to open for a player. For mount screens, block-pos and window-type are empty. | yes | `InventoryOpenEvent` |
 | [Player clicks in inventory](inventory.md#inventory-interact)<br>`inventory-interact` | A player clicks in an inventory. Fires right after inventory-click, only if that one was not cancelled. | yes | `InventoryInteractEvent` |
 | [Player drags items across slots](inventory.md#inventory-drag)<br>`inventory-drag` | A player drags items across slots. Fires for each packet of the drag, so several times per drag, after inventory-click. | yes | `InventoryDragEvent` |
@@ -356,26 +356,26 @@ Each event has a plain title and a contract slug (`kebab-case`). Here is how a c
 | [Rider dismounts vehicle or mob](vehicle.md#vehicle-exit)<br>`vehicle-exit` | A rider is about to dismount from any ridden entity, mobs included. Not fired when the rider is removed by disconnecting. | yes | `VehicleExitEvent` |
 | [Boat or minecart takes damage](vehicle.md#vehicle-damage)<br>`vehicle-damage` | A boat or minecart is about to take damage. Runs before the wobble, the damage and any TNT minecart reaction. | yes | `VehicleDamageEvent` |
 | [Boat or minecart is destroyed](vehicle.md#vehicle-destroy)<br>`vehicle-destroy` | A hit is about to break or discard a boat or minecart. Runs after vehicle-damage. | yes | `VehicleDestroyEvent` |
-| [Boat or minecart is created](vehicle.md#vehicle-create)<br>`vehicle-create` | A boat or minecart is created. The server never fires this event yet. | yes | `VehicleCreateEvent` |
+| [Boat or minecart is created](vehicle.md#vehicle-create)<br>`vehicle-create` | A boat or minecart has just been made, by a player, a dispenser, a command or a plugin, and is about to join the world. Boats and minecarts loaded with a chunk do not fire it. | yes | `VehicleCreateEvent` |
 | [Vehicle updates every tick](vehicle.md#vehicle-update)<br>`vehicle-update` | Fires every tick for every boat and minecart, so keep handlers cheap. | yes | `VehicleUpdateEvent` |
-| [Boat or minecart moves](vehicle.md#vehicle-move)<br>`vehicle-move` | A boat or minecart moves. The server never fires this event yet. | yes | `VehicleMoveEvent` |
-| [Vehicle collides with anything](vehicle.md#vehicle-collision)<br>`vehicle-collision` | A boat or minecart collides with something. The server never fires this event yet. | yes | `VehicleCollisionEvent` |
-| [Vehicle hits a block](vehicle.md#vehicle-block-collision)<br>`vehicle-block-collision` | A boat or minecart hits a block. The server never fires this event yet. | yes | `VehicleBlockCollisionEvent` |
-| [Vehicle bumps into an entity](vehicle.md#vehicle-entity-collision)<br>`vehicle-entity-collision` | A boat or minecart bumps into an entity. The server never fires this event yet. | yes | `VehicleEntityCollisionEvent` |
-| [Player starts a raid](raid.md#raid-trigger)<br>`raid-trigger` | A player starts a raid. The server never fires this event yet, so it cannot be used to block raids. | yes | `RaidTriggerEvent` |
-| [New raid wave spawns](raid.md#raid-spawn-wave)<br>`raid-spawn-wave` | A new raid wave spawns. The server never fires this event yet, so handlers are not called. | yes | `RaidSpawnWaveEvent` |
-| [Raid ends in win or loss](raid.md#raid-finish)<br>`raid-finish` | A raid ends in victory or defeat. The server has raids but never fires this event yet. | yes | `RaidFinishEvent` |
-| [Raid stops before finishing](raid.md#raid-stop)<br>`raid-stop` | A raid is stopped before finishing. The server never fires this event yet. | yes | `RaidStopEvent` |
+| [Boat or minecart moves](vehicle.md#vehicle-move)<br>`vehicle-move` | A boat or minecart has moved. A player driving a boat also fires it. to can be changed to move it somewhere else. | yes | `VehicleMoveEvent` |
+| [Vehicle collides with anything](vehicle.md#vehicle-collision)<br>`vehicle-collision` | A boat or minecart hits something, an entity or a block. Fires before vehicle-entity-collision or vehicle-block-collision. | yes | `VehicleCollisionEvent` |
+| [Vehicle hits a block](vehicle.md#vehicle-block-collision)<br>`vehicle-block-collision` | A boat or minecart hits a block after moving into it. Fires after vehicle-collision. | yes | `VehicleBlockCollisionEvent` |
+| [Vehicle bumps into an entity](vehicle.md#vehicle-entity-collision)<br>`vehicle-entity-collision` | A boat or minecart bumps into an entity. Fires after vehicle-collision. | yes | `VehicleEntityCollisionEvent` |
+| [Player starts a raid](raid.md#raid-trigger)<br>`raid-trigger` | A player starts a raid, or adds to one, with /raid or a raid omen. Fires only when a raid would really start or grow. | yes | `RaidTriggerEvent` |
+| [New raid wave spawns](raid.md#raid-spawn-wave)<br>`raid-spawn-wave` | A raid wave is about to spawn. wave is its number, and pos can be changed to spawn it somewhere else. | yes | `RaidSpawnWaveEvent` |
+| [Raid ends in win or loss](raid.md#raid-finish)<br>`raid-finish` | A raid is won. Fires once the last wave is beaten and the short countdown after it has ended. Defeat does not fire it. | yes | `RaidFinishEvent` |
+| [Raid stops before finishing](raid.md#raid-stop)<br>`raid-stop` | A raid stops before it is over. reason says why: command, peace, timeout, finished or raids_disabled. | yes | `RaidStopEvent` |
 | [Server finishes starting up](server.md#server-load)<br>`server-load` | The server has finished starting. Fires once, at startup. |  | `ServerLoadEvent` |
 | [Server tick starts](server.md#server-tick-start)<br>`server-tick-start` | A server tick is about to run. Fires 20 times a second. |  | `ServerTickStartEvent` |
 | [Server tick finishes](server.md#server-tick-end)<br>`server-tick-end` | A server tick has finished, with its duration. Fires 20 times a second. |  | `ServerTickEndEvent` |
-| [Plugin is enabled](server.md#plugin-enable)<br>`plugin-enable` | Meant for a plugin being enabled. Not fired yet. | yes | `PluginEnableEvent` |
-| [Plugin is disabled](server.md#plugin-disable)<br>`plugin-disable` | Meant for a plugin being disabled. Not fired yet. | yes | `PluginDisableEvent` |
-| [Plugin service is registered](server.md#service-register)<br>`service-register` | Meant for a plugin service being registered. Not fired yet. | yes | `ServiceRegisterEvent` |
-| [Plugin service is unregistered](server.md#service-unregister)<br>`service-unregister` | Meant for a plugin service being removed. Not fired yet. | yes | `ServiceUnregisterEvent` |
+| [Plugin is enabled](server.md#plugin-enable)<br>`plugin-enable` | A plugin has loaded and is enabled. plugin-name says which one. Fires once the plugin has finished loading. | yes | `PluginEnableEvent` |
+| [Plugin is disabled](server.md#plugin-disable)<br>`plugin-disable` | A plugin is about to be disabled, for a reload, shutdown or unload. Fires before anything is taken away, so the plugin still hears it. | yes | `PluginDisableEvent` |
+| [Plugin service is registered](server.md#service-register)<br>`service-register` | A plugin registers a service for other plugins to use. service-name says which. | yes | `ServiceRegisterEvent` |
+| [Plugin service is unregistered](server.md#service-unregister)<br>`service-unregister` | A plugin's service is about to be removed because its plugin is unloading. Fires before the handlers go. | yes | `ServiceUnregisterEvent` |
 | [Console runs a command](server.md#server-command)<br>`server-command` | A command is typed in the server console. Commands from players do not fire it. | yes | `ServerCommandEvent` |
 | [Unknown or disabled command run](server.md#unknown-command)<br>`unknown-command` | Someone runs a command that does not exist or is disabled. Change the reply, or clear it to stay silent. |  | `UnknownCommandEvent` |
-| [Command tab completion requested](server.md#tab-complete)<br>`tab-complete` | Meant for command tab completion. Not fired yet. | yes | `TabCompleteEvent` |
+| [Command tab completion requested](server.md#tab-complete)<br>`tab-complete` | A player asks for command tab completions. Only players fire it. A handler can change the completions. | yes | `TabCompleteEvent` |
 | [Multiplayer server list ping](server.md#server-list-ping)<br>`server-list-ping` | A Java client asks for the server list status; you can change the MOTD, player counts and icon. |  | `ServerListPingEvent` |
 | [Server broadcasts a message](server.md#server-broadcast)<br>`server-broadcast` | A /say or /me message is about to be broadcast; you can change the text and sender. | yes | `BroadcastMessageEvent` |
 | [Whitelist toggled on or off](server.md#whitelist-toggle)<br>`whitelist-toggle` | The whitelist has been turned on or off. |  | `WhitelistToggleEvent` |

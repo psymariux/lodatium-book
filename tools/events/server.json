@@ -42,16 +42,16 @@
     "fired": true
   },
   "plugin-disable": {
-    "summary": "Meant for a plugin being disabled. Not fired yet.",
-    "cancel": "Nothing happens, since the server never fires it.",
+    "summary": "A plugin is about to be disabled, for a reload, shutdown or unload. Fires before anything is taken away, so the plugin still hears it.",
+    "cancel": "Nothing: the cancel is ignored, and the plugin is disabled anyway.",
     "bukkit": "PluginDisableEvent",
-    "fired": false
+    "fired": true
   },
   "plugin-enable": {
-    "summary": "Meant for a plugin being enabled. Not fired yet.",
-    "cancel": "Nothing happens, since the server never fires it.",
+    "summary": "A plugin has loaded and is enabled. plugin-name says which one. Fires once the plugin has finished loading.",
+    "cancel": "Nothing: the cancel is ignored, and the plugin stays enabled.",
     "bukkit": "PluginEnableEvent",
-    "fired": false
+    "fired": true
   },
   "server-broadcast": {
     "summary": "A /say or /me message is about to be broadcast; you can change the text and sender.",
@@ -96,22 +96,22 @@
     "fired": true
   },
   "service-register": {
-    "summary": "Meant for a plugin service being registered. Not fired yet.",
-    "cancel": "Nothing happens, since the server never fires it.",
+    "summary": "A plugin registers a service for other plugins to use. service-name says which.",
+    "cancel": "The service is refused and is not registered.",
     "bukkit": "ServiceRegisterEvent",
-    "fired": false
+    "fired": true
   },
   "service-unregister": {
-    "summary": "Meant for a plugin service being removed. Not fired yet.",
-    "cancel": "Nothing happens, since the server never fires it.",
+    "summary": "A plugin's service is about to be removed because its plugin is unloading. Fires before the handlers go.",
+    "cancel": "Nothing: the cancel is ignored, and the service is removed anyway.",
     "bukkit": "ServiceUnregisterEvent",
-    "fired": false
+    "fired": true
   },
   "tab-complete": {
-    "summary": "Meant for command tab completion. Not fired yet.",
-    "cancel": "Nothing happens, since the server never fires it.",
+    "summary": "A player asks for command tab completions. Only players fire it. A handler can change the completions.",
+    "cancel": "No suggestions are sent. Changing the buffer has no effect.",
     "bukkit": "TabCompleteEvent",
-    "fired": false
+    "fired": true
   },
   "unknown-command": {
     "summary": "Someone runs a command that does not exist or is disabled. Change the reply, or clear it to stay silent.",

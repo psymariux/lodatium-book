@@ -30,10 +30,10 @@
     "fired": true
   },
   "dialog-show": {
-    "summary": "Fires only when a plugin shows a dialog through the plugin API. The server itself never fires it, /dialog show included.",
-    "cancel": "The plugin's dialog is not sent.",
+    "summary": "A plugin shows a dialog to a player. Dialogs from signs and /dialog show do not fire it. A handler can change the dialog.",
+    "cancel": "The dialog is not sent.",
     "bukkit": "",
-    "fired": false
+    "fired": true
   },
   "inventory-click": {
     "summary": "A Java player clicks in an inventory, before the click is applied. Fires very often; spectators do not trigger it.",
@@ -66,7 +66,7 @@
     "fired": true
   },
   "player-armor-stand-manipulate": {
-    "summary": "Meant for a player placing, taking or swapping an item on an armor stand. Not fired yet.",
+    "summary": "Meant for a player putting an item on, taking one off or swapping one on an armor stand. Players cannot do that on the server yet, so it never fires.",
     "cancel": "Nothing happens, since the server never fires it.",
     "bukkit": "PlayerArmorStandManipulateEvent",
     "fired": false
@@ -648,10 +648,10 @@
     "fired": true
   },
   "player-trade": {
-    "summary": "Meant for a player completing a trade with a villager. Not fired yet.",
-    "cancel": "Nothing happens, since the server never fires it.",
+    "summary": "A player completes a trade with a villager or other merchant. A handler can change the experience reward and whether the offer's uses go up.",
+    "cancel": "The trade does not happen.",
     "bukkit": "PlayerTradeEvent",
-    "fired": false
+    "fired": true
   },
   "player-transfer": {
     "summary": "A player is about to be sent to another server. A blocking handler can change host and port.",

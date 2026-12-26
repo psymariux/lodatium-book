@@ -1,21 +1,21 @@
 {
   "vehicle-block-collision": {
-    "summary": "A boat or minecart hits a block. The server never fires this event yet.",
-    "cancel": "Nothing yet: the server never fires this event.",
+    "summary": "A boat or minecart hits a block after moving into it. Fires after vehicle-collision.",
+    "cancel": "Nothing: the cancel is ignored, since the move is already over.",
     "bukkit": "VehicleBlockCollisionEvent",
-    "fired": false
+    "fired": true
   },
   "vehicle-collision": {
-    "summary": "A boat or minecart collides with something. The server never fires this event yet.",
-    "cancel": "Nothing yet: the server never fires this event.",
+    "summary": "A boat or minecart hits something, an entity or a block. Fires before vehicle-entity-collision or vehicle-block-collision.",
+    "cancel": "For an entity, nothing is pushed and nothing is picked up. For a block, the cancel has no effect.",
     "bukkit": "VehicleCollisionEvent",
-    "fired": false
+    "fired": true
   },
   "vehicle-create": {
-    "summary": "A boat or minecart is created. The server never fires this event yet.",
-    "cancel": "Nothing yet: the server never fires this event.",
+    "summary": "A boat or minecart has just been made, by a player, a dispenser, a command or a plugin, and is about to join the world. Boats and minecarts loaded with a chunk do not fire it.",
+    "cancel": "The vehicle does not join the world. A placed boat or minecart keeps its item.",
     "bukkit": "VehicleCreateEvent",
-    "fired": false
+    "fired": true
   },
   "vehicle-damage": {
     "summary": "A boat or minecart is about to take damage. Runs before the wobble, the damage and any TNT minecart reaction.",
@@ -36,10 +36,10 @@
     "fired": true
   },
   "vehicle-entity-collision": {
-    "summary": "A boat or minecart bumps into an entity. The server never fires this event yet.",
-    "cancel": "Nothing yet: the server never fires this event.",
+    "summary": "A boat or minecart bumps into an entity. Fires after vehicle-collision.",
+    "cancel": "The entity is not pushed and not picked up.",
     "bukkit": "VehicleEntityCollisionEvent",
-    "fired": false
+    "fired": true
   },
   "vehicle-exit": {
     "summary": "A rider is about to dismount from any ridden entity, mobs included. Not fired when the rider is removed by disconnecting.",
@@ -48,10 +48,10 @@
     "fired": true
   },
   "vehicle-move": {
-    "summary": "A boat or minecart moves. The server never fires this event yet.",
-    "cancel": "Nothing yet: the server never fires this event.",
+    "summary": "A boat or minecart has moved. A player driving a boat also fires it. to can be changed to move it somewhere else.",
+    "cancel": "The vehicle goes back to where it was and stops.",
     "bukkit": "VehicleMoveEvent",
-    "fired": false
+    "fired": true
   },
   "vehicle-update": {
     "summary": "Fires every tick for every boat and minecart, so keep handlers cheap.",

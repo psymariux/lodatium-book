@@ -282,7 +282,7 @@
     "fired": true
   },
   "sculk-bloom": {
-    "summary": "Meant for a sculk catalyst blooming. Not fired yet.",
+    "summary": "Meant for a sculk catalyst blooming. Sculk catalysts do not bloom on the server yet, so it never fires.",
     "cancel": "Nothing happens, since the server never fires it.",
     "bukkit": "SculkBloomEvent",
     "fired": false
@@ -318,7 +318,7 @@
     "fired": true
   },
   "vault-display-item": {
-    "summary": "Meant for a vault changing its displayed item. Not fired yet.",
+    "summary": "Meant for a vault changing the item it shows. Vaults do not show a rotating item on the server yet, so it never fires.",
     "cancel": "Nothing happens, since the server never fires it.",
     "bukkit": "VaultDisplayItemEvent",
     "fired": false

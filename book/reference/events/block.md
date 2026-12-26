@@ -348,7 +348,7 @@ A vibration listener block, such as a sculk sensor, is about to receive a game e
 
 **Event name:** `sculk-bloom`
 
-Meant for a sculk catalyst blooming. Not fired yet.
+Meant for a sculk catalyst blooming. Sculk catalysts do not bloom on the server yet, so it never fires.
 
 **If cancelled:** Nothing happens, since the server never fires it.
 
@@ -1260,7 +1260,7 @@ A player inserts a valid key and the vault is about to start ejecting. Other sta
 
 **Event name:** `vault-display-item`
 
-Meant for a vault changing its displayed item. Not fired yet.
+Meant for a vault changing the item it shows. Vaults do not show a rotating item on the server yet, so it never fires.
 
 **If cancelled:** Nothing happens, since the server never fires it.
 
