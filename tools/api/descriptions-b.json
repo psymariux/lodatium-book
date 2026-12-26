@@ -1,0 +1,1812 @@
+{
+  "entity": {
+    "entity": {
+      "get-id": {
+        "doc": "Returns the entity's numeric runtime ID, unique while it stays loaded on the server.",
+        "group": "Identity & world"
+      },
+      "get-uuid": {
+        "doc": "Returns the entity's permanent UUID, which stays the same across reloads and restarts.",
+        "group": "Identity & world"
+      },
+      "get-type": {
+        "doc": "Returns the entity type (such as zombie, creeper, or arrow).",
+        "group": "Identity & world"
+      },
+      "get-world": {
+        "doc": "Returns the world that this entity is currently in.",
+        "group": "Identity & world"
+      },
+      "remove": {
+        "doc": "Marks this entity for removal from the world.",
+        "group": "Identity & world"
+      },
+      "get-position": {
+        "doc": "Returns the entity's current (x, y, z) coordinates in the world.",
+        "group": "Position & rotation"
+      },
+      "get-yaw": {
+        "doc": "Returns the entity's horizontal facing angle (yaw) in degrees.",
+        "group": "Position & rotation"
+      },
+      "get-pitch": {
+        "doc": "Returns the entity's vertical look angle (pitch) in degrees.",
+        "group": "Position & rotation"
+      },
+      "get-head-yaw": {
+        "doc": "Returns the horizontal angle (yaw) in degrees that the entity's head is facing.",
+        "group": "Position & rotation"
+      },
+      "set-rotation": {
+        "doc": "Sets the entity's horizontal yaw and vertical pitch angles in degrees.",
+        "group": "Position & rotation"
+      },
+      "teleport": {
+        "doc": "Teleports the entity to the target position and world, keeping its current rotation.",
+        "group": "Position & rotation"
+      },
+      "teleport-with-rotation": {
+        "doc": "Teleports the entity to the target position, yaw, pitch, and world.",
+        "group": "Position & rotation"
+      },
+      "get-eye-height": {
+        "doc": "Returns the height in blocks from the entity's feet up to its eyes.",
+        "group": "Position & rotation"
+      },
+      "get-eye-position": {
+        "doc": "Returns the (x, y, z) world position of the entity's eyes.",
+        "group": "Position & rotation"
+      },
+      "set-velocity": {
+        "doc": "Sets the entity's movement speed vector in blocks per tick along (x, y, z).",
+        "group": "Velocity & physics"
+      },
+      "get-velocity": {
+        "doc": "Returns the entity's current movement vector in blocks per tick along (x, y, z).",
+        "group": "Velocity & physics"
+      },
+      "get-fall-distance": {
+        "doc": "Returns how many blocks the entity has fallen so far, used to calculate fall damage.",
+        "group": "Velocity & physics"
+      },
+      "set-fall-distance": {
+        "doc": "Sets the entity's accumulated fall distance in blocks.",
+        "group": "Velocity & physics"
+      },
+      "has-gravity": {
+        "doc": "Returns true if gravity pulls this entity downward.",
+        "group": "Velocity & physics"
+      },
+      "set-has-gravity": {
+        "doc": "Enables or disables gravity for this entity.",
+        "group": "Velocity & physics"
+      },
+      "is-on-ground": {
+        "doc": "Returns true if the entity is currently resting on a solid surface.",
+        "group": "Velocity & physics"
+      },
+      "get-width": {
+        "doc": "Returns the width of the entity's hitbox in blocks.",
+        "group": "Velocity & physics"
+      },
+      "get-height": {
+        "doc": "Returns the height of the entity's hitbox in blocks.",
+        "group": "Velocity & physics"
+      },
+      "get-bounding-box": {
+        "doc": "Returns the entity's current world-space hitbox with min and max corners.",
+        "group": "Velocity & physics"
+      },
+      "get-pose": {
+        "doc": "Returns the entity's current pose (such as standing, sneaking, swimming, or sleeping).",
+        "group": "Display & naming"
+      },
+      "set-pose": {
+        "doc": "Changes the entity's pose, affecting its animation and hitbox.",
+        "group": "Display & naming"
+      },
+      "get-name": {
+        "doc": "Returns the entity's display name, or its default type name if no custom name is set.",
+        "group": "Display & naming"
+      },
+      "set-custom-name": {
+        "doc": "Sets a custom name on this entity.",
+        "group": "Display & naming"
+      },
+      "clear-custom-name": {
+        "doc": "Removes the entity's custom name and reverts to its default name.",
+        "group": "Display & naming"
+      },
+      "get-custom-name": {
+        "doc": "Returns the entity's custom name if one is set, or none otherwise.",
+        "group": "Display & naming"
+      },
+      "set-custom-name-visible": {
+        "doc": "Sets whether the entity's custom name tag always shows above it.",
+        "group": "Display & naming"
+      },
+      "is-custom-name-visible": {
+        "doc": "Returns true if the entity's custom name tag is set to always be visible.",
+        "group": "Display & naming"
+      },
+      "is-invisible": {
+        "doc": "Returns true if the entity is currently invisible.",
+        "group": "Display & naming"
+      },
+      "set-invisible": {
+        "doc": "Makes the entity invisible or visible again.",
+        "group": "Display & naming"
+      },
+      "is-glowing": {
+        "doc": "Returns true if the entity has a glowing outline visible through blocks.",
+        "group": "Display & naming"
+      },
+      "set-glowing": {
+        "doc": "Turns the entity's glowing outline effect on or off.",
+        "group": "Display & naming"
+      },
+      "is-silent": {
+        "doc": "Returns true if the entity is muted and makes no sound effects.",
+        "group": "Display & naming"
+      },
+      "set-silent": {
+        "doc": "Mutes or unmutes the entity's sound effects.",
+        "group": "Display & naming"
+      },
+      "is-sneaking": {
+        "doc": "Returns true if the entity is currently sneaking (crouching).",
+        "group": "Movement & state"
+      },
+      "set-sneaking": {
+        "doc": "Sets whether the entity is sneaking (crouching).",
+        "group": "Movement & state"
+      },
+      "is-sprinting": {
+        "doc": "Returns true if the entity is currently sprinting.",
+        "group": "Movement & state"
+      },
+      "set-sprinting": {
+        "doc": "Sets whether the entity is sprinting.",
+        "group": "Movement & state"
+      },
+      "is-swimming": {
+        "doc": "Returns true if the entity is currently in the swimming state.",
+        "group": "Movement & state"
+      },
+      "set-swimming": {
+        "doc": "Sets whether the entity is in the swimming state.",
+        "group": "Movement & state"
+      },
+      "is-fall-flying": {
+        "doc": "Returns true if the entity is gliding with an elytra.",
+        "group": "Movement & state"
+      },
+      "set-fall-flying": {
+        "doc": "Starts or stops elytra gliding state on this entity.",
+        "group": "Movement & state"
+      },
+      "is-invulnerable": {
+        "doc": "Returns true if the entity ignores damage (such as in Creative mode or by tag).",
+        "group": "Movement & state"
+      },
+      "set-invulnerable": {
+        "doc": "Makes the entity immune to normal damage or vulnerable again.",
+        "group": "Movement & state"
+      },
+      "get-ticks-lived": {
+        "doc": "Returns how many server ticks this entity has been alive.",
+        "group": "Movement & state"
+      },
+      "set-ticks-lived": {
+        "doc": "Sets the entity's lived age counter in server ticks.",
+        "group": "Movement & state"
+      },
+      "get-portal-cooldown": {
+        "doc": "Returns the remaining ticks before this entity can travel through a portal again.",
+        "group": "Movement & state"
+      },
+      "set-portal-cooldown": {
+        "doc": "Sets how many ticks the entity must wait before using a portal again.",
+        "group": "Movement & state"
+      },
+      "get-fire-ticks": {
+        "doc": "Returns the remaining fire duration in ticks (positive means burning).",
+        "group": "Fire, air & liquids"
+      },
+      "set-fire-ticks": {
+        "doc": "Sets how many ticks the entity stays on fire (0 or negative extinguishes it).",
+        "group": "Fire, air & liquids"
+      },
+      "is-on-fire": {
+        "doc": "Returns true if the entity is currently burning.",
+        "group": "Fire, air & liquids"
+      },
+      "set-on-fire": {
+        "doc": "Ignites or extinguishes the entity.",
+        "group": "Fire, air & liquids"
+      },
+      "has-visual-fire": {
+        "doc": "Returns true if the visual fire overlay is forced on this entity.",
+        "group": "Fire, air & liquids"
+      },
+      "set-visual-fire": {
+        "doc": "Shows or hides the visual fire effect on this entity.",
+        "group": "Fire, air & liquids"
+      },
+      "get-remaining-air": {
+        "doc": "Returns the entity's remaining underwater breath in ticks.",
+        "group": "Fire, air & liquids"
+      },
+      "set-remaining-air": {
+        "doc": "Sets the entity's remaining underwater breath in ticks.",
+        "group": "Fire, air & liquids"
+      },
+      "get-max-air": {
+        "doc": "Returns the maximum underwater breath capacity in ticks (300 by default).",
+        "group": "Fire, air & liquids"
+      },
+      "is-in-water": {
+        "doc": "Returns true if the entity is currently touching water.",
+        "group": "Fire, air & liquids"
+      },
+      "is-in-lava": {
+        "doc": "Returns true if the entity is currently touching lava.",
+        "group": "Fire, air & liquids"
+      },
+      "is-in-water-or-rain": {
+        "doc": "Returns true if the entity is touching water or standing in rain.",
+        "group": "Fire, air & liquids"
+      },
+      "get-nearby-entities": {
+        "doc": "Returns all other entities inside a box extending x, y, and z blocks from this entity.",
+        "group": "Passengers & nearby"
+      },
+      "get-vehicle": {
+        "doc": "Returns the entity this one is currently riding, or none if not riding.",
+        "group": "Passengers & nearby"
+      },
+      "set-vehicle": {
+        "doc": "Mounts this entity onto the given vehicle, or dismounts it if none is passed.",
+        "group": "Passengers & nearby"
+      },
+      "get-passengers": {
+        "doc": "Returns a list of entities currently riding on this entity.",
+        "group": "Passengers & nearby"
+      },
+      "add-passenger": {
+        "doc": "Mounts the given entity as a passenger on this entity.",
+        "group": "Passengers & nearby"
+      },
+      "remove-passenger": {
+        "doc": "Dismounts a specific passenger entity from this entity.",
+        "group": "Passengers & nearby"
+      },
+      "eject-passengers": {
+        "doc": "Dismounts all passengers currently riding this entity.",
+        "group": "Passengers & nearby"
+      }
+    },
+    "living-entity": {
+      "get-health": {
+        "doc": "Returns the entity's current health points (20 is full player health).",
+        "group": "Health & combat"
+      },
+      "set-health": {
+        "doc": "Sets the entity's current health points directly without triggering a damage event.",
+        "group": "Health & combat"
+      },
+      "get-max-health": {
+        "doc": "Returns the entity's maximum health points.",
+        "group": "Health & combat"
+      },
+      "set-max-health": {
+        "doc": "Sets the entity's maximum health attribute base value.",
+        "group": "Health & combat"
+      },
+      "heal": {
+        "doc": "Restores up to the given amount of health points, capped at max health.",
+        "group": "Health & combat"
+      },
+      "damage": {
+        "doc": "Deals the given damage amount to this entity using the specified damage type.",
+        "group": "Health & combat"
+      },
+      "is-dead": {
+        "doc": "Returns true if this living entity is dead or has been removed.",
+        "group": "Health & combat"
+      },
+      "get-absorption": {
+        "doc": "Returns the entity's current golden absorption shield hearts in health points.",
+        "group": "Health & combat"
+      },
+      "set-absorption": {
+        "doc": "Sets the entity's golden absorption shield points.",
+        "group": "Health & combat"
+      },
+      "get-attribute-value": {
+        "doc": "Returns the final value of an attribute after applying all modifiers.",
+        "group": "Attributes"
+      },
+      "get-attribute-base": {
+        "doc": "Returns the base value of an attribute before any modifiers.",
+        "group": "Attributes"
+      },
+      "set-attribute-base": {
+        "doc": "Sets the base value of an attribute and syncs the change to clients.",
+        "group": "Attributes"
+      },
+      "add-attribute-modifier": {
+        "doc": "Adds or replaces a modifier (such as speed or armor bonus) on an attribute.",
+        "group": "Attributes"
+      },
+      "remove-attribute-modifier": {
+        "doc": "Removes the attribute modifier with the given string ID.",
+        "group": "Attributes"
+      },
+      "get-attribute-modifiers": {
+        "doc": "Returns all modifiers currently applied to the given attribute.",
+        "group": "Attributes"
+      },
+      "reset-attribute": {
+        "doc": "Removes all custom changes and resets the given attribute to default.",
+        "group": "Attributes"
+      },
+      "reset-all-attributes": {
+        "doc": "Resets all attributes and active status effects on this entity.",
+        "group": "Attributes"
+      },
+      "get-equipment": {
+        "doc": "Returns a copy of the item equipped in the given slot, or none if empty.",
+        "group": "Equipment"
+      },
+      "set-equipment": {
+        "doc": "Places an item stack into the given equipment slot, or clears it if none.",
+        "group": "Equipment"
+      },
+      "clear-equipment": {
+        "doc": "Removes all equipped items from every armor and hand slot.",
+        "group": "Equipment"
+      },
+      "get-age": {
+        "doc": "Returns the entity's age counter in ticks (negative values indicate a baby mob).",
+        "group": "Age & messaging"
+      },
+      "set-age": {
+        "doc": "Sets the entity's age counter in ticks (negative values make ageable mobs babies).",
+        "group": "Age & messaging"
+      },
+      "send-system-message": {
+        "doc": "Sends a system chat message if this living entity is a player.",
+        "group": "Age & messaging"
+      }
+    },
+    "mob": {
+      "add-ai-goal": {
+        "doc": "Adds a built-in AI behavior goal to this mob at the given priority (lower runs first).",
+        "group": "AI & targeting"
+      },
+      "add-custom-ai-goal": {
+        "doc": "Registers a plugin-handled custom AI goal by ID at the given priority.",
+        "group": "AI & targeting"
+      },
+      "clear-ai-goals": {
+        "doc": "Removes all AI goals from this mob so it stops running built-in behaviors.",
+        "group": "AI & targeting"
+      },
+      "set-ai-disabled": {
+        "doc": "Enables or disables the mob's AI brain (NoAI), freezing autonomous actions.",
+        "group": "AI & targeting"
+      },
+      "is-ai-disabled": {
+        "doc": "Returns true if the mob's AI is disabled.",
+        "group": "AI & targeting"
+      },
+      "set-target": {
+        "doc": "Sets the entity this mob will pursue and attack, or clears it if none.",
+        "group": "AI & targeting"
+      },
+      "get-target": {
+        "doc": "Returns the entity this mob is currently targeting, or none if idle.",
+        "group": "AI & targeting"
+      },
+      "navigate-to-pos": {
+        "doc": "Starts pathfinding toward the given world coordinates at the specified speed.",
+        "group": "Pathfinding & navigation"
+      },
+      "navigate-to-entity": {
+        "doc": "Starts pathfinding toward the target entity and turns the mob's head toward it.",
+        "group": "Pathfinding & navigation"
+      },
+      "stop-navigation": {
+        "doc": "Cancels the mob's current pathfinding movement immediately.",
+        "group": "Pathfinding & navigation"
+      },
+      "is-navigating": {
+        "doc": "Returns true if the mob is currently following a navigation path.",
+        "group": "Pathfinding & navigation"
+      },
+      "has-reached-destination": {
+        "doc": "Returns true if the mob's navigator is idle and has no active path.",
+        "group": "Pathfinding & navigation"
+      },
+      "set-navigation-speed": {
+        "doc": "Updates the movement speed of the mob's active navigation path.",
+        "group": "Pathfinding & navigation"
+      },
+      "can-reach": {
+        "doc": "Returns true if the mob can pathfind within max-distance blocks of the position.",
+        "group": "Pathfinding & navigation"
+      },
+      "set-pathfinding-malus": {
+        "doc": "Sets the pathfinding cost penalty for a block type (negative makes it avoided).",
+        "group": "Pathfinding & navigation"
+      },
+      "get-pathfinding-malus": {
+        "doc": "Returns the pathfinding cost penalty for the given block or node type.",
+        "group": "Pathfinding & navigation"
+      },
+      "look-at": {
+        "doc": "Makes the mob's head turn to look at the given world position.",
+        "group": "Pathfinding & navigation"
+      },
+      "look-at-entity": {
+        "doc": "Makes the mob's head turn to look at the given entity.",
+        "group": "Pathfinding & navigation"
+      }
+    }
+  },
+  "block-entity": {
+    "block-entity": {
+      "resource-location": {
+        "doc": "Returns the block entity's namespaced ID string (such as 'minecraft:chest').",
+        "group": ""
+      },
+      "get-position": {
+        "doc": "Returns the (x, y, z) block coordinates of this block entity in the world.",
+        "group": ""
+      },
+      "get-id": {
+        "doc": "Returns the numeric runtime ID of this block entity.",
+        "group": ""
+      },
+      "is-dirty": {
+        "doc": "Returns true if this block entity has unsaved changes waiting to be written to disk.",
+        "group": ""
+      },
+      "clear-dirty": {
+        "doc": "Clears the unsaved changes flag on this block entity.",
+        "group": ""
+      }
+    },
+    "container-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this container handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-size": {
+        "doc": "Returns the total number of item slots in this container.",
+        "group": ""
+      },
+      "is-empty": {
+        "doc": "Returns true if every slot in this container is empty.",
+        "group": ""
+      },
+      "get-stack": {
+        "doc": "Returns a copy of the item stack in the given slot index, or none if empty.",
+        "group": ""
+      },
+      "set-stack": {
+        "doc": "Replaces the item in the given slot index, or clears the slot if none is passed.",
+        "group": ""
+      },
+      "remove-stack": {
+        "doc": "Removes and returns the item stack from the given slot index, or none if empty.",
+        "group": ""
+      },
+      "clear": {
+        "doc": "Empties all item slots in this container and marks it dirty.",
+        "group": ""
+      }
+    },
+    "command-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this command block handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "last-output": {
+        "doc": "Returns the text of the last command execution output, or an empty string.",
+        "group": ""
+      },
+      "track-output": {
+        "doc": "Returns true if this command block records its previous command output.",
+        "group": ""
+      },
+      "success-count": {
+        "doc": "Returns how many times the command succeeded on its most recent execution.",
+        "group": ""
+      },
+      "command": {
+        "doc": "Returns the command string stored inside this command block.",
+        "group": ""
+      },
+      "auto": {
+        "doc": "Returns true if this command block is set to Always Active (runs without redstone).",
+        "group": ""
+      },
+      "condition-met": {
+        "doc": "Returns true if this conditional command block satisfied the previous block's check.",
+        "group": ""
+      },
+      "powered": {
+        "doc": "Returns true if this command block is currently receiving redstone power.",
+        "group": ""
+      }
+    },
+    "sign-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this sign handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-front-text": {
+        "doc": "Returns the lines, dye color, and glow state on the front side of this sign.",
+        "group": ""
+      },
+      "set-front-text": {
+        "doc": "Updates the lines, dye color, and glow state on the front side of this sign.",
+        "group": ""
+      },
+      "get-back-text": {
+        "doc": "Returns the lines, dye color, and glow state on the back side of this sign.",
+        "group": ""
+      },
+      "set-back-text": {
+        "doc": "Updates the lines, dye color, and glow state on the back side of this sign.",
+        "group": ""
+      },
+      "is-waxed": {
+        "doc": "Returns true if honeycomb was applied to lock this sign from player edits.",
+        "group": ""
+      },
+      "set-waxed": {
+        "doc": "Locks or unlocks this sign from player edits (same effect as waxing with honeycomb).",
+        "group": ""
+      }
+    },
+    "hanging-sign-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this hanging sign handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-front-text": {
+        "doc": "Returns the lines, dye color, and glow state on the front side of this hanging sign.",
+        "group": ""
+      },
+      "set-front-text": {
+        "doc": "Updates the lines, dye color, and glow state on the front side of this hanging sign.",
+        "group": ""
+      },
+      "get-back-text": {
+        "doc": "Returns the lines, dye color, and glow state on the back side of this hanging sign.",
+        "group": ""
+      },
+      "set-back-text": {
+        "doc": "Updates the lines, dye color, and glow state on the back side of this hanging sign.",
+        "group": ""
+      },
+      "is-waxed": {
+        "doc": "Returns true if honeycomb was applied to lock this hanging sign from player edits.",
+        "group": ""
+      },
+      "set-waxed": {
+        "doc": "Locks or unlocks this hanging sign from player edits (same effect as waxing with honeycomb).",
+        "group": ""
+      }
+    },
+    "jukebox-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this jukebox handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-container": {
+        "doc": "Returns the container handle for reading and editing slots inside this jukebox.",
+        "group": ""
+      },
+      "is-playing": {
+        "doc": "Returns true if a music disc is currently playing in this jukebox.",
+        "group": ""
+      },
+      "stop-playing": {
+        "doc": "Stops the music disc currently playing in this jukebox.",
+        "group": ""
+      },
+      "start-playing": {
+        "doc": "Starts playback of the inserted disc for the specified length in ticks.",
+        "group": ""
+      }
+    },
+    "chest-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this chest handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-container": {
+        "doc": "Returns the container handle for reading and editing slots inside this chest.",
+        "group": ""
+      },
+      "viewer-count": {
+        "doc": "Returns the number of players who currently have this chest open.",
+        "group": ""
+      }
+    },
+    "trapped-chest-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this trapped chest handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-container": {
+        "doc": "Returns the container handle for reading and editing slots inside this trapped chest.",
+        "group": ""
+      },
+      "viewer-count": {
+        "doc": "Returns the number of players who currently have this trapped chest open.",
+        "group": ""
+      }
+    },
+    "barrel-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this barrel handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-container": {
+        "doc": "Returns the container handle for reading and editing slots inside this barrel.",
+        "group": ""
+      },
+      "viewer-count": {
+        "doc": "Returns the number of players who currently have this barrel open.",
+        "group": ""
+      }
+    },
+    "shulker-box-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this shulker box handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-container": {
+        "doc": "Returns the container handle for reading and editing slots inside this shulker box.",
+        "group": ""
+      },
+      "viewer-count": {
+        "doc": "Returns the number of players who currently have this shulker box open.",
+        "group": ""
+      }
+    },
+    "ender-chest-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this ender chest handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "viewer-count": {
+        "doc": "Returns the number of players who currently have this ender chest open.",
+        "group": ""
+      }
+    },
+    "mob-spawner-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this mob spawner handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-spawn-count": {
+        "doc": "Returns the maximum number of mobs this spawner tries to spawn per cycle.",
+        "group": ""
+      },
+      "get-spawn-range": {
+        "doc": "Returns the horizontal radius in blocks around the spawner where mobs can appear.",
+        "group": ""
+      },
+      "get-delay": {
+        "doc": "Returns how many ticks remain until this spawner's next spawn attempt.",
+        "group": ""
+      }
+    },
+    "map-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this map block entity handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-map-id": {
+        "doc": "Returns the numeric map ID displayed by this map block entity.",
+        "group": ""
+      },
+      "set-map-id": {
+        "doc": "Sets the numeric map ID displayed by this map block entity.",
+        "group": ""
+      },
+      "get-colors": {
+        "doc": "Returns the 128x128 grid of map color palette bytes (16,384 bytes total).",
+        "group": ""
+      },
+      "set-colors": {
+        "doc": "Updates the 128x128 map canvas from raw palette bytes, RGB (x3), or RGBA (x4) data.",
+        "group": ""
+      },
+      "set-pixel": {
+        "doc": "Sets the map color palette byte at canvas pixel coordinates (x, y) from 0 to 127.",
+        "group": ""
+      },
+      "get-pixel": {
+        "doc": "Returns the map color palette byte at canvas pixel coordinates (x, y) from 0 to 127.",
+        "group": ""
+      },
+      "update": {
+        "doc": "Broadcasts the current map canvas and ID to all connected players.",
+        "group": ""
+      },
+      "stream-frame": {
+        "doc": "Replaces the map colors with frame-data and broadcasts the new frame to all players.",
+        "group": ""
+      }
+    },
+    "banner-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this banner handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-custom-name": {
+        "doc": "Returns the banner's custom name string if set, or none otherwise.",
+        "group": ""
+      }
+    },
+    "beacon-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this beacon handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-container": {
+        "doc": "Returns the container handle for reading and editing slots inside this beacon.",
+        "group": ""
+      },
+      "get-primary-effect": {
+        "doc": "Returns the numeric status effect ID of the beacon's primary power, or -1 if none.",
+        "group": ""
+      },
+      "get-secondary-effect": {
+        "doc": "Returns the numeric status effect ID of the beacon's secondary power, or -1 if none.",
+        "group": ""
+      },
+      "get-levels": {
+        "doc": "Returns the number of active pyramid tiers (0 to 4) beneath this beacon.",
+        "group": ""
+      }
+    },
+    "bed-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this bed handle into a generic block-entity handle.",
+        "group": ""
+      }
+    },
+    "beehive-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this beehive handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-bee-count": {
+        "doc": "Returns how many bees are currently sheltered inside this hive or nest.",
+        "group": ""
+      }
+    },
+    "bell-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this bell handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "is-ringing": {
+        "doc": "Returns true if this bell is currently swinging and ringing.",
+        "group": ""
+      },
+      "get-ring-ticks": {
+        "doc": "Returns how many ticks this bell has been ringing in its current swing.",
+        "group": ""
+      }
+    },
+    "blasting-furnace-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this blast furnace handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-container": {
+        "doc": "Returns the container handle for reading and editing slots inside this blast furnace.",
+        "group": ""
+      },
+      "get-cooking-time-spent": {
+        "doc": "Returns how many ticks the current item in this blast furnace has cooked so far.",
+        "group": ""
+      },
+      "get-cooking-total-time": {
+        "doc": "Returns the total ticks required to finish cooking the current item in this blast furnace.",
+        "group": ""
+      },
+      "get-lit-time-remaining": {
+        "doc": "Returns how many ticks of fuel burn time remain in this blast furnace.",
+        "group": ""
+      },
+      "get-lit-total-time": {
+        "doc": "Returns the total burn duration in ticks of the fuel item currently powering this blast furnace.",
+        "group": ""
+      },
+      "is-burning": {
+        "doc": "Returns true if this blast furnace is currently lit and burning fuel.",
+        "group": ""
+      }
+    },
+    "furnace-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this furnace handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-container": {
+        "doc": "Returns the container handle for reading and editing slots inside this furnace.",
+        "group": ""
+      },
+      "get-cooking-time-spent": {
+        "doc": "Returns how many ticks the current item in this furnace has cooked so far.",
+        "group": ""
+      },
+      "get-cooking-total-time": {
+        "doc": "Returns the total ticks required to finish cooking the current item in this furnace.",
+        "group": ""
+      },
+      "get-lit-time-remaining": {
+        "doc": "Returns how many ticks of fuel burn time remain in this furnace.",
+        "group": ""
+      },
+      "get-lit-total-time": {
+        "doc": "Returns the total burn duration in ticks of the fuel item currently powering this furnace.",
+        "group": ""
+      },
+      "is-burning": {
+        "doc": "Returns true if this furnace is currently lit and burning fuel.",
+        "group": ""
+      }
+    },
+    "smoker-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this smoker handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-container": {
+        "doc": "Returns the container handle for reading and editing slots inside this smoker.",
+        "group": ""
+      },
+      "get-cooking-time-spent": {
+        "doc": "Returns how many ticks the current item in this smoker has cooked so far.",
+        "group": ""
+      },
+      "get-cooking-total-time": {
+        "doc": "Returns the total ticks required to finish cooking the current item in this smoker.",
+        "group": ""
+      },
+      "get-lit-time-remaining": {
+        "doc": "Returns how many ticks of fuel burn time remain in this smoker.",
+        "group": ""
+      },
+      "get-lit-total-time": {
+        "doc": "Returns the total burn duration in ticks of the fuel item currently powering this smoker.",
+        "group": ""
+      },
+      "is-burning": {
+        "doc": "Returns true if this smoker is currently lit and burning fuel.",
+        "group": ""
+      }
+    },
+    "brewing-stand-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this brewing stand handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-container": {
+        "doc": "Returns the container handle for reading and editing slots inside this brewing stand.",
+        "group": ""
+      },
+      "get-brew-time": {
+        "doc": "Returns how many ticks remain until the current brewing cycle finishes.",
+        "group": ""
+      },
+      "get-fuel": {
+        "doc": "Returns the remaining blaze powder fuel charge in this brewing stand.",
+        "group": ""
+      }
+    },
+    "brushable-block-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this suspicious sand or gravel block handle into a generic block-entity handle.",
+        "group": ""
+      }
+    },
+    "calibrated-sculk-sensor-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this calibrated sculk sensor handle into a generic block-entity handle.",
+        "group": ""
+      }
+    },
+    "campfire-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this campfire handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-container": {
+        "doc": "Returns the container handle for reading and editing slots inside this campfire.",
+        "group": ""
+      }
+    },
+    "chiseled-bookshelf-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this chiseled bookshelf handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-container": {
+        "doc": "Returns the container handle for reading and editing slots inside this chiseled bookshelf.",
+        "group": ""
+      },
+      "get-last-interacted-slot": {
+        "doc": "Returns the slot index (0 to 5) last touched by a player, or -1 if none.",
+        "group": ""
+      }
+    },
+    "comparator-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this redstone comparator handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-output-signal": {
+        "doc": "Returns the stored redstone output signal strength (0 to 15).",
+        "group": ""
+      }
+    },
+    "conduit-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this conduit handle into a generic block-entity handle.",
+        "group": ""
+      }
+    },
+    "copper-golem-statue-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this copper golem statue handle into a generic block-entity handle.",
+        "group": ""
+      }
+    },
+    "crafter-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this crafter handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-container": {
+        "doc": "Returns the container handle for reading and editing slots inside this crafter.",
+        "group": ""
+      },
+      "get-crafting-ticks-remaining": {
+        "doc": "Returns how many ticks remain before this crafter finishes crafting.",
+        "group": ""
+      },
+      "is-triggered": {
+        "doc": "Returns true if this crafter is currently triggered by a redstone signal.",
+        "group": ""
+      }
+    },
+    "creaking-heart-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this creaking heart handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-creaking-uuid": {
+        "doc": "Returns the UUID string of the linked creaking mob, or none if none is spawned.",
+        "group": ""
+      }
+    },
+    "daylight-detector-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this daylight detector handle into a generic block-entity handle.",
+        "group": ""
+      }
+    },
+    "decorated-pot-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this decorated pot handle into a generic block-entity handle.",
+        "group": ""
+      }
+    },
+    "dispenser-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this dispenser handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-container": {
+        "doc": "Returns the container handle for reading and editing slots inside this dispenser.",
+        "group": ""
+      }
+    },
+    "dropper-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this dropper handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-container": {
+        "doc": "Returns the container handle for reading and editing slots inside this dropper.",
+        "group": ""
+      }
+    },
+    "enchanting-table-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this enchanting table handle into a generic block-entity handle.",
+        "group": ""
+      }
+    },
+    "end-gateway-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this end gateway handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-age": {
+        "doc": "Returns how many ticks this end gateway has existed in the world.",
+        "group": ""
+      },
+      "is-exact-teleport": {
+        "doc": "Returns true if this gateway teleports entities directly to the exit coordinates.",
+        "group": ""
+      }
+    },
+    "end-portal-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this end portal handle into a generic block-entity handle.",
+        "group": ""
+      }
+    },
+    "hopper-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this hopper handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-container": {
+        "doc": "Returns the container handle for reading and editing slots inside this hopper.",
+        "group": ""
+      },
+      "get-cooldown": {
+        "doc": "Returns how many ticks remain before this hopper can transfer its next item.",
+        "group": ""
+      }
+    },
+    "jigsaw-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this jigsaw block handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-name": {
+        "doc": "Returns the jigsaw block's connection name used to match target connectors.",
+        "group": ""
+      },
+      "get-target": {
+        "doc": "Returns the target connector name this jigsaw block looks for when generating.",
+        "group": ""
+      },
+      "get-pool": {
+        "doc": "Returns the template pool ID from which structures are selected.",
+        "group": ""
+      },
+      "get-final-state": {
+        "doc": "Returns the block state string this jigsaw turns into after world generation.",
+        "group": ""
+      },
+      "get-selection-priority": {
+        "doc": "Returns the priority controlling which jigsaw piece gets picked first.",
+        "group": ""
+      },
+      "get-placement-priority": {
+        "doc": "Returns the priority controlling the order in which child pieces are placed.",
+        "group": ""
+      }
+    },
+    "lectern-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this lectern handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-container": {
+        "doc": "Returns the container handle for reading and editing slots inside this lectern.",
+        "group": ""
+      },
+      "get-page": {
+        "doc": "Returns the zero-based page index currently open on this lectern.",
+        "group": ""
+      }
+    },
+    "piston-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this moving piston handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-progress": {
+        "doc": "Returns how far the piston movement has progressed from 0.0 to 1.0.",
+        "group": ""
+      },
+      "is-extending": {
+        "doc": "Returns true if the piston is pushing out, or false if retracting.",
+        "group": ""
+      },
+      "is-source": {
+        "doc": "Returns true if this block entity represents the piston head itself rather than a pushed block.",
+        "group": ""
+      }
+    },
+    "potent-sulfur-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this potent sulfur block handle into a generic block-entity handle.",
+        "group": ""
+      }
+    },
+    "sculk-catalyst-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this sculk catalyst handle into a generic block-entity handle.",
+        "group": ""
+      }
+    },
+    "sculk-sensor-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this sculk sensor handle into a generic block-entity handle.",
+        "group": ""
+      }
+    },
+    "sculk-shrieker-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this sculk shrieker handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-warning-level": {
+        "doc": "Returns the current warden warning level stored on this sculk shrieker.",
+        "group": ""
+      }
+    },
+    "shelf-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this shelf handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-container": {
+        "doc": "Returns the container handle for reading and editing slots inside this shelf.",
+        "group": ""
+      }
+    },
+    "skull-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this mob head or skull handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-note-block-sound": {
+        "doc": "Returns the custom sound event ID played when placed on a note block, or none.",
+        "group": ""
+      }
+    },
+    "structure-block-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this structure block handle into a generic block-entity handle.",
+        "group": ""
+      },
+      "get-name": {
+        "doc": "Returns the structure template name configured on this structure block.",
+        "group": ""
+      },
+      "get-author": {
+        "doc": "Returns the author name saved in this structure block's metadata.",
+        "group": ""
+      },
+      "get-mode": {
+        "doc": "Returns the structure block's current mode (Save, Load, Corner, or Data).",
+        "group": ""
+      },
+      "get-integrity": {
+        "doc": "Returns the placement integrity fraction (0.0 to 1.0) controlling random block decay.",
+        "group": ""
+      },
+      "get-seed": {
+        "doc": "Returns the random seed used when applying structure integrity decay.",
+        "group": ""
+      }
+    },
+    "test-block-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this test block handle into a generic block-entity handle.",
+        "group": ""
+      }
+    },
+    "test-instance-block-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this test instance block handle into a generic block-entity handle.",
+        "group": ""
+      }
+    },
+    "trial-spawner-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this trial spawner handle into a generic block-entity handle.",
+        "group": ""
+      }
+    },
+    "vault-block-entity": {
+      "get-block-entity": {
+        "doc": "Converts this vault handle into a generic block-entity handle.",
+        "group": ""
+      }
+    }
+  },
+  "gametest": {
+    "gametest": {
+      "register-async": {
+        "doc": "Registers an async GameTest function and returns a builder to configure it.",
+        "group": ""
+      },
+      "set-after-batch-callback": {
+        "doc": "Registers a callback that runs after all tests in the named batch finish.",
+        "group": ""
+      },
+      "set-before-batch-callback": {
+        "doc": "Registers a callback that runs before any test in the named batch starts.",
+        "group": ""
+      },
+      "spawn-simulated-player": {
+        "doc": "Spawns a simulated player at the given dimension coordinates with a name and game mode.",
+        "group": ""
+      }
+    },
+    "sculk-spreader": {
+      "get-max-charge": {
+        "doc": "Returns the maximum sculk charge a single cursor on this spreader can hold.",
+        "group": ""
+      },
+      "add-cursors-with-offset": {
+        "doc": "Adds a new sculk cursor at the given offset from the spreader with the specified charge.",
+        "group": ""
+      },
+      "get-cursor-position": {
+        "doc": "Returns the block position of the sculk cursor at the given index.",
+        "group": ""
+      },
+      "get-number-of-cursors": {
+        "doc": "Returns how many active sculk cursors are currently tracked by this spreader.",
+        "group": ""
+      },
+      "get-total-charge": {
+        "doc": "Returns the combined sculk charge across all cursors in this spreader.",
+        "group": ""
+      }
+    },
+    "registration-builder": {
+      "batch": {
+        "doc": "Assigns this test to a named batch so tests in the same batch can run together.",
+        "group": ""
+      },
+      "max-attempts": {
+        "doc": "Sets how many times this test can run before being marked as failed.",
+        "group": ""
+      },
+      "max-ticks": {
+        "doc": "Sets the maximum number of ticks this test may run before timing out.",
+        "group": ""
+      },
+      "padding": {
+        "doc": "Sets the empty block margin placed around the test structure.",
+        "group": ""
+      },
+      "required": {
+        "doc": "Marks whether a failure in this test fails the overall test suite.",
+        "group": ""
+      },
+      "required-successful-attempts": {
+        "doc": "Sets how many attempts must pass for this test to be considered successful.",
+        "group": ""
+      },
+      "rotate-test": {
+        "doc": "Sets whether the test runner can rotate this test structure across orientations.",
+        "group": ""
+      },
+      "setup-ticks": {
+        "doc": "Sets how many ticks to wait after placing the structure before starting the test.",
+        "group": ""
+      },
+      "structure-location": {
+        "doc": "Sets the world block position and optional dimension where the test structure sits.",
+        "group": ""
+      },
+      "structure-name": {
+        "doc": "Sets the structure template name (such as 'namespace:test_name') to load for this test.",
+        "group": ""
+      }
+    },
+    "game-test-sequence": {
+      "then-execute": {
+        "doc": "Runs the given callback on the next step of the test sequence.",
+        "group": ""
+      },
+      "then-execute-after": {
+        "doc": "Waits the given number of ticks, then runs the callback.",
+        "group": ""
+      },
+      "then-execute-for": {
+        "doc": "Runs the callback repeatedly on every tick for the given tick count.",
+        "group": ""
+      },
+      "then-fail": {
+        "doc": "Fails the test immediately with the given error message when this step runs.",
+        "group": ""
+      },
+      "then-idle": {
+        "doc": "Pauses the sequence for the given number of ticks before continuing.",
+        "group": ""
+      },
+      "then-succeed": {
+        "doc": "Marks the test as passed when the sequence reaches this step.",
+        "group": ""
+      },
+      "then-wait": {
+        "doc": "Keeps retrying the callback each tick until it succeeds without failing, then continues.",
+        "group": ""
+      },
+      "then-wait-after": {
+        "doc": "Waits delay-ticks, then retries the callback each tick until it succeeds.",
+        "group": ""
+      }
+    },
+    "simulated-player": {
+      "as-player": {
+        "doc": "Converts this simulated player into a standard player handle.",
+        "group": "Player & state"
+      },
+      "get-head-rotation": {
+        "doc": "Returns the simulated player's head rotation as (pitch, yaw) in a vector2.",
+        "group": "Player & state"
+      },
+      "get-is-sprinting": {
+        "doc": "Returns true if the simulated player is currently sprinting.",
+        "group": "Player & state"
+      },
+      "set-is-sprinting": {
+        "doc": "Starts or stops sprinting on the simulated player.",
+        "group": "Player & state"
+      },
+      "chat": {
+        "doc": "Sends a chat message from the simulated player.",
+        "group": "Player & state"
+      },
+      "disconnect": {
+        "doc": "Disconnects and removes the simulated player from the world.",
+        "group": "Player & state"
+      },
+      "respawn": {
+        "doc": "Respawns the simulated player if dead, returning true on success.",
+        "group": "Player & state"
+      },
+      "look-at-block": {
+        "doc": "Turns the simulated player's view toward the given test-relative block position.",
+        "group": "Movement & looking"
+      },
+      "look-at-entity": {
+        "doc": "Turns the simulated player's view toward the given entity.",
+        "group": "Movement & looking"
+      },
+      "look-at-location": {
+        "doc": "Turns the simulated player's view toward the given test-relative coordinates.",
+        "group": "Movement & looking"
+      },
+      "move": {
+        "doc": "Moves the simulated player along world west-east and north-south directions at an optional speed.",
+        "group": "Movement & looking"
+      },
+      "move-relative": {
+        "doc": "Moves the simulated player relative to its facing direction (left-right, backward-forward).",
+        "group": "Movement & looking"
+      },
+      "move-to-block": {
+        "doc": "Walks the simulated player straight toward a block without full pathfinding.",
+        "group": "Movement & looking"
+      },
+      "move-to-location": {
+        "doc": "Walks the simulated player straight toward a position without full pathfinding.",
+        "group": "Movement & looking"
+      },
+      "navigate-to-block": {
+        "doc": "Pathfinds the simulated player to a block and returns the computed path result.",
+        "group": "Movement & looking"
+      },
+      "navigate-to-entity": {
+        "doc": "Pathfinds the simulated player to an entity and returns the computed path result.",
+        "group": "Movement & looking"
+      },
+      "navigate-to-location": {
+        "doc": "Pathfinds the simulated player to a position and returns the computed path result.",
+        "group": "Movement & looking"
+      },
+      "navigate-to-locations": {
+        "doc": "Walks the simulated player sequentially through a list of target positions.",
+        "group": "Movement & looking"
+      },
+      "rotate-body": {
+        "doc": "Rotates the simulated player's body by the given angle in degrees.",
+        "group": "Movement & looking"
+      },
+      "set-body-rotation": {
+        "doc": "Sets the simulated player's body facing angle to the given value in degrees.",
+        "group": "Movement & looking"
+      },
+      "stop-moving": {
+        "doc": "Stops any active movement or navigation on the simulated player.",
+        "group": "Movement & looking"
+      },
+      "jump": {
+        "doc": "Makes the simulated player jump, returning true if it jumped.",
+        "group": "Movement & looking"
+      },
+      "fly": {
+        "doc": "Puts the simulated player into flying mode.",
+        "group": "Movement & looking"
+      },
+      "stop-flying": {
+        "doc": "Stops flying mode on the simulated player.",
+        "group": "Movement & looking"
+      },
+      "glide": {
+        "doc": "Starts elytra gliding on the simulated player, returning true if gliding began.",
+        "group": "Movement & looking"
+      },
+      "stop-gliding": {
+        "doc": "Stops elytra gliding on the simulated player.",
+        "group": "Movement & looking"
+      },
+      "swim": {
+        "doc": "Makes the simulated player start swimming.",
+        "group": "Movement & looking"
+      },
+      "stop-swimming": {
+        "doc": "Stops swimming on the simulated player.",
+        "group": "Movement & looking"
+      },
+      "attack": {
+        "doc": "Makes the simulated player swing and attack whatever is in front of it.",
+        "group": "Inventory & actions"
+      },
+      "attack-entity": {
+        "doc": "Makes the simulated player attack the specified target entity.",
+        "group": "Inventory & actions"
+      },
+      "break-block": {
+        "doc": "Starts breaking the block at block-location from an optional face direction.",
+        "group": "Inventory & actions"
+      },
+      "stop-breaking-block": {
+        "doc": "Stops the simulated player from breaking a block.",
+        "group": "Inventory & actions"
+      },
+      "drop-selected-item": {
+        "doc": "Drops the item currently held in the simulated player's selected hotbar slot.",
+        "group": "Inventory & actions"
+      },
+      "give-item": {
+        "doc": "Gives an item stack to the simulated player, optionally selecting its hotbar slot.",
+        "group": "Inventory & actions"
+      },
+      "set-item": {
+        "doc": "Places an item stack into a specific inventory slot, optionally selecting it.",
+        "group": "Inventory & actions"
+      },
+      "interact": {
+        "doc": "Triggers a right-click interaction at whatever block or entity the player is aiming at.",
+        "group": "Inventory & actions"
+      },
+      "interact-with-block": {
+        "doc": "Right-clicks the block at block-location from an optional face direction.",
+        "group": "Inventory & actions"
+      },
+      "interact-with-entity": {
+        "doc": "Right-clicks to interact with the specified target entity.",
+        "group": "Inventory & actions"
+      },
+      "stop-interacting": {
+        "doc": "Stops any ongoing right-click interaction.",
+        "group": "Inventory & actions"
+      },
+      "start-build": {
+        "doc": "Starts repeatedly placing blocks from an optional hotbar slot.",
+        "group": "Inventory & actions"
+      },
+      "stop-build": {
+        "doc": "Stops the continuous block-placing action started by start-build.",
+        "group": "Inventory & actions"
+      },
+      "stop-using-item": {
+        "doc": "Stops using the active item and returns it if one was being used.",
+        "group": "Inventory & actions"
+      },
+      "use-item": {
+        "doc": "Makes the simulated player right-click use the given item stack.",
+        "group": "Inventory & actions"
+      },
+      "use-item-in-slot": {
+        "doc": "Makes the simulated player right-click use the item in the given inventory slot.",
+        "group": "Inventory & actions"
+      },
+      "use-item-in-slot-on-block": {
+        "doc": "Uses the item in the given slot on a block face at block-location.",
+        "group": "Inventory & actions"
+      },
+      "use-item-on-block": {
+        "doc": "Uses the given item stack on a block face at block-location.",
+        "group": "Inventory & actions"
+      }
+    },
+    "test": {
+      "assert": {
+        "doc": "Fails the test with the given message if condition is false.",
+        "group": "Assertions"
+      },
+      "assert-block-present": {
+        "doc": "Asserts that the block at block-location matches (or does not match) block-type-id.",
+        "group": "Assertions"
+      },
+      "assert-can-reach-location": {
+        "doc": "Asserts whether the given mob can pathfind to block-location.",
+        "group": "Assertions"
+      },
+      "assert-container-contains": {
+        "doc": "Asserts that the container at block-location holds a matching item stack.",
+        "group": "Assertions"
+      },
+      "assert-container-empty": {
+        "doc": "Asserts that the container at block-location has no items in any slot.",
+        "group": "Assertions"
+      },
+      "assert-entity-has-armor": {
+        "doc": "Asserts whether an entity at block-location wears the expected armor item in armor-slot.",
+        "group": "Assertions"
+      },
+      "assert-entity-has-component": {
+        "doc": "Asserts whether an entity at block-location has the specified component.",
+        "group": "Assertions"
+      },
+      "assert-entity-instance-present": {
+        "doc": "Asserts whether the specific entity handle is present at block-location.",
+        "group": "Assertions"
+      },
+      "assert-entity-instance-present-in-area": {
+        "doc": "Asserts whether the specific entity handle is anywhere inside the test area.",
+        "group": "Assertions"
+      },
+      "assert-entity-present": {
+        "doc": "Asserts whether an entity of the given type is within search-distance of block-location.",
+        "group": "Assertions"
+      },
+      "assert-entity-present-in-area": {
+        "doc": "Asserts whether at least one entity of the given type exists anywhere in the test area.",
+        "group": "Assertions"
+      },
+      "assert-entity-state": {
+        "doc": "Finds an entity at block-location and asserts that the predicate callback returns true.",
+        "group": "Assertions"
+      },
+      "assert-entity-touching": {
+        "doc": "Asserts whether an entity of the given type is touching the specified position.",
+        "group": "Assertions"
+      },
+      "assert-is-waterlogged": {
+        "doc": "Asserts whether the block at block-location is waterlogged.",
+        "group": "Assertions"
+      },
+      "assert-item-entity-count-is": {
+        "doc": "Asserts that the exact count of dropped item entities matches around block-location.",
+        "group": "Assertions"
+      },
+      "assert-item-entity-present": {
+        "doc": "Asserts whether a dropped item entity of item-type is near block-location.",
+        "group": "Assertions"
+      },
+      "assert-redstone-power": {
+        "doc": "Asserts that the block at block-location has the exact redstone power level (0 to 15).",
+        "group": "Assertions"
+      },
+      "fail": {
+        "doc": "Immediately stops and fails the test with the given error message.",
+        "group": "Test lifecycle & timing"
+      },
+      "fail-if": {
+        "doc": "Runs the callback and fails the test if it triggers a failure.",
+        "group": "Test lifecycle & timing"
+      },
+      "idle": {
+        "doc": "Returns a future that pauses test execution for tick-delay ticks.",
+        "group": "Test lifecycle & timing"
+      },
+      "is-cleaning-up": {
+        "doc": "Returns true if the test has ended and is currently cleaning up its area.",
+        "group": "Test lifecycle & timing"
+      },
+      "is-completed": {
+        "doc": "Returns true if the test has finished (either passed or failed).",
+        "group": "Test lifecycle & timing"
+      },
+      "print": {
+        "doc": "Prints a text message to the GameTest output log.",
+        "group": "Test lifecycle & timing"
+      },
+      "run-after-delay": {
+        "doc": "Schedules the callback to run once after delay-ticks have elapsed.",
+        "group": "Test lifecycle & timing"
+      },
+      "run-at-tick-time": {
+        "doc": "Schedules the callback to run once when the test reaches the given tick.",
+        "group": "Test lifecycle & timing"
+      },
+      "run-on-finish": {
+        "doc": "Registers a callback to run after the test finishes (whether it passed or failed).",
+        "group": "Test lifecycle & timing"
+      },
+      "start-sequence": {
+        "doc": "Creates a new chained GameTestSequence for scheduling ordered steps.",
+        "group": "Test lifecycle & timing"
+      },
+      "succeed": {
+        "doc": "Immediately marks the test as passed.",
+        "group": "Test lifecycle & timing"
+      },
+      "succeed-if": {
+        "doc": "Runs the callback once and marks the test as passed if it does not fail.",
+        "group": "Test lifecycle & timing"
+      },
+      "succeed-on-tick": {
+        "doc": "Marks the test as passed once the test clock reaches the given tick.",
+        "group": "Test lifecycle & timing"
+      },
+      "succeed-on-tick-when": {
+        "doc": "Checks the callback at the given tick and passes the test if it succeeds.",
+        "group": "Test lifecycle & timing"
+      },
+      "succeed-when": {
+        "doc": "Checks the callback every tick and passes the test as soon as it succeeds.",
+        "group": "Test lifecycle & timing"
+      },
+      "succeed-when-block-present": {
+        "doc": "Passes the test once the block at block-location matches (or lacks) block-type-id.",
+        "group": "Test lifecycle & timing"
+      },
+      "succeed-when-entity-has-component": {
+        "doc": "Passes the test once an entity at block-location matches the component condition.",
+        "group": "Test lifecycle & timing"
+      },
+      "succeed-when-entity-present": {
+        "doc": "Passes the test once an entity of the given type matches presence at block-location.",
+        "group": "Test lifecycle & timing"
+      },
+      "until": {
+        "doc": "Returns a future that keeps polling the callback each tick until it succeeds.",
+        "group": "Test lifecycle & timing"
+      },
+      "destroy-block": {
+        "doc": "Breaks the block at block-location, optionally dropping its item resources.",
+        "group": "World & blocks"
+      },
+      "get-dimension": {
+        "doc": "Returns the dimension (world) in which this test is running.",
+        "group": "World & blocks"
+      },
+      "get-fence-connectivity": {
+        "doc": "Returns flags showing which sides (north, south, east, west) a fence connects to.",
+        "group": "World & blocks"
+      },
+      "get-sculk-spreader": {
+        "doc": "Returns the sculk spreader at block-location if that block has one, or none.",
+        "group": "World & blocks"
+      },
+      "press-button": {
+        "doc": "Simulates pressing the button at block-location.",
+        "group": "World & blocks"
+      },
+      "pull-lever": {
+        "doc": "Flips the lever at block-location on or off.",
+        "group": "World & blocks"
+      },
+      "pulse-redstone": {
+        "doc": "Powers the block at block-location with a redstone pulse for duration ticks.",
+        "group": "World & blocks"
+      },
+      "set-block-permutation": {
+        "doc": "Places the given detailed block state at block-location.",
+        "group": "World & blocks"
+      },
+      "set-block-type": {
+        "doc": "Sets the block at block-location to the default state of block-type-id.",
+        "group": "World & blocks"
+      },
+      "set-fluid-container": {
+        "doc": "Fills a cauldron or fluid container at block-location with the specified fluid type.",
+        "group": "World & blocks"
+      },
+      "spread-from-face-toward-direction": {
+        "doc": "Triggers a multiface block (such as sculk vein or glow lichen) to spread from a face.",
+        "group": "World & blocks"
+      },
+      "trigger-internal-block-event": {
+        "doc": "Fires an internal block event (such as a piston or chest animation) at block-location.",
+        "group": "World & blocks"
+      },
+      "kill-all-entities": {
+        "doc": "Kills all entities currently inside the test area.",
+        "group": "Entities & players"
+      },
+      "on-player-jump": {
+        "doc": "Makes the specified player or mob jump by the given jump amount.",
+        "group": "Entities & players"
+      },
+      "remove-simulated-player": {
+        "doc": "Despawns and disconnects the given simulated player from the test.",
+        "group": "Entities & players"
+      },
+      "set-tnt-fuse": {
+        "doc": "Sets the remaining fuse duration in ticks on a primed TNT entity.",
+        "group": "Entities & players"
+      },
+      "spawn": {
+        "doc": "Spawns an entity of the given type centered on block-location (test-relative).",
+        "group": "Entities & players"
+      },
+      "spawn-at-location": {
+        "doc": "Spawns an entity of the given type at exact test-relative coordinates.",
+        "group": "Entities & players"
+      },
+      "spawn-item": {
+        "doc": "Spawns a dropped item entity with the given stack at exact test-relative coordinates.",
+        "group": "Entities & players"
+      },
+      "spawn-simulated-player": {
+        "doc": "Spawns a simulated player at block-location with an optional name and game mode.",
+        "group": "Entities & players"
+      },
+      "spawn-without-behaviors": {
+        "doc": "Spawns an entity at block-location with its AI behaviors disabled.",
+        "group": "Entities & players"
+      },
+      "spawn-without-behaviors-at-location": {
+        "doc": "Spawns an entity at exact test-relative coordinates with AI behaviors disabled.",
+        "group": "Entities & players"
+      },
+      "walk-to": {
+        "doc": "Commands the given mob to walk to block-location at an optional speed multiplier.",
+        "group": "Entities & players"
+      },
+      "walk-to-location": {
+        "doc": "Commands the given mob to walk to exact test-relative coordinates at an optional speed.",
+        "group": "Entities & players"
+      },
+      "get-test-direction": {
+        "doc": "Returns the facing direction of the rotated test structure.",
+        "group": "Coordinates & rotation"
+      },
+      "relative-block-location": {
+        "doc": "Converts world block coordinates into coordinates relative to the test origin.",
+        "group": "Coordinates & rotation"
+      },
+      "relative-location": {
+        "doc": "Converts exact world coordinates into coordinates relative to the test origin.",
+        "group": "Coordinates & rotation"
+      },
+      "rotate-direction": {
+        "doc": "Rotates a direction to match the current test structure's orientation.",
+        "group": "Coordinates & rotation"
+      },
+      "rotate-vector": {
+        "doc": "Rotates a 3D vector to match the current test structure's orientation.",
+        "group": "Coordinates & rotation"
+      },
+      "world-block-location": {
+        "doc": "Converts test-relative block coordinates into absolute world block coordinates.",
+        "group": "Coordinates & rotation"
+      },
+      "world-location": {
+        "doc": "Converts test-relative coordinates into absolute world coordinates.",
+        "group": "Coordinates & rotation"
+      }
+    }
+  }
+}

@@ -1,0 +1,712 @@
+{
+  "server": {
+    "server": {
+      "execute-command": {
+        "doc": "Runs a server command string as either the console or a specific player.",
+        "group": "Commands"
+      }
+    }
+  },
+  "inventory": {
+    "player-inventory": {
+      "set-helmet": {
+        "doc": "Equips an item stack in the player's helmet slot (or clears it with none) and syncs it to the client.",
+        "group": "Armor"
+      },
+      "get-chestplate": {
+        "doc": "Reads the item stack currently equipped in the player's chestplate slot, or nothing if empty.",
+        "group": "Armor"
+      },
+      "set-chestplate": {
+        "doc": "Equips an item stack in the player's chestplate slot (or clears it with none) and syncs it to the client.",
+        "group": "Armor"
+      },
+      "get-leggings": {
+        "doc": "Reads the item stack currently equipped in the player's leggings slot, or nothing if empty.",
+        "group": "Armor"
+      },
+      "set-leggings": {
+        "doc": "Equips an item stack in the player's leggings slot (or clears it with none) and syncs it to the client.",
+        "group": "Armor"
+      },
+      "get-boots": {
+        "doc": "Reads the item stack currently equipped in the player's boots slot, or nothing if empty.",
+        "group": "Armor"
+      },
+      "set-boots": {
+        "doc": "Equips an item stack in the player's boots slot (or clears it with none) and syncs it to the client.",
+        "group": "Armor"
+      },
+      "get-off-hand": {
+        "doc": "Reads the item stack held in the player's off-hand slot, or nothing if empty.",
+        "group": "Off-hand"
+      },
+      "set-off-hand": {
+        "doc": "Places an item stack in the player's off-hand slot (or clears it with none) and syncs it to the client.",
+        "group": "Off-hand"
+      }
+    },
+    "gui": {
+      "constructor": {
+        "doc": "Creates a new custom inventory window with the given screen layout (such as a chest or anvil) and title.",
+        "group": "Lifecycle"
+      },
+      "set-item": {
+        "doc": "Places an item stack at the given zero-based slot index (ignored if the slot is out of range).",
+        "group": "Slots"
+      },
+      "get-item": {
+        "doc": "Reads the item stack at the given zero-based slot index, or nothing if empty or out of range.",
+        "group": "Slots"
+      }
+    }
+  },
+  "item-stack": {
+    "item-stack": {
+      "constructor": {
+        "doc": "Creates a new item stack from an item ID (such as \"minecraft:diamond\") and count, falling back to air if unknown.",
+        "group": "Lifecycle"
+      }
+    }
+  },
+  "display": {
+    "display-entity": {
+      "from-entity": {
+        "doc": "Converts a generic entity handle into a display entity handle, or returns nothing if it is not a display.",
+        "group": "Entity"
+      },
+      "get-entity": {
+        "doc": "Returns the underlying generic entity handle for this display entity.",
+        "group": "Entity"
+      },
+      "get-transformation": {
+        "doc": "Reads the display's 3D translation offset, scale, and left/right quaternion rotations.",
+        "group": "Transform"
+      },
+      "set-transformation": {
+        "doc": "Sets the display's 3D translation offset, scale, and left/right quaternion rotations.",
+        "group": "Transform"
+      },
+      "get-interpolation-duration": {
+        "doc": "Reads how many ticks smooth visual transitions take when the display's transformation changes.",
+        "group": "Interpolation"
+      },
+      "set-interpolation-duration": {
+        "doc": "Sets how many ticks smooth visual transitions take when the display's transformation changes.",
+        "group": "Interpolation"
+      },
+      "get-interpolation-start": {
+        "doc": "Reads the delay in ticks before transformation interpolation begins.",
+        "group": "Interpolation"
+      },
+      "set-interpolation-start": {
+        "doc": "Sets the delay in ticks before transformation interpolation begins and restarts client interpolation.",
+        "group": "Interpolation"
+      },
+      "get-teleport-duration": {
+        "doc": "Reads how many ticks position and rotation teleports are smoothly interpolated over.",
+        "group": "Interpolation"
+      },
+      "set-teleport-duration": {
+        "doc": "Sets how many ticks position and rotation teleports are smoothly interpolated over.",
+        "group": "Interpolation"
+      },
+      "get-billboard": {
+        "doc": "Reads how the display rotates toward viewers (fixed, vertical, horizontal, or center).",
+        "group": "Billboard & bounds"
+      },
+      "set-billboard": {
+        "doc": "Sets how the display rotates toward viewers (fixed, vertical, horizontal, or center).",
+        "group": "Billboard & bounds"
+      },
+      "get-view-range": {
+        "doc": "Reads the view-distance multiplier controlling how far away players can see the display (default 1.0).",
+        "group": "Billboard & bounds"
+      },
+      "set-view-range": {
+        "doc": "Sets the view-distance multiplier controlling how far away players can see the display (default 1.0).",
+        "group": "Billboard & bounds"
+      },
+      "get-display-width": {
+        "doc": "Reads the culling bounding-box width in blocks used by clients to decide when to render the display.",
+        "group": "Billboard & bounds"
+      },
+      "set-display-width": {
+        "doc": "Sets the culling bounding-box width in blocks (0.0 disables frustum culling).",
+        "group": "Billboard & bounds"
+      },
+      "get-display-height": {
+        "doc": "Reads the culling bounding-box height in blocks used by clients to decide when to render the display.",
+        "group": "Billboard & bounds"
+      },
+      "set-display-height": {
+        "doc": "Sets the culling bounding-box height in blocks (0.0 disables frustum culling).",
+        "group": "Billboard & bounds"
+      },
+      "get-shadow-radius": {
+        "doc": "Reads the radius of the ground shadow cast beneath the display in blocks (0.0 for no shadow).",
+        "group": "Shadows & lighting"
+      },
+      "set-shadow-radius": {
+        "doc": "Sets the radius of the ground shadow cast beneath the display in blocks (0.0 for no shadow).",
+        "group": "Shadows & lighting"
+      },
+      "get-shadow-strength": {
+        "doc": "Reads the opacity strength of the display's ground shadow (default 1.0).",
+        "group": "Shadows & lighting"
+      },
+      "set-shadow-strength": {
+        "doc": "Sets the opacity strength of the display's ground shadow (default 1.0).",
+        "group": "Shadows & lighting"
+      },
+      "get-glow-color-override": {
+        "doc": "Reads the packed RGB outline glow color, or -1 if using the team or default glow color.",
+        "group": "Shadows & lighting"
+      },
+      "set-glow-color-override": {
+        "doc": "Sets a packed RGB outline glow color, or -1 to fall back to the team or default color.",
+        "group": "Shadows & lighting"
+      },
+      "get-brightness": {
+        "doc": "Reads the packed sky-and-block light override ((sky << 4) | block), or -1 if using world lighting.",
+        "group": "Shadows & lighting"
+      },
+      "set-brightness": {
+        "doc": "Sets the packed sky-and-block light override ((sky << 4) | block, 0 to 15 each), or -1 for world lighting.",
+        "group": "Shadows & lighting"
+      }
+    },
+    "block-display-entity": {
+      "from-entity": {
+        "doc": "Converts a generic entity handle into a block display handle, or returns nothing if it is not one.",
+        "group": "Entity"
+      },
+      "get-display": {
+        "doc": "Returns the shared display-entity handle for editing transforms, shadows, and rendering settings.",
+        "group": "Entity"
+      },
+      "get-entity": {
+        "doc": "Returns the underlying generic entity handle for this block display.",
+        "group": "Entity"
+      },
+      "get-block-state-id": {
+        "doc": "Reads the numeric block state ID currently rendered by this block display.",
+        "group": "Block state"
+      },
+      "set-block-state-id": {
+        "doc": "Sets the numeric block state ID rendered by this block display.",
+        "group": "Block state"
+      }
+    },
+    "item-display-entity": {
+      "from-entity": {
+        "doc": "Converts a generic entity handle into an item display handle, or returns nothing if it is not one.",
+        "group": "Entity"
+      },
+      "get-display": {
+        "doc": "Returns the shared display-entity handle for editing transforms, shadows, and rendering settings.",
+        "group": "Entity"
+      },
+      "get-entity": {
+        "doc": "Returns the underlying generic entity handle for this item display.",
+        "group": "Entity"
+      },
+      "get-item": {
+        "doc": "Reads the item stack shown by this item display, or nothing if empty.",
+        "group": "Item display"
+      },
+      "set-item": {
+        "doc": "Sets the item stack shown by this item display, or clears it when passed none.",
+        "group": "Item display"
+      },
+      "get-item-display-mode": {
+        "doc": "Reads the display transform preset (such as gui, ground, head, or fixed) used to orient the item.",
+        "group": "Item display"
+      },
+      "set-item-display-mode": {
+        "doc": "Sets the display transform preset (such as gui, ground, head, or fixed) used to orient the item.",
+        "group": "Item display"
+      }
+    },
+    "text-display-entity": {
+      "from-entity": {
+        "doc": "Converts a generic entity handle into a text display handle, or returns nothing if it is not one.",
+        "group": "Entity"
+      },
+      "get-display": {
+        "doc": "Returns the shared display-entity handle for editing transforms, shadows, and rendering settings.",
+        "group": "Entity"
+      },
+      "get-entity": {
+        "doc": "Returns the underlying generic entity handle for this text display.",
+        "group": "Entity"
+      },
+      "get-text": {
+        "doc": "Reads the formatted text component rendered by this text display.",
+        "group": "Text & layout"
+      },
+      "set-text": {
+        "doc": "Sets the formatted text component rendered by this text display.",
+        "group": "Text & layout"
+      },
+      "get-line-width": {
+        "doc": "Reads the maximum line width in pixels before text wraps onto the next line (default 200).",
+        "group": "Text & layout"
+      },
+      "set-line-width": {
+        "doc": "Sets the maximum line width in pixels before text wraps onto the next line (default 200).",
+        "group": "Text & layout"
+      },
+      "get-alignment": {
+        "doc": "Reads the horizontal text alignment (left, center, or right).",
+        "group": "Text & layout"
+      },
+      "set-alignment": {
+        "doc": "Sets the horizontal text alignment (left, center, or right).",
+        "group": "Text & layout"
+      },
+      "get-background": {
+        "doc": "Reads the background box color as a packed ARGB integer (0xAARRGGBB).",
+        "group": "Appearance"
+      },
+      "set-background": {
+        "doc": "Sets the background box color as a packed ARGB integer (0xAARRGGBB).",
+        "group": "Appearance"
+      },
+      "get-text-opacity": {
+        "doc": "Reads the text alpha opacity as a signed byte (-1 for fully opaque).",
+        "group": "Appearance"
+      },
+      "set-text-opacity": {
+        "doc": "Sets the text alpha opacity as a signed byte (-1 for fully opaque).",
+        "group": "Appearance"
+      },
+      "get-shadow": {
+        "doc": "Returns true if rendered characters have a drop shadow.",
+        "group": "Appearance"
+      },
+      "set-shadow": {
+        "doc": "Enables or disables the drop shadow behind rendered characters.",
+        "group": "Appearance"
+      },
+      "get-see-through": {
+        "doc": "Returns true if the text renders visibly through solid blocks.",
+        "group": "Appearance"
+      },
+      "set-see-through": {
+        "doc": "Controls whether the text renders visibly through solid blocks.",
+        "group": "Appearance"
+      },
+      "get-default-background": {
+        "doc": "Returns true if the display uses Minecraft's default chat-box background instead of a custom color.",
+        "group": "Appearance"
+      },
+      "set-default-background": {
+        "doc": "Chooses between Minecraft's default chat-box background (true) and the custom background color (false).",
+        "group": "Appearance"
+      }
+    },
+    "interaction-entity": {
+      "from-entity": {
+        "doc": "Converts a generic entity handle into an interaction entity handle, or returns nothing if it is not one.",
+        "group": "Entity"
+      },
+      "get-entity": {
+        "doc": "Returns the underlying generic entity handle for this interaction entity.",
+        "group": "Entity"
+      },
+      "get-width": {
+        "doc": "Reads the clickable hitbox width in blocks (default 1.0).",
+        "group": "Hitbox & response"
+      },
+      "set-width": {
+        "doc": "Sets the clickable hitbox width in blocks (default 1.0) and updates the entity dimensions.",
+        "group": "Hitbox & response"
+      },
+      "get-height": {
+        "doc": "Reads the clickable hitbox height in blocks (default 1.0).",
+        "group": "Hitbox & response"
+      },
+      "set-height": {
+        "doc": "Sets the clickable hitbox height in blocks (default 1.0) and updates the entity dimensions.",
+        "group": "Hitbox & response"
+      },
+      "get-response": {
+        "doc": "Returns true if interacting with this box plays the player's arm-swing animation and sound.",
+        "group": "Hitbox & response"
+      },
+      "set-response": {
+        "doc": "Sets whether interacting with this box plays the player's arm-swing animation and sound.",
+        "group": "Hitbox & response"
+      },
+      "get-last-attacker": {
+        "doc": "Returns the UUID of the last player who left-clicked (attacked) this interaction box, or nothing if none.",
+        "group": "Recent actions"
+      },
+      "get-last-interaction": {
+        "doc": "Returns the UUID of the last player who right-clicked (interacted with) this interaction box, or nothing if none.",
+        "group": "Recent actions"
+      }
+    }
+  },
+  "text": {
+    "text-component": {
+      "add-child": {
+        "doc": "Appends another text component as a styled child element, consuming the child handle.",
+        "group": "Content & output"
+      },
+      "add-text": {
+        "doc": "Appends a plain unstyled string as a child segment to this component.",
+        "group": "Content & output"
+      },
+      "get-text": {
+        "doc": "Extracts the plain text content of the component without colors or formatting.",
+        "group": "Content & output"
+      },
+      "encode": {
+        "doc": "Serializes this text component into raw Minecraft NBT bytes.",
+        "group": "Content & output"
+      },
+      "to-pretty-console": {
+        "doc": "Formats this text component with ANSI terminal color codes for readable console output.",
+        "group": "Content & output"
+      },
+      "color-named": {
+        "doc": "Sets the text color to one of Minecraft's 16 standard named colors."
+      },
+      "color-rgb": {
+        "doc": "Sets the text color to a custom 24-bit RGB color."
+      },
+      "gradient-named": {
+        "doc": "Colors characters along a smooth gradient across a list of standard named colors."
+      },
+      "gradient": {
+        "doc": "Colors characters along a smooth gradient across a list of custom RGB colors."
+      },
+      "rainbow": {
+        "doc": "Colors each character across the rainbow hue spectrum."
+      },
+      "bold": {
+        "doc": "Turns bold styling on or off for this text component."
+      },
+      "italic": {
+        "doc": "Turns italic styling on or off for this text component."
+      },
+      "underlined": {
+        "doc": "Turns underline styling on or off for this text component."
+      },
+      "strikethrough": {
+        "doc": "Turns strikethrough styling on or off for this text component."
+      },
+      "obfuscated": {
+        "doc": "Turns obfuscated (scrambled glyph) styling on or off for this text component."
+      },
+      "font": {
+        "doc": "Sets the custom font resource location (for example, \"minecraft:uniform\") for this text."
+      },
+      "shadow-color": {
+        "doc": "Sets a custom ARGB color for the text's drop shadow."
+      },
+      "click-open-url": {
+        "doc": "Prompts the player's client to open a web URL when they click this text."
+      },
+      "click-open-file": {
+        "doc": "Makes clicking this text open the specified local file path on the player's client."
+      },
+      "click-run-command": {
+        "doc": "Makes clicking this text immediately run a command or chat message as the player."
+      },
+      "click-suggest-command": {
+        "doc": "Makes clicking this text pre-fill the player's chat input bar with the given command or text."
+      },
+      "click-change-page": {
+        "doc": "Makes clicking this text jump to the specified 1-based page number in a written book."
+      },
+      "click-copy-to-clipboard": {
+        "doc": "Makes clicking this text copy the given string to the player's clipboard."
+      },
+      "hover-show-text": {
+        "doc": "Shows a formatted text component tooltip when the player hovers over this text."
+      },
+      "hover-show-entity": {
+        "doc": "Shows an entity tooltip with its type ID, UUID string, and optional display name on hover."
+      }
+    }
+  },
+  "scoreboard": {
+    "scoreboard": {
+      "add-objective": {
+        "doc": "Creates a new dummy scoreboard objective with a display title, integer or hearts style, and optional number format.",
+        "group": "Objectives"
+      },
+      "update-objective": {
+        "doc": "Updates the display title, render style, and number format of an existing objective without clearing scores.",
+        "group": "Objectives"
+      },
+      "remove-objective": {
+        "doc": "Deletes a scoreboard objective and all scores recorded under it.",
+        "group": "Objectives"
+      },
+      "get-objectives": {
+        "doc": "Returns the internal names of all objectives registered on this scoreboard.",
+        "group": "Objectives"
+      },
+      "has-objective": {
+        "doc": "Checks whether an objective with the given internal name exists on this scoreboard.",
+        "group": "Objectives"
+      },
+      "set-display-slot": {
+        "doc": "Shows an objective in a screen area such as the sidebar, tab list, below player names, or a team sidebar.",
+        "group": "Display slots"
+      },
+      "clear-display-slot": {
+        "doc": "Hides whatever objective is currently displayed in the given display slot.",
+        "group": "Display slots"
+      },
+      "get-objective-at-slot": {
+        "doc": "Returns the name of the objective currently shown in a display slot, or nothing if empty.",
+        "group": "Display slots"
+      },
+      "update-score": {
+        "doc": "Sets an entry's integer score on an objective, with an optional custom number format for display.",
+        "group": "Scores"
+      },
+      "add-score": {
+        "doc": "Adds delta (positive or negative) to an entry's score on an objective and returns the new total.",
+        "group": "Scores"
+      },
+      "get-score": {
+        "doc": "Reads the current score of a player or entry on an objective, or nothing if unset.",
+        "group": "Scores"
+      },
+      "get-scores": {
+        "doc": "Returns all (objective-name, score) pairs recorded for a player or entry name.",
+        "group": "Scores"
+      },
+      "get-objective-scores": {
+        "doc": "Returns all (entry-name, score) pairs recorded under the given objective.",
+        "group": "Scores"
+      },
+      "remove-score": {
+        "doc": "Removes a player or entry's score from a single objective.",
+        "group": "Scores"
+      },
+      "reset-entity-scores": {
+        "doc": "Clears all scores belonging to a player or entry across every objective on the scoreboard.",
+        "group": "Scores"
+      },
+      "create-team": {
+        "doc": "Creates a scoreboard team with the given name and settings (prefix, suffix, color, and rules).",
+        "group": "Teams"
+      },
+      "remove-team": {
+        "doc": "Deletes a team from the scoreboard and removes all its members.",
+        "group": "Teams"
+      },
+      "update-team": {
+        "doc": "Updates an existing team's settings, such as its prefix, suffix, color, or collision rule.",
+        "group": "Teams"
+      },
+      "add-player-to-team": {
+        "doc": "Adds a player or entry name to the specified team.",
+        "group": "Teams"
+      },
+      "remove-player-from-team": {
+        "doc": "Removes a player or entry name from the specified team.",
+        "group": "Teams"
+      },
+      "clear-team-players": {
+        "doc": "Removes every member from a team without deleting the team itself.",
+        "group": "Teams"
+      },
+      "get-teams": {
+        "doc": "Returns the names of all teams on this scoreboard.",
+        "group": "Teams"
+      },
+      "get-team": {
+        "doc": "Reads the settings record for a team by name, or nothing if the team does not exist.",
+        "group": "Teams"
+      },
+      "get-team-players": {
+        "doc": "Returns the names of all players currently on the specified team.",
+        "group": "Teams"
+      },
+      "get-player-team": {
+        "doc": "Returns the name of the team a player belongs to, or nothing if they are not on a team.",
+        "group": "Teams"
+      }
+    },
+    "bedrock-scoreboard": {
+      "add-objective": {
+        "doc": "Creates a new Bedrock scoreboard objective with a plain display title and ascending or descending sort order.",
+        "group": "Objectives"
+      },
+      "update-objective": {
+        "doc": "Updates the display title and sort order of a Bedrock scoreboard objective.",
+        "group": "Objectives"
+      },
+      "remove-objective": {
+        "doc": "Deletes an objective and its scores from the player's Bedrock scoreboard.",
+        "group": "Objectives"
+      },
+      "get-objectives": {
+        "doc": "Returns the internal names of all Bedrock scoreboard objectives.",
+        "group": "Objectives"
+      },
+      "has-objective": {
+        "doc": "Checks whether a Bedrock objective with the given name exists.",
+        "group": "Objectives"
+      },
+      "set-display-slot": {
+        "doc": "Shows a Bedrock objective in the sidebar, player list, or below player names.",
+        "group": "Display slots"
+      },
+      "clear-display-slot": {
+        "doc": "Hides whatever objective is currently displayed in the given Bedrock display slot.",
+        "group": "Display slots"
+      },
+      "update-score": {
+        "doc": "Sets an entry's integer score on a Bedrock scoreboard objective.",
+        "group": "Scores"
+      },
+      "add-score": {
+        "doc": "Adds delta (positive or negative) to an entry's score on a Bedrock objective and returns the new total.",
+        "group": "Scores"
+      },
+      "get-score": {
+        "doc": "Reads an entry's score on a Bedrock objective, or nothing if no score is set.",
+        "group": "Scores"
+      },
+      "get-scores": {
+        "doc": "Returns all (objective-name, score) pairs for a given entry on the Bedrock scoreboard.",
+        "group": "Scores"
+      },
+      "get-objective-scores": {
+        "doc": "Returns all (entry-name, score) pairs recorded under the given Bedrock objective.",
+        "group": "Scores"
+      },
+      "remove-score": {
+        "doc": "Removes an entry's score from a specific Bedrock objective.",
+        "group": "Scores"
+      },
+      "reset-entity-scores": {
+        "doc": "Clears all scores for an entry across every Bedrock scoreboard objective.",
+        "group": "Scores"
+      }
+    }
+  },
+  "command": {
+    "command-node": {
+      "literal": {
+        "doc": "Creates a fixed keyword node (such as \"give\" or \"reload\") for building subcommands.",
+        "group": "Building nodes"
+      },
+      "argument": {
+        "doc": "Creates a typed parameter node that parses player input such as numbers, players, positions, or strings.",
+        "group": "Building nodes"
+      },
+      "then": {
+        "doc": "Attaches a child subcommand or argument node after this node in the command tree.",
+        "group": "Building nodes"
+      },
+      "execute-with-handler-id": {
+        "doc": "Binds a command handler ID to run when a command finishes at this node.",
+        "group": "Handlers"
+      },
+      "suggest-with-handler-id": {
+        "doc": "Binds a tab-completion handler ID to provide dynamic suggestions for this argument node.",
+        "group": "Handlers"
+      },
+      "require-with-handler-id": {
+        "doc": "Reserved hook to bind a requirement predicate by handler ID (currently unimplemented on the host and returns an error).",
+        "group": "Handlers"
+      }
+    },
+    "command-sender": {
+      "get-command-sender-type": {
+        "doc": "Returns a tagged variant telling whether the sender is console, a player, a command block, rcon, or dummy.",
+        "group": "Identity"
+      },
+      "get-name": {
+        "doc": "Returns the sender's display name, such as a player's username or \"Server\".",
+        "group": "Identity"
+      },
+      "is-player": {
+        "doc": "Returns true if the command was run by a player.",
+        "group": "Identity"
+      },
+      "is-console": {
+        "doc": "Returns true if the command was run from the server console.",
+        "group": "Identity"
+      },
+      "as-player": {
+        "doc": "Returns the player handle if the sender is a player, or nothing otherwise.",
+        "group": "Identity"
+      },
+      "send-message": {
+        "doc": "Sends a formatted text message back to the sender as command output.",
+        "group": "Messages & output"
+      },
+      "send-system-message": {
+        "doc": "Sends a formatted system message back to the sender.",
+        "group": "Messages & output"
+      },
+      "send-error": {
+        "doc": "Sends a text message colored red to report a command error to the sender.",
+        "group": "Messages & output"
+      },
+      "set-success-count": {
+        "doc": "Updates the command block success count when the sender is a command block (ignored for other senders).",
+        "group": "Messages & output"
+      },
+      "should-receive-feedback": {
+        "doc": "Checks whether command feedback messages should be shown to this sender.",
+        "group": "Messages & output"
+      },
+      "should-broadcast-console-to-ops": {
+        "doc": "Checks whether command output should be broadcast to online server operators.",
+        "group": "Messages & output"
+      },
+      "should-track-output": {
+        "doc": "Checks whether the sender records its last command output.",
+        "group": "Messages & output"
+      },
+      "permission-level": {
+        "doc": "Returns the sender's vanilla operator permission level (zero through four).",
+        "group": "Permissions"
+      },
+      "has-permission-level": {
+        "doc": "Checks whether the sender's operator permission level is at least the given level.",
+        "group": "Permissions"
+      },
+      "position": {
+        "doc": "Returns the sender's 3D world coordinates if it has a location (players and command blocks), or nothing otherwise.",
+        "group": "Location & locale"
+      },
+      "world": {
+        "doc": "Returns the world the sender is in (for players and command blocks), or nothing for console or dummy senders.",
+        "group": "Location & locale"
+      },
+      "get-locale": {
+        "doc": "Returns the sender's language locale (such as a player's client locale, or en-us for console).",
+        "group": "Location & locale"
+      }
+    },
+    "consumed-args": {
+      "get-value": {
+        "doc": "Looks up the parsed value of a named command argument, returning an empty simple string if missing.",
+        "group": "Arguments"
+      }
+    },
+    "command": {
+      "then": {
+        "doc": "Attaches a literal or argument child node to the root command.",
+        "group": "Building & handlers"
+      },
+      "execute-with-handler-id": {
+        "doc": "Binds a handler ID to run when the root command is invoked with no extra subcommands.",
+        "group": "Building & handlers"
+      }
+    }
+  }
+}

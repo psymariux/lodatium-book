@@ -1,0 +1,128 @@
+{
+  "bedrock-connection-packet-received": {
+    "summary": "A Bedrock packet arrives during login from a client on a non-current protocol. Lets you translate or rewrite it.",
+    "cancel": "The packet is dropped before the server reads it.",
+    "bukkit": "",
+    "fired": true
+  },
+  "bedrock-connection-packet-sent": {
+    "summary": "A packet is about to go to a Bedrock client on a non-current protocol that has no player yet.",
+    "cancel": "The packet is not sent; any extra packets still are.",
+    "bukkit": "",
+    "fired": true
+  },
+  "java-connection-packet-received": {
+    "summary": "A packet arrives before play from a Java client on an older protocol. Current-version clients never fire it.",
+    "cancel": "The packet is dropped before the server reads it.",
+    "bukkit": "",
+    "fired": true
+  },
+  "java-connection-packet-sent": {
+    "summary": "A packet is about to go out before play to a Java client on an older protocol. Current-version clients never fire it.",
+    "cancel": "The packet is not sent; any extra packets still are.",
+    "bukkit": "",
+    "fired": true
+  },
+  "map-initialize": {
+    "summary": "A new filled map gets its id, from an empty map or an explorer map.",
+    "cancel": "",
+    "bukkit": "MapInitializeEvent",
+    "fired": true
+  },
+  "packet-received": {
+    "summary": "A packet from a player is about to be handled. Fires constantly; you can change the id and raw payload.",
+    "cancel": "The packet is ignored.",
+    "bukkit": "",
+    "fired": true
+  },
+  "packet-sent": {
+    "summary": "A packet is about to be sent to a player. Fires constantly. Payload edits only apply to clients on older protocol versions.",
+    "cancel": "The packet is not sent; any extra packets still are.",
+    "bukkit": "",
+    "fired": true
+  },
+  "plugin-disable": {
+    "summary": "Meant for a plugin being disabled. Not fired yet.",
+    "cancel": "Nothing happens, since the server never fires it.",
+    "bukkit": "PluginDisableEvent",
+    "fired": false
+  },
+  "plugin-enable": {
+    "summary": "Meant for a plugin being enabled. Not fired yet.",
+    "cancel": "Nothing happens, since the server never fires it.",
+    "bukkit": "PluginEnableEvent",
+    "fired": false
+  },
+  "server-broadcast": {
+    "summary": "A /say or /me message is about to be broadcast; you can change the text and sender.",
+    "cancel": "Nobody receives the message.",
+    "bukkit": "BroadcastMessageEvent",
+    "fired": true
+  },
+  "server-command": {
+    "summary": "A command is typed in the server console. Commands from players do not fire it.",
+    "cancel": "The command is not run.",
+    "bukkit": "ServerCommandEvent",
+    "fired": true
+  },
+  "server-list-ping": {
+    "summary": "A Java client asks for the server list status; you can change the MOTD, player counts and icon.",
+    "cancel": "",
+    "bukkit": "ServerListPingEvent",
+    "fired": true
+  },
+  "server-load": {
+    "summary": "The server has finished starting. Fires once, at startup.",
+    "cancel": "",
+    "bukkit": "ServerLoadEvent",
+    "fired": true
+  },
+  "server-resources-reloaded": {
+    "summary": "Data packs have been reloaded. cause says whether a command or a plugin asked.",
+    "cancel": "",
+    "bukkit": "ServerResourcesReloadedEvent",
+    "fired": true
+  },
+  "server-tick-end": {
+    "summary": "A server tick has finished, with its duration. Fires 20 times a second.",
+    "cancel": "",
+    "bukkit": "ServerTickEndEvent",
+    "fired": true
+  },
+  "server-tick-start": {
+    "summary": "A server tick is about to run. Fires 20 times a second.",
+    "cancel": "",
+    "bukkit": "ServerTickStartEvent",
+    "fired": true
+  },
+  "service-register": {
+    "summary": "Meant for a plugin service being registered. Not fired yet.",
+    "cancel": "Nothing happens, since the server never fires it.",
+    "bukkit": "ServiceRegisterEvent",
+    "fired": false
+  },
+  "service-unregister": {
+    "summary": "Meant for a plugin service being removed. Not fired yet.",
+    "cancel": "Nothing happens, since the server never fires it.",
+    "bukkit": "ServiceUnregisterEvent",
+    "fired": false
+  },
+  "tab-complete": {
+    "summary": "Meant for command tab completion. Not fired yet.",
+    "cancel": "Nothing happens, since the server never fires it.",
+    "bukkit": "TabCompleteEvent",
+    "fired": false
+  },
+  "unknown-command": {
+    "summary": "Someone runs a command that does not exist or is disabled. Change the reply, or clear it to stay silent.",
+    "cancel": "",
+    "bukkit": "UnknownCommandEvent",
+    "fired": true
+  },
+  "whitelist-toggle": {
+    "summary": "The whitelist has been turned on or off.",
+    "cancel": "",
+    "bukkit": "WhitelistToggleEvent",
+    "fired": true
+  }
+}

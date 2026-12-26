@@ -1,0 +1,62 @@
+{
+  "vehicle-block-collision": {
+    "summary": "A boat or minecart hits a block. The server never fires this event yet.",
+    "cancel": "Nothing yet: the server never fires this event.",
+    "bukkit": "VehicleBlockCollisionEvent",
+    "fired": false
+  },
+  "vehicle-collision": {
+    "summary": "A boat or minecart collides with something. The server never fires this event yet.",
+    "cancel": "Nothing yet: the server never fires this event.",
+    "bukkit": "VehicleCollisionEvent",
+    "fired": false
+  },
+  "vehicle-create": {
+    "summary": "A boat or minecart is created. The server never fires this event yet.",
+    "cancel": "Nothing yet: the server never fires this event.",
+    "bukkit": "VehicleCreateEvent",
+    "fired": false
+  },
+  "vehicle-damage": {
+    "summary": "A boat or minecart is about to take damage. Runs before the wobble, the damage and any TNT minecart reaction.",
+    "cancel": "The hit is ignored.",
+    "bukkit": "VehicleDamageEvent",
+    "fired": true
+  },
+  "vehicle-destroy": {
+    "summary": "A hit is about to break or discard a boat or minecart. Runs after vehicle-damage.",
+    "cancel": "The vehicle stays and drops nothing. Damage already taken is not undone.",
+    "bukkit": "VehicleDestroyEvent",
+    "fired": true
+  },
+  "vehicle-enter": {
+    "summary": "An entity is about to ride another one. Also fires for horses, pigs and other mobs, not only boats and minecarts.",
+    "cancel": "The entity does not mount.",
+    "bukkit": "VehicleEnterEvent",
+    "fired": true
+  },
+  "vehicle-entity-collision": {
+    "summary": "A boat or minecart bumps into an entity. The server never fires this event yet.",
+    "cancel": "Nothing yet: the server never fires this event.",
+    "bukkit": "VehicleEntityCollisionEvent",
+    "fired": false
+  },
+  "vehicle-exit": {
+    "summary": "A rider is about to dismount from any ridden entity, mobs included. Not fired when the rider is removed by disconnecting.",
+    "cancel": "The rider stays mounted.",
+    "bukkit": "VehicleExitEvent",
+    "fired": true
+  },
+  "vehicle-move": {
+    "summary": "A boat or minecart moves. The server never fires this event yet.",
+    "cancel": "Nothing yet: the server never fires this event.",
+    "bukkit": "VehicleMoveEvent",
+    "fired": false
+  },
+  "vehicle-update": {
+    "summary": "Fires every tick for every boat and minecart, so keep handlers cheap.",
+    "cancel": "Nothing: the server ignores the result.",
+    "bukkit": "VehicleUpdateEvent",
+    "fired": true
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "anvil-damaged": {
+    "summary": "A player's use is about to damage an anvil (a random 12% of uses, not in creative). You can change damage-state to pick the result.",
+    "cancel": "The anvil is not damaged and no use sound plays.",
+    "bukkit": "AnvilDamagedEvent",
+    "fired": true
+  },
+  "beacon-activated": {
+    "summary": "A beacon gets its first pyramid level. Fires from the beacon tick, before the activation is applied.",
+    "cancel": "",
+    "bukkit": "BeaconActivatedEvent",
+    "fired": true
+  },
+  "beacon-deactivated": {
+    "summary": "A beacon loses all pyramid levels or its block is removed. Also fires for removed beacons that were never active.",
+    "cancel": "",
+    "bukkit": "BeaconDeactivatedEvent",
+    "fired": true
+  },
+  "bell-resonate": {
+    "summary": "A rung bell finishes resonating, just before nearby raiders start glowing.",
+    "cancel": "Raiders do not glow.",
+    "bukkit": "BellResonateEvent",
+    "fired": true
+  },
+  "bell-ring": {
+    "summary": "A bell is about to ring, from a player, redstone, a projectile or a villager. The entity and direction can be absent.",
+    "cancel": "The bell does not ring.",
+    "bukkit": "BellRingEvent",
+    "fired": true
+  },
+  "block-break": {
+    "summary": "A block is about to be broken. The player can be absent. The exp field is only set for creaking hearts; ore experience goes through block-exp.",
+    "cancel": "The block stays in place, with no drops.",
+    "bukkit": "BlockBreakEvent",
+    "fired": true
+  },
+  "block-brush": {
+    "summary": "A player's brush stroke on a brushable block. Fires on every stroke, not only when the item comes out.",
+    "cancel": "The stroke does not advance the brushing.",
+    "bukkit": "",
+    "fired": true
+  },
+  "block-burn": {
+    "summary": "Fire is about to burn away a block. The igniting block is always fire.",
+    "cancel": "The block does not burn.",
+    "bukkit": "BlockBurnEvent",
+    "fired": true
+  },
+  "block-can-build": {
+    "summary": "A player tries to place a block, before block-place. buildable is false when an entity is in the way, and you can override it.",
+    "cancel": "The block is not placed.",
+    "bukkit": "BlockCanBuildEvent",
+    "fired": true
+  },
+  "block-cook": {
+    "summary": "A campfire finishes cooking an item; you can change the result. Furnaces do not fire this.",
+    "cancel": "No result drops and the item stays on the campfire. The event fires again on the next tick.",
+    "bukkit": "BlockCookEvent",
+    "fired": true
+  },
+  "block-damage": {
+    "summary": "A player starts digging a block, after player-interact. insta-break is always false.",
+    "cancel": "Digging does not start and the block is not broken.",
+    "bukkit": "BlockDamageEvent",
+    "fired": true
+  },
+  "block-damage-abort": {
+    "summary": "A player stops digging a block before it breaks.",
+    "cancel": "",
+    "bukkit": "BlockDamageAbortEvent",
+    "fired": true
+  },
+  "block-destroy": {
+    "summary": "A block is about to break because of a neighbor shape update, such as losing its support. Player breaking uses block-break.",
+    "cancel": "The block stays.",
+    "bukkit": "BlockDestroyEvent",
+    "fired": true
+  },
+  "block-dispense": {
+    "summary": "A dispenser is about to use an item. Droppers do not fire it.",
+    "cancel": "Nothing is dispensed and the dispenser plays its fail sound.",
+    "bukkit": "BlockDispenseEvent",
+    "fired": true
+  },
+  "block-dispense-armor": {
+    "summary": "A dispenser is about to equip armor or gear on an entity. You can change the item.",
+    "cancel": "The entity is not equipped and the item stays in the dispenser.",
+    "bukkit": "BlockDispenseArmorEvent",
+    "fired": true
+  },
+  "block-dispense-loot": {
+    "summary": "A trial spawner or a vault is about to eject loot. You can change the item list.",
+    "cancel": "A trial spawner ejects nothing. A vault does not open and the key is not used.",
+    "bukkit": "BlockDispenseLootEvent",
+    "fired": true
+  },
+  "block-drop-item": {
+    "summary": "A broken block is about to drop items; you can change the list. The player field is always empty.",
+    "cancel": "No items are dropped.",
+    "bukkit": "BlockDropItemEvent",
+    "fired": true
+  },
+  "block-exp": {
+    "summary": "A broken block is about to drop experience, such as an ore. Set exp to 0 to drop none.",
+    "cancel": "",
+    "bukkit": "BlockExpEvent",
+    "fired": true
+  },
+  "block-explode": {
+    "summary": "An explosion with no source entity, such as a bed, is about to run. You can edit the block list; changing yield-rate has no effect.",
+    "cancel": "The whole explosion is dropped: no blocks broken and no damage.",
+    "bukkit": "BlockExplodeEvent",
+    "fired": true
+  },
+  "block-fade": {
+    "summary": "A block is about to fade: grass dying, snow or ice melting, fire going out, coral dying, farmland to dirt, turtle egg hatching and similar.",
+    "cancel": "The block stays as it is.",
+    "bukkit": "BlockFadeEvent",
+    "fired": true
+  },
+  "block-fertilize": {
+    "summary": "Bone meal is about to grow a block, after the success roll. The player is always empty and changed-blocks is always an empty list.",
+    "cancel": "The plant does not grow.",
+    "bukkit": "BlockFertilizeEvent",
+    "fired": true
+  },
+  "block-form": {
+    "summary": "Snow is about to settle from weather, or fluids are about to form a block such as cobblestone or obsidian.",
+    "cancel": "The new block does not form.",
+    "bukkit": "BlockFormEvent",
+    "fired": true
+  },
+  "block-from-to": {
+    "summary": "A fluid is about to flow into a position. Fires very often. from-pos currently equals to-pos, so the source position is not available.",
+    "cancel": "The fluid does not flow there.",
+    "bukkit": "BlockFromToEvent",
+    "fired": true
+  },
+  "block-grow": {
+    "summary": "A crop is about to grow from a random tick; you can change the new state. Saplings and bone meal do not fire it.",
+    "cancel": "The crop does not grow this time.",
+    "bukkit": "BlockGrowEvent",
+    "fired": true
+  },
+  "block-ignite": {
+    "summary": "A player uses flint and steel or a fire charge on a block. Fire spreading on its own does not fire it.",
+    "cancel": "Nothing is lit.",
+    "bukkit": "BlockIgniteEvent",
+    "fired": true
+  },
+  "block-multi-place": {
+    "summary": "A player places a two-block item such as a door or bed. Runs after block-place and before the blocks are set.",
+    "cancel": "Neither block is placed.",
+    "bukkit": "BlockMultiPlaceEvent",
+    "fired": true
+  },
+  "block-physics": {
+    "summary": "A block is about to react to a neighbor update. Fires extremely often, so keep the handler cheap.",
+    "cancel": "The block ignores that neighbor update.",
+    "bukkit": "BlockPhysicsEvent",
+    "fired": true
+  },
+  "block-piston-extend": {
+    "summary": "A piston is about to extend. The block list holds both moved and destroyed blocks.",
+    "cancel": "The piston does not extend.",
+    "bukkit": "BlockPistonExtendEvent",
+    "fired": true
+  },
+  "block-piston-retract": {
+    "summary": "A piston is about to retract, with the list of blocks it would pull.",
+    "cancel": "The piston does not retract.",
+    "bukkit": "BlockPistonRetractEvent",
+    "fired": true
+  },
+  "block-place": {
+    "summary": "A player places a block, before it is set in the world. can-build is always true here.",
+    "cancel": "The block is not placed.",
+    "bukkit": "BlockPlaceEvent",
+    "fired": true
+  },
+  "block-receive-game": {
+    "summary": "A vibration listener block, such as a sculk sensor, is about to receive a game event.",
+    "cancel": "The block does not react to it.",
+    "bukkit": "BlockReceiveGameEvent",
+    "fired": true
+  },
+  "block-redstone": {
+    "summary": "Redstone power changes for a door, trapdoor, gate, hopper, dropper, dispenser, crafter or pressure plate, not wire. new-current can be edited.",
+    "cancel": "The power change is ignored.",
+    "bukkit": "BlockRedstoneEvent",
+    "fired": true
+  },
+  "block-shear-entity": {
+    "summary": "A dispenser with shears is about to shear an entity.",
+    "cancel": "That entity is not sheared; the dispenser tries the next one in front.",
+    "bukkit": "BlockShearEntityEvent",
+    "fired": true
+  },
+  "block-spread": {
+    "summary": "Fire is about to spread to another position. Only fire triggers it.",
+    "cancel": "Fire does not spread there.",
+    "bukkit": "BlockSpreadEvent",
+    "fired": true
+  },
+  "brewing-start": {
+    "summary": "A brewing stand is about to start a brew; you can change the brewing time.",
+    "cancel": "Brewing does not start and no fuel is used. The event fires again while the stand is ready.",
+    "bukkit": "BrewingStartEvent",
+    "fired": true
+  },
+  "campfire-start": {
+    "summary": "A campfire slot is about to start cooking; you can change the cooking time.",
+    "cancel": "The item does not cook. The event fires again on every tick.",
+    "bukkit": "CampfireStartEvent",
+    "fired": true
+  },
+  "cauldron-level-change": {
+    "summary": "A cauldron's fill level is about to change, with the reason and the entity if there is one.",
+    "cancel": "The level stays the same.",
+    "bukkit": "CauldronLevelChangeEvent",
+    "fired": true
+  },
+  "compost-item": {
+    "summary": "An item enters a composter with no entity involved, as from a hopper. Set will-raise-level to decide whether the level goes up.",
+    "cancel": "",
+    "bukkit": "CompostItemEvent",
+    "fired": true
+  },
+  "crafter-craft": {
+    "summary": "A crafter is about to output a result; you can change the item.",
+    "cancel": "Nothing is crafted.",
+    "bukkit": "CrafterCraftEvent",
+    "fired": true
+  },
+  "dragon-egg-form": {
+    "summary": "The dragon egg is about to appear on the exit portal after the Ender Dragon dies.",
+    "cancel": "No egg is placed.",
+    "bukkit": "DragonEggFormEvent",
+    "fired": true
+  },
+  "entity-block-form": {
+    "summary": "A snow golem is about to leave a snow layer. Fires as it walks; you can change the new state.",
+    "cancel": "No snow is placed there.",
+    "bukkit": "EntityBlockFormEvent",
+    "fired": true
+  },
+  "entity-compost-item": {
+    "summary": "A player or other entity is about to add an item to a composter. Set will-raise-level to decide whether the level goes up.",
+    "cancel": "The item is not composted.",
+    "bukkit": "EntityCompostItemEvent",
+    "fired": true
+  },
+  "fluid-level-change": {
+    "summary": "A fluid block is about to change level or drain. Fires often; you can change the new state.",
+    "cancel": "The fluid keeps its current level.",
+    "bukkit": "FluidLevelChangeEvent",
+    "fired": true
+  },
+  "inventory-block-start": {
+    "summary": "A furnace, campfire or brewing stand starts processing an item. Fires right after the matching start event.",
+    "cancel": "",
+    "bukkit": "InventoryBlockStartEvent",
+    "fired": true
+  },
+  "leaves-decay": {
+    "summary": "Leaves too far from a log are about to decay on a random tick.",
+    "cancel": "The leaves stay.",
+    "bukkit": "LeavesDecayEvent",
+    "fired": true
+  },
+  "moisture-change": {
+    "summary": "Farmland is about to get wetter or drier on a random tick; you can change the new moisture.",
+    "cancel": "The moisture does not change.",
+    "bukkit": "MoistureChangeEvent",
+    "fired": true
+  },
+  "note-play": {
+    "summary": "A note block is about to play. Editing instrument or note does not change the sound.",
+    "cancel": "No note is played.",
+    "bukkit": "NotePlayEvent",
+    "fired": true
+  },
+  "sculk-bloom": {
+    "summary": "Meant for a sculk catalyst blooming. Not fired yet.",
+    "cancel": "Nothing happens, since the server never fires it.",
+    "bukkit": "SculkBloomEvent",
+    "fired": false
+  },
+  "sign-change": {
+    "summary": "A player finishes editing a sign, before the text is saved. The lines can be changed; keep exactly four.",
+    "cancel": "The sign keeps its old text.",
+    "bukkit": "SignChangeEvent",
+    "fired": true
+  },
+  "sponge-absorb": {
+    "summary": "A sponge is about to soak up water.",
+    "cancel": "No water is removed.",
+    "bukkit": "SpongeAbsorbEvent",
+    "fired": true
+  },
+  "target-hit": {
+    "summary": "A projectile hits a target block, before it emits redstone.",
+    "cancel": "The target gives no redstone signal.",
+    "bukkit": "TargetHitEvent",
+    "fired": true
+  },
+  "tnt-prime": {
+    "summary": "A TNT block is about to become primed TNT. prime-reason is always REDSTONE, whatever the cause. Chain explosions skip it.",
+    "cancel": "No primed TNT appears. The block stays, but TNT already removed by fire or breaking is lost.",
+    "bukkit": "TNTPrimeEvent",
+    "fired": true
+  },
+  "vault-change-state": {
+    "summary": "A player inserts a valid key and the vault is about to start ejecting. Other state changes do not fire it.",
+    "cancel": "The vault stays closed and the key is not used.",
+    "bukkit": "VaultChangeStateEvent",
+    "fired": true
+  },
+  "vault-display-item": {
+    "summary": "Meant for a vault changing its displayed item. Not fired yet.",
+    "cancel": "Nothing happens, since the server never fires it.",
+    "bukkit": "VaultDisplayItemEvent",
+    "fired": false
+  }
+}

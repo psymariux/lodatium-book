@@ -1,0 +1,3774 @@
+{
+  "inventory": {
+    "inventory": {
+      "groups": [
+        {
+          "name": "Reading & setting slots",
+          "summary": "Read, replace, or clear individual slots and bulk inventory contents."
+        },
+        {
+          "name": "Adding, removing & searching",
+          "summary": "Add or remove items by ID or stack match and find occupied or empty slots."
+        },
+        {
+          "name": "Size & container info",
+          "summary": "Check slot capacity, emptiness, and maximum stack size for the container."
+        }
+      ],
+      "calls": {
+        "get-item": {
+          "group": "Reading & setting slots",
+          "rank": 1
+        },
+        "set-item": {
+          "group": "Reading & setting slots",
+          "rank": 2
+        },
+        "remove-item": {
+          "group": "Reading & setting slots",
+          "rank": 3
+        },
+        "clear": {
+          "group": "Reading & setting slots",
+          "rank": 4
+        },
+        "get-all-items": {
+          "group": "Reading & setting slots",
+          "rank": 5
+        },
+        "set-all-items": {
+          "group": "Reading & setting slots",
+          "rank": 6
+        },
+        "get-storage-contents": {
+          "group": "Reading & setting slots",
+          "rank": 7
+        },
+        "set-storage-contents": {
+          "group": "Reading & setting slots",
+          "rank": 8
+        },
+        "add-item": {
+          "group": "Adding, removing & searching",
+          "rank": 1
+        },
+        "add-items": {
+          "group": "Adding, removing & searching",
+          "rank": 2
+        },
+        "contains-item": {
+          "group": "Adding, removing & searching",
+          "rank": 3
+        },
+        "count-item": {
+          "group": "Adding, removing & searching",
+          "rank": 4
+        },
+        "has-space-for": {
+          "group": "Adding, removing & searching",
+          "rank": 5
+        },
+        "first-empty": {
+          "group": "Adding, removing & searching",
+          "rank": 6
+        },
+        "first-by-id": {
+          "group": "Adding, removing & searching",
+          "rank": 7
+        },
+        "all-slots-by-id": {
+          "group": "Adding, removing & searching",
+          "rank": 8
+        },
+        "remove-by-id": {
+          "group": "Adding, removing & searching",
+          "rank": 9
+        },
+        "remove-all-by-id": {
+          "group": "Adding, removing & searching",
+          "rank": 10
+        },
+        "remove-item-stack": {
+          "group": "Adding, removing & searching",
+          "rank": 11
+        },
+        "remove-item-stacks": {
+          "group": "Adding, removing & searching",
+          "rank": 12
+        },
+        "remove-matching": {
+          "group": "Adding, removing & searching",
+          "rank": 13
+        },
+        "first-matching": {
+          "group": "Adding, removing & searching",
+          "rank": 14
+        },
+        "contains-at-least": {
+          "group": "Adding, removing & searching",
+          "rank": 15
+        },
+        "count-matching": {
+          "group": "Adding, removing & searching",
+          "rank": 16
+        },
+        "get-size": {
+          "group": "Size & container info",
+          "rank": 1
+        },
+        "is-empty": {
+          "group": "Size & container info",
+          "rank": 2
+        },
+        "get-max-stack-size": {
+          "group": "Size & container info",
+          "rank": 3
+        }
+      }
+    },
+    "player-inventory": {
+      "groups": [
+        {
+          "name": "Hands, hotbar & giving",
+          "summary": "Give items to players and read or update their main hand, off-hand, and selected hotbar slot."
+        },
+        {
+          "name": "Armor slots",
+          "summary": "Read, equip, or clear the player's helmet, chestplate, leggings, and boots."
+        },
+        {
+          "name": "Main storage & clearing",
+          "summary": "Access the 36-slot main inventory handle or clear storage and equipment slots."
+        },
+        {
+          "name": "Cursor & client sync",
+          "summary": "Read or set the item on the player's cursor and sync inventory state to the client."
+        }
+      ],
+      "calls": {
+        "give-item": {
+          "group": "Hands, hotbar & giving",
+          "rank": 1
+        },
+        "get-main-hand": {
+          "group": "Hands, hotbar & giving",
+          "rank": 2
+        },
+        "set-main-hand": {
+          "group": "Hands, hotbar & giving",
+          "rank": 3
+        },
+        "get-off-hand": {
+          "group": "Hands, hotbar & giving",
+          "rank": 4
+        },
+        "set-off-hand": {
+          "group": "Hands, hotbar & giving",
+          "rank": 5
+        },
+        "get-item-in-hand": {
+          "group": "Hands, hotbar & giving",
+          "rank": 6
+        },
+        "set-item-in-hand": {
+          "group": "Hands, hotbar & giving",
+          "rank": 7
+        },
+        "get-selected-slot": {
+          "group": "Hands, hotbar & giving",
+          "rank": 8
+        },
+        "set-selected-slot": {
+          "group": "Hands, hotbar & giving",
+          "rank": 9
+        },
+        "get-helmet": {
+          "group": "Armor slots",
+          "rank": 1
+        },
+        "set-helmet": {
+          "group": "Armor slots",
+          "rank": 2
+        },
+        "get-chestplate": {
+          "group": "Armor slots",
+          "rank": 3
+        },
+        "set-chestplate": {
+          "group": "Armor slots",
+          "rank": 4
+        },
+        "get-leggings": {
+          "group": "Armor slots",
+          "rank": 5
+        },
+        "set-leggings": {
+          "group": "Armor slots",
+          "rank": 6
+        },
+        "get-boots": {
+          "group": "Armor slots",
+          "rank": 7
+        },
+        "set-boots": {
+          "group": "Armor slots",
+          "rank": 8
+        },
+        "get-armor-contents": {
+          "group": "Armor slots",
+          "rank": 9
+        },
+        "set-armor-contents": {
+          "group": "Armor slots",
+          "rank": 10
+        },
+        "clear-armor": {
+          "group": "Armor slots",
+          "rank": 11
+        },
+        "as-inventory": {
+          "group": "Main storage & clearing",
+          "rank": 1
+        },
+        "get-storage-contents": {
+          "group": "Main storage & clearing",
+          "rank": 2
+        },
+        "set-storage-contents": {
+          "group": "Main storage & clearing",
+          "rank": 3
+        },
+        "clear-main": {
+          "group": "Main storage & clearing",
+          "rank": 4
+        },
+        "clear-all": {
+          "group": "Main storage & clearing",
+          "rank": 5
+        },
+        "get-cursor-item": {
+          "group": "Cursor & client sync",
+          "rank": 1
+        },
+        "set-cursor-item": {
+          "group": "Cursor & client sync",
+          "rank": 2
+        },
+        "sync": {
+          "group": "Cursor & client sync",
+          "rank": 3
+        }
+      }
+    },
+    "gui": {
+      "groups": [
+        {
+          "name": "Creating & reading info",
+          "summary": "Create a custom GUI screen and inspect its title, layout type, size, or backing inventory."
+        },
+        {
+          "name": "Managing slot items",
+          "summary": "Place, read, or clear item stacks inside the GUI's numbered slots."
+        },
+        {
+          "name": "Player interaction rules",
+          "summary": "Control whether players can take items out of or place items into the GUI."
+        }
+      ],
+      "calls": {
+        "constructor": {
+          "group": "Creating & reading info",
+          "rank": 1
+        },
+        "get-title": {
+          "group": "Creating & reading info",
+          "rank": 2
+        },
+        "get-size": {
+          "group": "Creating & reading info",
+          "rank": 3
+        },
+        "get-type": {
+          "group": "Creating & reading info",
+          "rank": 4
+        },
+        "get-inventory": {
+          "group": "Creating & reading info",
+          "rank": 5
+        },
+        "set-item": {
+          "group": "Managing slot items",
+          "rank": 1
+        },
+        "get-item": {
+          "group": "Managing slot items",
+          "rank": 2
+        },
+        "clear-items": {
+          "group": "Managing slot items",
+          "rank": 3
+        },
+        "set-allow-grab-items": {
+          "group": "Player interaction rules",
+          "rank": 1
+        },
+        "get-allow-grab-items": {
+          "group": "Player interaction rules",
+          "rank": 2
+        },
+        "set-allow-put-items": {
+          "group": "Player interaction rules",
+          "rank": 3
+        },
+        "get-allow-put-items": {
+          "group": "Player interaction rules",
+          "rank": 4
+        }
+      }
+    }
+  },
+  "item-stack": {
+    "item-stack": {
+      "groups": [
+        {
+          "name": "Creating, copying & tags",
+          "summary": "Create item stacks, adjust stack counts, clone stacks, and check item IDs or tags."
+        },
+        {
+          "name": "Name, lore & appearance",
+          "summary": "Customize display names, lore lines, glint, custom models, and hidden tooltip sections."
+        },
+        {
+          "name": "Durability, tools & repairs",
+          "summary": "Read or damage item durability, toggle unbreakable state, and check mining or repair rules."
+        },
+        {
+          "name": "Vanilla & custom enchantments",
+          "summary": "Read, add, or remove standard Minecraft enchantments and plugin custom enchantments."
+        },
+        {
+          "name": "Attribute modifiers",
+          "summary": "Inspect, add, or clear stat modifiers such as attack damage or movement speed on an item."
+        },
+        {
+          "name": "Custom data, components & NBT",
+          "summary": "Store namespaced plugin data, edit raw data components, or serialize stacks to and from NBT."
+        }
+      ],
+      "calls": {
+        "constructor": {
+          "group": "Creating, copying & tags",
+          "rank": 1
+        },
+        "get-registry-key": {
+          "group": "Creating, copying & tags",
+          "rank": 2
+        },
+        "get-count": {
+          "group": "Creating, copying & tags",
+          "rank": 3
+        },
+        "set-count": {
+          "group": "Creating, copying & tags",
+          "rank": 4
+        },
+        "get-max-count": {
+          "group": "Creating, copying & tags",
+          "rank": 5
+        },
+        "clone": {
+          "group": "Creating, copying & tags",
+          "rank": 6
+        },
+        "with-count": {
+          "group": "Creating, copying & tags",
+          "rank": 7
+        },
+        "subtract": {
+          "group": "Creating, copying & tags",
+          "rank": 8
+        },
+        "is-similar": {
+          "group": "Creating, copying & tags",
+          "rank": 9
+        },
+        "has-tag": {
+          "group": "Creating, copying & tags",
+          "rank": 10
+        },
+        "get-tags": {
+          "group": "Creating, copying & tags",
+          "rank": 11
+        },
+        "get-custom-name": {
+          "group": "Name, lore & appearance",
+          "rank": 1
+        },
+        "set-custom-name": {
+          "group": "Name, lore & appearance",
+          "rank": 2
+        },
+        "get-lore": {
+          "group": "Name, lore & appearance",
+          "rank": 3
+        },
+        "set-lore": {
+          "group": "Name, lore & appearance",
+          "rank": 4
+        },
+        "add-lore": {
+          "group": "Name, lore & appearance",
+          "rank": 5
+        },
+        "get-enchantment-glint-override": {
+          "group": "Name, lore & appearance",
+          "rank": 6
+        },
+        "set-enchantment-glint-override": {
+          "group": "Name, lore & appearance",
+          "rank": 7
+        },
+        "get-item-model": {
+          "group": "Name, lore & appearance",
+          "rank": 8
+        },
+        "set-item-model": {
+          "group": "Name, lore & appearance",
+          "rank": 9
+        },
+        "get-hidden-tooltip-components": {
+          "group": "Name, lore & appearance",
+          "rank": 10
+        },
+        "set-hidden-tooltip-components": {
+          "group": "Name, lore & appearance",
+          "rank": 11
+        },
+        "get-damage": {
+          "group": "Durability, tools & repairs",
+          "rank": 1
+        },
+        "set-damage": {
+          "group": "Durability, tools & repairs",
+          "rank": 2
+        },
+        "damage-item": {
+          "group": "Durability, tools & repairs",
+          "rank": 3
+        },
+        "get-max-damage": {
+          "group": "Durability, tools & repairs",
+          "rank": 4
+        },
+        "is-damageable": {
+          "group": "Durability, tools & repairs",
+          "rank": 5
+        },
+        "is-unbreakable": {
+          "group": "Durability, tools & repairs",
+          "rank": 6
+        },
+        "set-unbreakable": {
+          "group": "Durability, tools & repairs",
+          "rank": 7
+        },
+        "get-repair-cost": {
+          "group": "Durability, tools & repairs",
+          "rank": 8
+        },
+        "set-repair-cost": {
+          "group": "Durability, tools & repairs",
+          "rank": 9
+        },
+        "is-repairable-by": {
+          "group": "Durability, tools & repairs",
+          "rank": 10
+        },
+        "is-correct-for-drops": {
+          "group": "Durability, tools & repairs",
+          "rank": 11
+        },
+        "get-mining-speed": {
+          "group": "Durability, tools & repairs",
+          "rank": 12
+        },
+        "get-max-use-duration": {
+          "group": "Durability, tools & repairs",
+          "rank": 13
+        },
+        "get-enchantments": {
+          "group": "Vanilla & custom enchantments",
+          "rank": 1
+        },
+        "add-enchantment": {
+          "group": "Vanilla & custom enchantments",
+          "rank": 2
+        },
+        "remove-enchantment": {
+          "group": "Vanilla & custom enchantments",
+          "rank": 3
+        },
+        "get-custom-enchantments": {
+          "group": "Vanilla & custom enchantments",
+          "rank": 4
+        },
+        "add-custom-enchantment": {
+          "group": "Vanilla & custom enchantments",
+          "rank": 5
+        },
+        "remove-custom-enchantment": {
+          "group": "Vanilla & custom enchantments",
+          "rank": 6
+        },
+        "get-custom-enchantment-level": {
+          "group": "Vanilla & custom enchantments",
+          "rank": 7
+        },
+        "has-custom-enchantment": {
+          "group": "Vanilla & custom enchantments",
+          "rank": 8
+        },
+        "get-attribute-modifiers": {
+          "group": "Attribute modifiers",
+          "rank": 1
+        },
+        "add-attribute-modifier": {
+          "group": "Attribute modifiers",
+          "rank": 2
+        },
+        "remove-attribute-modifiers": {
+          "group": "Attribute modifiers",
+          "rank": 3
+        },
+        "clear-attribute-modifiers": {
+          "group": "Attribute modifiers",
+          "rank": 4
+        },
+        "get-custom-data": {
+          "group": "Custom data, components & NBT",
+          "rank": 1
+        },
+        "set-custom-data": {
+          "group": "Custom data, components & NBT",
+          "rank": 2
+        },
+        "has-custom-data": {
+          "group": "Custom data, components & NBT",
+          "rank": 3
+        },
+        "remove-custom-data": {
+          "group": "Custom data, components & NBT",
+          "rank": 4
+        },
+        "get-components": {
+          "group": "Custom data, components & NBT",
+          "rank": 5
+        },
+        "set-component": {
+          "group": "Custom data, components & NBT",
+          "rank": 6
+        },
+        "remove-component": {
+          "group": "Custom data, components & NBT",
+          "rank": 7
+        },
+        "to-nbt": {
+          "group": "Custom data, components & NBT",
+          "rank": 8
+        },
+        "from-nbt": {
+          "group": "Custom data, components & NBT",
+          "rank": 9
+        },
+        "get-raw-custom-data": {
+          "group": "Custom data, components & NBT",
+          "rank": 10
+        },
+        "set-raw-custom-data": {
+          "group": "Custom data, components & NBT",
+          "rank": 11
+        }
+      }
+    }
+  },
+  "block-entity": {
+    "block-entity": {
+      "groups": [
+        {
+          "name": "Identity, position & dirty state",
+          "summary": "Read a block entity's type ID, world coordinates, runtime ID, or unsaved dirty flag."
+        },
+        {
+          "name": "Custom plugin data",
+          "summary": "Attach, read, check, or remove namespaced custom data stored on this block entity."
+        }
+      ],
+      "calls": {
+        "resource-location": {
+          "group": "Identity, position & dirty state",
+          "rank": 1
+        },
+        "get-position": {
+          "group": "Identity, position & dirty state",
+          "rank": 2
+        },
+        "get-id": {
+          "group": "Identity, position & dirty state",
+          "rank": 3
+        },
+        "is-dirty": {
+          "group": "Identity, position & dirty state",
+          "rank": 4
+        },
+        "clear-dirty": {
+          "group": "Identity, position & dirty state",
+          "rank": 5
+        },
+        "get-custom-data": {
+          "group": "Custom plugin data",
+          "rank": 1
+        },
+        "set-custom-data": {
+          "group": "Custom plugin data",
+          "rank": 2
+        },
+        "has-custom-data": {
+          "group": "Custom plugin data",
+          "rank": 3
+        },
+        "remove-custom-data": {
+          "group": "Custom plugin data",
+          "rank": 4
+        }
+      }
+    },
+    "container-block-entity": {
+      "groups": [
+        {
+          "name": "Inventory & base handle",
+          "summary": "Get the container's generic inventory or block-entity handle and check its size or emptiness."
+        },
+        {
+          "name": "Reading & editing slots",
+          "summary": "Read, replace, remove, or clear item stacks stored in specific container slots."
+        }
+      ],
+      "calls": {
+        "get-inventory": {
+          "group": "Inventory & base handle",
+          "rank": 1
+        },
+        "get-block-entity": {
+          "group": "Inventory & base handle",
+          "rank": 2
+        },
+        "get-size": {
+          "group": "Inventory & base handle",
+          "rank": 3
+        },
+        "is-empty": {
+          "group": "Inventory & base handle",
+          "rank": 4
+        },
+        "get-stack": {
+          "group": "Reading & editing slots",
+          "rank": 1
+        },
+        "set-stack": {
+          "group": "Reading & editing slots",
+          "rank": 2
+        },
+        "remove-stack": {
+          "group": "Reading & editing slots",
+          "rank": 3
+        },
+        "clear": {
+          "group": "Reading & editing slots",
+          "rank": 4
+        }
+      }
+    },
+    "command-block-entity": {
+      "groups": [
+        {
+          "name": "Command & execution output",
+          "summary": "Inspect the stored command, last output message, success count, and output tracking flag."
+        },
+        {
+          "name": "Redstone & condition state",
+          "summary": "Check whether the command block is powered, Always Active, or satisfied its condition."
+        }
+      ],
+      "calls": {
+        "command": {
+          "group": "Command & execution output",
+          "rank": 1
+        },
+        "last-output": {
+          "group": "Command & execution output",
+          "rank": 2
+        },
+        "success-count": {
+          "group": "Command & execution output",
+          "rank": 3
+        },
+        "track-output": {
+          "group": "Command & execution output",
+          "rank": 4
+        },
+        "get-block-entity": {
+          "group": "Command & execution output",
+          "rank": 5
+        },
+        "powered": {
+          "group": "Redstone & condition state",
+          "rank": 1
+        },
+        "auto": {
+          "group": "Redstone & condition state",
+          "rank": 2
+        },
+        "condition-met": {
+          "group": "Redstone & condition state",
+          "rank": 3
+        }
+      }
+    },
+    "sign-block-entity": {
+      "groups": [
+        {
+          "name": "Front & back sign text",
+          "summary": "Read or update the text lines, dye color, and glowing state on either side of a sign."
+        },
+        {
+          "name": "Wax lock state",
+          "summary": "Check or toggle whether a sign is waxed to prevent players from editing it."
+        }
+      ],
+      "calls": {
+        "get-front-text": {
+          "group": "Front & back sign text",
+          "rank": 1
+        },
+        "set-front-text": {
+          "group": "Front & back sign text",
+          "rank": 2
+        },
+        "get-back-text": {
+          "group": "Front & back sign text",
+          "rank": 3
+        },
+        "set-back-text": {
+          "group": "Front & back sign text",
+          "rank": 4
+        },
+        "get-block-entity": {
+          "group": "Front & back sign text",
+          "rank": 5
+        },
+        "is-waxed": {
+          "group": "Wax lock state",
+          "rank": 1
+        },
+        "set-waxed": {
+          "group": "Wax lock state",
+          "rank": 2
+        }
+      }
+    },
+    "hanging-sign-block-entity": {
+      "groups": [
+        {
+          "name": "Front & back sign text",
+          "summary": "Read or update the text lines, dye color, and glowing state on a hanging sign."
+        },
+        {
+          "name": "Wax lock state",
+          "summary": "Check or toggle whether a hanging sign is waxed to lock it from player edits."
+        }
+      ],
+      "calls": {
+        "get-front-text": {
+          "group": "Front & back sign text",
+          "rank": 1
+        },
+        "set-front-text": {
+          "group": "Front & back sign text",
+          "rank": 2
+        },
+        "get-back-text": {
+          "group": "Front & back sign text",
+          "rank": 3
+        },
+        "set-back-text": {
+          "group": "Front & back sign text",
+          "rank": 4
+        },
+        "get-block-entity": {
+          "group": "Front & back sign text",
+          "rank": 5
+        },
+        "is-waxed": {
+          "group": "Wax lock state",
+          "rank": 1
+        },
+        "set-waxed": {
+          "group": "Wax lock state",
+          "rank": 2
+        }
+      }
+    },
+    "jukebox-block-entity": {
+      "groups": [
+        {
+          "name": "Playback & disc slot",
+          "summary": "Check or control music disc playback and access the jukebox's disc slot container."
+        }
+      ],
+      "calls": {
+        "is-playing": {
+          "group": "Playback & disc slot",
+          "rank": 1
+        },
+        "start-playing": {
+          "group": "Playback & disc slot",
+          "rank": 2
+        },
+        "stop-playing": {
+          "group": "Playback & disc slot",
+          "rank": 3
+        },
+        "get-container": {
+          "group": "Playback & disc slot",
+          "rank": 4
+        },
+        "get-block-entity": {
+          "group": "Playback & disc slot",
+          "rank": 5
+        }
+      }
+    },
+    "chest-block-entity": {
+      "groups": [
+        {
+          "name": "Container & open viewers",
+          "summary": "Access the chest's item slots and check how many players currently have it open."
+        }
+      ],
+      "calls": {
+        "get-container": {
+          "group": "Container & open viewers",
+          "rank": 1
+        },
+        "viewer-count": {
+          "group": "Container & open viewers",
+          "rank": 2
+        },
+        "get-block-entity": {
+          "group": "Container & open viewers",
+          "rank": 3
+        }
+      }
+    },
+    "mob-spawner-block-entity": {
+      "groups": [
+        {
+          "name": "Spawn timing & range",
+          "summary": "Inspect the spawner's spawn count per cycle, spawn radius, and remaining tick delay."
+        }
+      ],
+      "calls": {
+        "get-spawn-count": {
+          "group": "Spawn timing & range",
+          "rank": 1
+        },
+        "get-spawn-range": {
+          "group": "Spawn timing & range",
+          "rank": 2
+        },
+        "get-delay": {
+          "group": "Spawn timing & range",
+          "rank": 3
+        },
+        "get-block-entity": {
+          "group": "Spawn timing & range",
+          "rank": 4
+        }
+      }
+    },
+    "map-block-entity": {
+      "groups": [
+        {
+          "name": "Map ID & base handle",
+          "summary": "Read or change the numeric map ID displayed by this block entity."
+        },
+        {
+          "name": "Canvas pixels & streaming",
+          "summary": "Read or paint 128x128 map pixels and broadcast updated frames to connected players."
+        }
+      ],
+      "calls": {
+        "get-map-id": {
+          "group": "Map ID & base handle",
+          "rank": 1
+        },
+        "set-map-id": {
+          "group": "Map ID & base handle",
+          "rank": 2
+        },
+        "get-block-entity": {
+          "group": "Map ID & base handle",
+          "rank": 3
+        },
+        "get-colors": {
+          "group": "Canvas pixels & streaming",
+          "rank": 1
+        },
+        "set-colors": {
+          "group": "Canvas pixels & streaming",
+          "rank": 2
+        },
+        "get-pixel": {
+          "group": "Canvas pixels & streaming",
+          "rank": 3
+        },
+        "set-pixel": {
+          "group": "Canvas pixels & streaming",
+          "rank": 4
+        },
+        "update": {
+          "group": "Canvas pixels & streaming",
+          "rank": 5
+        },
+        "stream-frame": {
+          "group": "Canvas pixels & streaming",
+          "rank": 6
+        }
+      }
+    },
+    "trapped-chest-block-entity": {
+      "groups": [
+        {
+          "name": "Container & open viewers",
+          "summary": "Access the trapped chest's item slots and check how many players currently have it open."
+        }
+      ],
+      "calls": {
+        "get-container": {
+          "group": "Container & open viewers",
+          "rank": 1
+        },
+        "viewer-count": {
+          "group": "Container & open viewers",
+          "rank": 2
+        },
+        "get-block-entity": {
+          "group": "Container & open viewers",
+          "rank": 3
+        }
+      }
+    },
+    "banner-block-entity": {
+      "groups": [
+        {
+          "name": "Name & base handle",
+          "summary": "Read the banner's custom name or convert it to a generic block-entity handle."
+        }
+      ],
+      "calls": {
+        "get-custom-name": {
+          "group": "Name & base handle",
+          "rank": 1
+        },
+        "get-block-entity": {
+          "group": "Name & base handle",
+          "rank": 2
+        }
+      }
+    },
+    "barrel-block-entity": {
+      "groups": [
+        {
+          "name": "Container & open viewers",
+          "summary": "Access the barrel's item slots and check how many players currently have it open."
+        }
+      ],
+      "calls": {
+        "get-container": {
+          "group": "Container & open viewers",
+          "rank": 1
+        },
+        "viewer-count": {
+          "group": "Container & open viewers",
+          "rank": 2
+        },
+        "get-block-entity": {
+          "group": "Container & open viewers",
+          "rank": 3
+        }
+      }
+    },
+    "beacon-block-entity": {
+      "groups": [
+        {
+          "name": "Effects, pyramid & slot",
+          "summary": "Read the beacon's primary and secondary effects, pyramid tier level, and payment slot."
+        }
+      ],
+      "calls": {
+        "get-primary-effect": {
+          "group": "Effects, pyramid & slot",
+          "rank": 1
+        },
+        "get-secondary-effect": {
+          "group": "Effects, pyramid & slot",
+          "rank": 2
+        },
+        "get-levels": {
+          "group": "Effects, pyramid & slot",
+          "rank": 3
+        },
+        "get-container": {
+          "group": "Effects, pyramid & slot",
+          "rank": 4
+        },
+        "get-block-entity": {
+          "group": "Effects, pyramid & slot",
+          "rank": 5
+        }
+      }
+    },
+    "bed-block-entity": {
+      "groups": [
+        {
+          "name": "Base block entity handle",
+          "summary": "Convert this bed handle to a generic block-entity to read its ID, position, or custom data."
+        }
+      ],
+      "calls": {
+        "get-block-entity": {
+          "group": "Base block entity handle",
+          "rank": 1
+        }
+      }
+    },
+    "beehive-block-entity": {
+      "groups": [
+        {
+          "name": "Bee count & base handle",
+          "summary": "Check how many bees are inside this hive or get its generic block-entity handle."
+        }
+      ],
+      "calls": {
+        "get-bee-count": {
+          "group": "Bee count & base handle",
+          "rank": 1
+        },
+        "get-block-entity": {
+          "group": "Bee count & base handle",
+          "rank": 2
+        }
+      }
+    },
+    "bell-block-entity": {
+      "groups": [
+        {
+          "name": "Ringing state & handle",
+          "summary": "Check whether the bell is ringing and how many ticks it has been swinging."
+        }
+      ],
+      "calls": {
+        "is-ringing": {
+          "group": "Ringing state & handle",
+          "rank": 1
+        },
+        "get-ring-ticks": {
+          "group": "Ringing state & handle",
+          "rank": 2
+        },
+        "get-block-entity": {
+          "group": "Ringing state & handle",
+          "rank": 3
+        }
+      }
+    },
+    "blasting-furnace-block-entity": {
+      "groups": [
+        {
+          "name": "Slots & cooking progress",
+          "summary": "Access the blast furnace's slots and inspect how far the current smelting cycle has progressed."
+        },
+        {
+          "name": "Fuel & burn state",
+          "summary": "Check whether the blast furnace is burning fuel and how much fuel time remains."
+        }
+      ],
+      "calls": {
+        "get-container": {
+          "group": "Slots & cooking progress",
+          "rank": 1
+        },
+        "get-cooking-time-spent": {
+          "group": "Slots & cooking progress",
+          "rank": 2
+        },
+        "get-cooking-total-time": {
+          "group": "Slots & cooking progress",
+          "rank": 3
+        },
+        "get-block-entity": {
+          "group": "Slots & cooking progress",
+          "rank": 4
+        },
+        "is-burning": {
+          "group": "Fuel & burn state",
+          "rank": 1
+        },
+        "get-lit-time-remaining": {
+          "group": "Fuel & burn state",
+          "rank": 2
+        },
+        "get-lit-total-time": {
+          "group": "Fuel & burn state",
+          "rank": 3
+        }
+      }
+    },
+    "brewing-stand-block-entity": {
+      "groups": [
+        {
+          "name": "Brewing, fuel & slots",
+          "summary": "Read remaining brew ticks, blaze powder fuel charge, and the brewing stand's bottle slots."
+        }
+      ],
+      "calls": {
+        "get-brew-time": {
+          "group": "Brewing, fuel & slots",
+          "rank": 1
+        },
+        "get-fuel": {
+          "group": "Brewing, fuel & slots",
+          "rank": 2
+        },
+        "get-container": {
+          "group": "Brewing, fuel & slots",
+          "rank": 3
+        },
+        "get-block-entity": {
+          "group": "Brewing, fuel & slots",
+          "rank": 4
+        }
+      }
+    },
+    "brushable-block-block-entity": {
+      "groups": [
+        {
+          "name": "Base block entity handle",
+          "summary": "Convert this suspicious sand or gravel handle to a generic block-entity for position or data."
+        }
+      ],
+      "calls": {
+        "get-block-entity": {
+          "group": "Base block entity handle",
+          "rank": 1
+        }
+      }
+    },
+    "calibrated-sculk-sensor-block-entity": {
+      "groups": [
+        {
+          "name": "Base block entity handle",
+          "summary": "Convert this calibrated sculk sensor handle to a generic block-entity for position or data."
+        }
+      ],
+      "calls": {
+        "get-block-entity": {
+          "group": "Base block entity handle",
+          "rank": 1
+        }
+      }
+    },
+    "campfire-block-entity": {
+      "groups": [
+        {
+          "name": "Cooking slots & handle",
+          "summary": "Access the campfire's cooking item slots or its generic block-entity handle."
+        }
+      ],
+      "calls": {
+        "get-container": {
+          "group": "Cooking slots & handle",
+          "rank": 1
+        },
+        "get-block-entity": {
+          "group": "Cooking slots & handle",
+          "rank": 2
+        }
+      }
+    },
+    "chiseled-bookshelf-block-entity": {
+      "groups": [
+        {
+          "name": "Book slots & last interaction",
+          "summary": "Access the bookshelf's book slots and see which slot a player interacted with most recently."
+        }
+      ],
+      "calls": {
+        "get-container": {
+          "group": "Book slots & last interaction",
+          "rank": 1
+        },
+        "get-last-interacted-slot": {
+          "group": "Book slots & last interaction",
+          "rank": 2
+        },
+        "get-block-entity": {
+          "group": "Book slots & last interaction",
+          "rank": 3
+        }
+      }
+    },
+    "comparator-block-entity": {
+      "groups": [
+        {
+          "name": "Signal strength & handle",
+          "summary": "Read the redstone comparator's stored output signal strength or base block-entity handle."
+        }
+      ],
+      "calls": {
+        "get-output-signal": {
+          "group": "Signal strength & handle",
+          "rank": 1
+        },
+        "get-block-entity": {
+          "group": "Signal strength & handle",
+          "rank": 2
+        }
+      }
+    },
+    "conduit-block-entity": {
+      "groups": [
+        {
+          "name": "Base block entity handle",
+          "summary": "Convert this conduit handle to a generic block-entity to read its ID, position, or custom data."
+        }
+      ],
+      "calls": {
+        "get-block-entity": {
+          "group": "Base block entity handle",
+          "rank": 1
+        }
+      }
+    },
+    "copper-golem-statue-block-entity": {
+      "groups": [
+        {
+          "name": "Base block entity handle",
+          "summary": "Convert this copper golem statue handle to a generic block-entity for position or data."
+        }
+      ],
+      "calls": {
+        "get-block-entity": {
+          "group": "Base block entity handle",
+          "rank": 1
+        }
+      }
+    },
+    "crafter-block-entity": {
+      "groups": [
+        {
+          "name": "Crafting state & slots",
+          "summary": "Check redstone trigger state, remaining crafting ticks, and the crafter's grid slots."
+        }
+      ],
+      "calls": {
+        "is-triggered": {
+          "group": "Crafting state & slots",
+          "rank": 1
+        },
+        "get-crafting-ticks-remaining": {
+          "group": "Crafting state & slots",
+          "rank": 2
+        },
+        "get-container": {
+          "group": "Crafting state & slots",
+          "rank": 3
+        },
+        "get-block-entity": {
+          "group": "Crafting state & slots",
+          "rank": 4
+        }
+      }
+    },
+    "creaking-heart-block-entity": {
+      "groups": [
+        {
+          "name": "Linked mob & handle",
+          "summary": "Read the UUID of the linked creaking mob or get the generic block-entity handle."
+        }
+      ],
+      "calls": {
+        "get-creaking-uuid": {
+          "group": "Linked mob & handle",
+          "rank": 1
+        },
+        "get-block-entity": {
+          "group": "Linked mob & handle",
+          "rank": 2
+        }
+      }
+    },
+    "daylight-detector-block-entity": {
+      "groups": [
+        {
+          "name": "Base block entity handle",
+          "summary": "Convert this daylight detector handle to a generic block-entity for position or custom data."
+        }
+      ],
+      "calls": {
+        "get-block-entity": {
+          "group": "Base block entity handle",
+          "rank": 1
+        }
+      }
+    },
+    "decorated-pot-block-entity": {
+      "groups": [
+        {
+          "name": "Base block entity handle",
+          "summary": "Convert this decorated pot handle to a generic block-entity for position or custom data."
+        }
+      ],
+      "calls": {
+        "get-block-entity": {
+          "group": "Base block entity handle",
+          "rank": 1
+        }
+      }
+    },
+    "dispenser-block-entity": {
+      "groups": [
+        {
+          "name": "Inventory slots & handle",
+          "summary": "Access the dispenser's 9-slot inventory or its generic block-entity handle."
+        }
+      ],
+      "calls": {
+        "get-container": {
+          "group": "Inventory slots & handle",
+          "rank": 1
+        },
+        "get-block-entity": {
+          "group": "Inventory slots & handle",
+          "rank": 2
+        }
+      }
+    },
+    "dropper-block-entity": {
+      "groups": [
+        {
+          "name": "Inventory slots & handle",
+          "summary": "Access the dropper's 9-slot inventory or its generic block-entity handle."
+        }
+      ],
+      "calls": {
+        "get-container": {
+          "group": "Inventory slots & handle",
+          "rank": 1
+        },
+        "get-block-entity": {
+          "group": "Inventory slots & handle",
+          "rank": 2
+        }
+      }
+    },
+    "enchanting-table-block-entity": {
+      "groups": [
+        {
+          "name": "Base block entity handle",
+          "summary": "Convert this enchanting table handle to a generic block-entity for position or custom data."
+        }
+      ],
+      "calls": {
+        "get-block-entity": {
+          "group": "Base block entity handle",
+          "rank": 1
+        }
+      }
+    },
+    "end-gateway-block-entity": {
+      "groups": [
+        {
+          "name": "Age, teleport & handle",
+          "summary": "Check the end gateway's tick age and whether it performs exact-coordinate teleports."
+        }
+      ],
+      "calls": {
+        "get-age": {
+          "group": "Age, teleport & handle",
+          "rank": 1
+        },
+        "is-exact-teleport": {
+          "group": "Age, teleport & handle",
+          "rank": 2
+        },
+        "get-block-entity": {
+          "group": "Age, teleport & handle",
+          "rank": 3
+        }
+      }
+    },
+    "end-portal-block-entity": {
+      "groups": [
+        {
+          "name": "Base block entity handle",
+          "summary": "Convert this end portal handle to a generic block-entity for position or custom data."
+        }
+      ],
+      "calls": {
+        "get-block-entity": {
+          "group": "Base block entity handle",
+          "rank": 1
+        }
+      }
+    },
+    "ender-chest-block-entity": {
+      "groups": [
+        {
+          "name": "Viewers & base handle",
+          "summary": "Check how many players currently have this ender chest open or get its base handle."
+        }
+      ],
+      "calls": {
+        "viewer-count": {
+          "group": "Viewers & base handle",
+          "rank": 1
+        },
+        "get-block-entity": {
+          "group": "Viewers & base handle",
+          "rank": 2
+        }
+      }
+    },
+    "furnace-block-entity": {
+      "groups": [
+        {
+          "name": "Slots & cooking progress",
+          "summary": "Access the furnace's slots and inspect how far the current smelting cycle has progressed."
+        },
+        {
+          "name": "Fuel & burn state",
+          "summary": "Check whether the furnace is burning fuel and how much fuel burn time remains."
+        }
+      ],
+      "calls": {
+        "get-container": {
+          "group": "Slots & cooking progress",
+          "rank": 1
+        },
+        "get-cooking-time-spent": {
+          "group": "Slots & cooking progress",
+          "rank": 2
+        },
+        "get-cooking-total-time": {
+          "group": "Slots & cooking progress",
+          "rank": 3
+        },
+        "get-block-entity": {
+          "group": "Slots & cooking progress",
+          "rank": 4
+        },
+        "is-burning": {
+          "group": "Fuel & burn state",
+          "rank": 1
+        },
+        "get-lit-time-remaining": {
+          "group": "Fuel & burn state",
+          "rank": 2
+        },
+        "get-lit-total-time": {
+          "group": "Fuel & burn state",
+          "rank": 3
+        }
+      }
+    },
+    "hopper-block-entity": {
+      "groups": [
+        {
+          "name": "Transfer cooldown & slots",
+          "summary": "Read the hopper's item transfer cooldown ticks and access its 5-slot container."
+        }
+      ],
+      "calls": {
+        "get-cooldown": {
+          "group": "Transfer cooldown & slots",
+          "rank": 1
+        },
+        "get-container": {
+          "group": "Transfer cooldown & slots",
+          "rank": 2
+        },
+        "get-block-entity": {
+          "group": "Transfer cooldown & slots",
+          "rank": 3
+        }
+      }
+    },
+    "jigsaw-block-entity": {
+      "groups": [
+        {
+          "name": "Connectors & template pool",
+          "summary": "Inspect the jigsaw's connector names, target template pool, and replacement final block state."
+        },
+        {
+          "name": "Generation priorities",
+          "summary": "Read selection and placement priority numbers used during structure generation."
+        }
+      ],
+      "calls": {
+        "get-name": {
+          "group": "Connectors & template pool",
+          "rank": 1
+        },
+        "get-target": {
+          "group": "Connectors & template pool",
+          "rank": 2
+        },
+        "get-pool": {
+          "group": "Connectors & template pool",
+          "rank": 3
+        },
+        "get-final-state": {
+          "group": "Connectors & template pool",
+          "rank": 4
+        },
+        "get-block-entity": {
+          "group": "Connectors & template pool",
+          "rank": 5
+        },
+        "get-selection-priority": {
+          "group": "Generation priorities",
+          "rank": 1
+        },
+        "get-placement-priority": {
+          "group": "Generation priorities",
+          "rank": 2
+        }
+      }
+    },
+    "lectern-block-entity": {
+      "groups": [
+        {
+          "name": "Open page & book slot",
+          "summary": "Read the currently open page index and access the lectern's book container slot."
+        }
+      ],
+      "calls": {
+        "get-page": {
+          "group": "Open page & book slot",
+          "rank": 1
+        },
+        "get-container": {
+          "group": "Open page & book slot",
+          "rank": 2
+        },
+        "get-block-entity": {
+          "group": "Open page & book slot",
+          "rank": 3
+        }
+      }
+    },
+    "piston-block-entity": {
+      "groups": [
+        {
+          "name": "Movement progress & state",
+          "summary": "Check a moving piston's travel progress, extend direction, and whether it is the piston head."
+        }
+      ],
+      "calls": {
+        "get-progress": {
+          "group": "Movement progress & state",
+          "rank": 1
+        },
+        "is-extending": {
+          "group": "Movement progress & state",
+          "rank": 2
+        },
+        "is-source": {
+          "group": "Movement progress & state",
+          "rank": 3
+        },
+        "get-block-entity": {
+          "group": "Movement progress & state",
+          "rank": 4
+        }
+      }
+    },
+    "potent-sulfur-block-entity": {
+      "groups": [
+        {
+          "name": "Base block entity handle",
+          "summary": "Convert this potent sulfur handle to a generic block-entity for position or custom data."
+        }
+      ],
+      "calls": {
+        "get-block-entity": {
+          "group": "Base block entity handle",
+          "rank": 1
+        }
+      }
+    },
+    "sculk-catalyst-block-entity": {
+      "groups": [
+        {
+          "name": "Base block entity handle",
+          "summary": "Convert this sculk catalyst handle to a generic block-entity for position or custom data."
+        }
+      ],
+      "calls": {
+        "get-block-entity": {
+          "group": "Base block entity handle",
+          "rank": 1
+        }
+      }
+    },
+    "sculk-sensor-block-entity": {
+      "groups": [
+        {
+          "name": "Base block entity handle",
+          "summary": "Convert this sculk sensor handle to a generic block-entity for position or custom data."
+        }
+      ],
+      "calls": {
+        "get-block-entity": {
+          "group": "Base block entity handle",
+          "rank": 1
+        }
+      }
+    },
+    "sculk-shrieker-block-entity": {
+      "groups": [
+        {
+          "name": "Warning level & handle",
+          "summary": "Read the shrieker's stored warden warning level or get its generic block-entity handle."
+        }
+      ],
+      "calls": {
+        "get-warning-level": {
+          "group": "Warning level & handle",
+          "rank": 1
+        },
+        "get-block-entity": {
+          "group": "Warning level & handle",
+          "rank": 2
+        }
+      }
+    },
+    "shelf-block-entity": {
+      "groups": [
+        {
+          "name": "Inventory slots & handle",
+          "summary": "Access the shelf's displayed item slots or its generic block-entity handle."
+        }
+      ],
+      "calls": {
+        "get-container": {
+          "group": "Inventory slots & handle",
+          "rank": 1
+        },
+        "get-block-entity": {
+          "group": "Inventory slots & handle",
+          "rank": 2
+        }
+      }
+    },
+    "shulker-box-block-entity": {
+      "groups": [
+        {
+          "name": "Container & open viewers",
+          "summary": "Access the shulker box's slots and check how many players currently have it open."
+        }
+      ],
+      "calls": {
+        "get-container": {
+          "group": "Container & open viewers",
+          "rank": 1
+        },
+        "viewer-count": {
+          "group": "Container & open viewers",
+          "rank": 2
+        },
+        "get-block-entity": {
+          "group": "Container & open viewers",
+          "rank": 3
+        }
+      }
+    },
+    "skull-block-entity": {
+      "groups": [
+        {
+          "name": "Note block sound & handle",
+          "summary": "Read the custom sound event played on a note block or get the base block-entity handle."
+        }
+      ],
+      "calls": {
+        "get-note-block-sound": {
+          "group": "Note block sound & handle",
+          "rank": 1
+        },
+        "get-block-entity": {
+          "group": "Note block sound & handle",
+          "rank": 2
+        }
+      }
+    },
+    "smoker-block-entity": {
+      "groups": [
+        {
+          "name": "Slots & cooking progress",
+          "summary": "Access the smoker's slots and inspect how far the current cooking cycle has progressed."
+        },
+        {
+          "name": "Fuel & burn state",
+          "summary": "Check whether the smoker is burning fuel and how much fuel burn time remains."
+        }
+      ],
+      "calls": {
+        "get-container": {
+          "group": "Slots & cooking progress",
+          "rank": 1
+        },
+        "get-cooking-time-spent": {
+          "group": "Slots & cooking progress",
+          "rank": 2
+        },
+        "get-cooking-total-time": {
+          "group": "Slots & cooking progress",
+          "rank": 3
+        },
+        "get-block-entity": {
+          "group": "Slots & cooking progress",
+          "rank": 4
+        },
+        "is-burning": {
+          "group": "Fuel & burn state",
+          "rank": 1
+        },
+        "get-lit-time-remaining": {
+          "group": "Fuel & burn state",
+          "rank": 2
+        },
+        "get-lit-total-time": {
+          "group": "Fuel & burn state",
+          "rank": 3
+        }
+      }
+    },
+    "structure-block-block-entity": {
+      "groups": [
+        {
+          "name": "Template & integrity settings",
+          "summary": "Read the structure block's template name, mode, author, integrity fraction, and decay seed."
+        }
+      ],
+      "calls": {
+        "get-name": {
+          "group": "Template & integrity settings",
+          "rank": 1
+        },
+        "get-mode": {
+          "group": "Template & integrity settings",
+          "rank": 2
+        },
+        "get-author": {
+          "group": "Template & integrity settings",
+          "rank": 3
+        },
+        "get-integrity": {
+          "group": "Template & integrity settings",
+          "rank": 4
+        },
+        "get-seed": {
+          "group": "Template & integrity settings",
+          "rank": 5
+        },
+        "get-block-entity": {
+          "group": "Template & integrity settings",
+          "rank": 6
+        }
+      }
+    },
+    "test-block-block-entity": {
+      "groups": [
+        {
+          "name": "Base block entity handle",
+          "summary": "Convert this test block handle to a generic block-entity for position or custom data."
+        }
+      ],
+      "calls": {
+        "get-block-entity": {
+          "group": "Base block entity handle",
+          "rank": 1
+        }
+      }
+    },
+    "test-instance-block-block-entity": {
+      "groups": [
+        {
+          "name": "Base block entity handle",
+          "summary": "Convert this test instance block handle to a generic block-entity for position or custom data."
+        }
+      ],
+      "calls": {
+        "get-block-entity": {
+          "group": "Base block entity handle",
+          "rank": 1
+        }
+      }
+    },
+    "trial-spawner-block-entity": {
+      "groups": [
+        {
+          "name": "Base block entity handle",
+          "summary": "Convert this trial spawner handle to a generic block-entity for position or custom data."
+        }
+      ],
+      "calls": {
+        "get-block-entity": {
+          "group": "Base block entity handle",
+          "rank": 1
+        }
+      }
+    },
+    "vault-block-entity": {
+      "groups": [
+        {
+          "name": "Base block entity handle",
+          "summary": "Convert this vault handle to a generic block-entity for position or custom data."
+        }
+      ],
+      "calls": {
+        "get-block-entity": {
+          "group": "Base block entity handle",
+          "rank": 1
+        }
+      }
+    }
+  },
+  "display": {
+    "display-entity": {
+      "groups": [
+        {
+          "name": "Entity conversion & transforms",
+          "summary": "Convert a generic entity to a display handle and read or set its 3D translation, scale, and rotation."
+        },
+        {
+          "name": "Animation & interpolation",
+          "summary": "Configure smooth transition durations and start delays for transforms and teleports."
+        },
+        {
+          "name": "Billboard, range & culling",
+          "summary": "Control viewer-facing billboard rotation, view distance multiplier, and render culling bounds."
+        },
+        {
+          "name": "Shadows, glow & brightness",
+          "summary": "Customize ground shadow size and opacity, outline glow color, and light level overrides."
+        }
+      ],
+      "calls": {
+        "from-entity": {
+          "group": "Entity conversion & transforms",
+          "rank": 1
+        },
+        "get-entity": {
+          "group": "Entity conversion & transforms",
+          "rank": 2
+        },
+        "get-transformation": {
+          "group": "Entity conversion & transforms",
+          "rank": 3
+        },
+        "set-transformation": {
+          "group": "Entity conversion & transforms",
+          "rank": 4
+        },
+        "set-interpolation-duration": {
+          "group": "Animation & interpolation",
+          "rank": 1
+        },
+        "get-interpolation-duration": {
+          "group": "Animation & interpolation",
+          "rank": 2
+        },
+        "set-interpolation-start": {
+          "group": "Animation & interpolation",
+          "rank": 3
+        },
+        "get-interpolation-start": {
+          "group": "Animation & interpolation",
+          "rank": 4
+        },
+        "set-teleport-duration": {
+          "group": "Animation & interpolation",
+          "rank": 5
+        },
+        "get-teleport-duration": {
+          "group": "Animation & interpolation",
+          "rank": 6
+        },
+        "set-billboard": {
+          "group": "Billboard, range & culling",
+          "rank": 1
+        },
+        "get-billboard": {
+          "group": "Billboard, range & culling",
+          "rank": 2
+        },
+        "set-view-range": {
+          "group": "Billboard, range & culling",
+          "rank": 3
+        },
+        "get-view-range": {
+          "group": "Billboard, range & culling",
+          "rank": 4
+        },
+        "set-display-width": {
+          "group": "Billboard, range & culling",
+          "rank": 5
+        },
+        "get-display-width": {
+          "group": "Billboard, range & culling",
+          "rank": 6
+        },
+        "set-display-height": {
+          "group": "Billboard, range & culling",
+          "rank": 7
+        },
+        "get-display-height": {
+          "group": "Billboard, range & culling",
+          "rank": 8
+        },
+        "set-shadow-radius": {
+          "group": "Shadows, glow & brightness",
+          "rank": 1
+        },
+        "get-shadow-radius": {
+          "group": "Shadows, glow & brightness",
+          "rank": 2
+        },
+        "set-shadow-strength": {
+          "group": "Shadows, glow & brightness",
+          "rank": 3
+        },
+        "get-shadow-strength": {
+          "group": "Shadows, glow & brightness",
+          "rank": 4
+        },
+        "set-glow-color-override": {
+          "group": "Shadows, glow & brightness",
+          "rank": 5
+        },
+        "get-glow-color-override": {
+          "group": "Shadows, glow & brightness",
+          "rank": 6
+        },
+        "set-brightness": {
+          "group": "Shadows, glow & brightness",
+          "rank": 7
+        },
+        "get-brightness": {
+          "group": "Shadows, glow & brightness",
+          "rank": 8
+        }
+      }
+    },
+    "block-display-entity": {
+      "groups": [
+        {
+          "name": "Entity conversion & block state",
+          "summary": "Convert a generic entity to a block display and read or change the numeric block state rendered."
+        }
+      ],
+      "calls": {
+        "from-entity": {
+          "group": "Entity conversion & block state",
+          "rank": 1
+        },
+        "get-display": {
+          "group": "Entity conversion & block state",
+          "rank": 2
+        },
+        "get-entity": {
+          "group": "Entity conversion & block state",
+          "rank": 3
+        },
+        "get-block-state-id": {
+          "group": "Entity conversion & block state",
+          "rank": 4
+        },
+        "set-block-state-id": {
+          "group": "Entity conversion & block state",
+          "rank": 5
+        }
+      }
+    },
+    "item-display-entity": {
+      "groups": [
+        {
+          "name": "Entity & display handles",
+          "summary": "Convert a generic entity to an item display or access its shared display and entity handles."
+        },
+        {
+          "name": "Displayed item & orientation",
+          "summary": "Read or set the displayed item stack and its transform preset such as gui, ground, or fixed."
+        }
+      ],
+      "calls": {
+        "from-entity": {
+          "group": "Entity & display handles",
+          "rank": 1
+        },
+        "get-display": {
+          "group": "Entity & display handles",
+          "rank": 2
+        },
+        "get-entity": {
+          "group": "Entity & display handles",
+          "rank": 3
+        },
+        "get-item": {
+          "group": "Displayed item & orientation",
+          "rank": 1
+        },
+        "set-item": {
+          "group": "Displayed item & orientation",
+          "rank": 2
+        },
+        "get-item-display-mode": {
+          "group": "Displayed item & orientation",
+          "rank": 3
+        },
+        "set-item-display-mode": {
+          "group": "Displayed item & orientation",
+          "rank": 4
+        }
+      }
+    },
+    "text-display-entity": {
+      "groups": [
+        {
+          "name": "Entity & display handles",
+          "summary": "Convert a generic entity to a text display or access its shared display and entity handles."
+        },
+        {
+          "name": "Text content & layout",
+          "summary": "Set the displayed text component, wrap line width in pixels, and horizontal text alignment."
+        },
+        {
+          "name": "Background, opacity & shadow",
+          "summary": "Style the text box background color, character opacity, drop shadow, and see-through rendering."
+        }
+      ],
+      "calls": {
+        "from-entity": {
+          "group": "Entity & display handles",
+          "rank": 1
+        },
+        "get-display": {
+          "group": "Entity & display handles",
+          "rank": 2
+        },
+        "get-entity": {
+          "group": "Entity & display handles",
+          "rank": 3
+        },
+        "get-text": {
+          "group": "Text content & layout",
+          "rank": 1
+        },
+        "set-text": {
+          "group": "Text content & layout",
+          "rank": 2
+        },
+        "get-line-width": {
+          "group": "Text content & layout",
+          "rank": 3
+        },
+        "set-line-width": {
+          "group": "Text content & layout",
+          "rank": 4
+        },
+        "get-alignment": {
+          "group": "Text content & layout",
+          "rank": 5
+        },
+        "set-alignment": {
+          "group": "Text content & layout",
+          "rank": 6
+        },
+        "get-background": {
+          "group": "Background, opacity & shadow",
+          "rank": 1
+        },
+        "set-background": {
+          "group": "Background, opacity & shadow",
+          "rank": 2
+        },
+        "get-default-background": {
+          "group": "Background, opacity & shadow",
+          "rank": 3
+        },
+        "set-default-background": {
+          "group": "Background, opacity & shadow",
+          "rank": 4
+        },
+        "get-text-opacity": {
+          "group": "Background, opacity & shadow",
+          "rank": 5
+        },
+        "set-text-opacity": {
+          "group": "Background, opacity & shadow",
+          "rank": 6
+        },
+        "get-shadow": {
+          "group": "Background, opacity & shadow",
+          "rank": 7
+        },
+        "set-shadow": {
+          "group": "Background, opacity & shadow",
+          "rank": 8
+        },
+        "get-see-through": {
+          "group": "Background, opacity & shadow",
+          "rank": 9
+        },
+        "set-see-through": {
+          "group": "Background, opacity & shadow",
+          "rank": 10
+        }
+      }
+    },
+    "interaction-entity": {
+      "groups": [
+        {
+          "name": "Entity conversion",
+          "summary": "Convert a generic entity to an interaction hitbox or access its underlying entity handle."
+        },
+        {
+          "name": "Hitbox size & response",
+          "summary": "Configure the clickable box width, height, and whether clicks trigger an arm swing and sound."
+        },
+        {
+          "name": "Recent player interactions",
+          "summary": "Check the UUID of the last player who right-clicked or left-clicked this interaction box."
+        }
+      ],
+      "calls": {
+        "from-entity": {
+          "group": "Entity conversion",
+          "rank": 1
+        },
+        "get-entity": {
+          "group": "Entity conversion",
+          "rank": 2
+        },
+        "get-width": {
+          "group": "Hitbox size & response",
+          "rank": 1
+        },
+        "set-width": {
+          "group": "Hitbox size & response",
+          "rank": 2
+        },
+        "get-height": {
+          "group": "Hitbox size & response",
+          "rank": 3
+        },
+        "set-height": {
+          "group": "Hitbox size & response",
+          "rank": 4
+        },
+        "get-response": {
+          "group": "Hitbox size & response",
+          "rank": 5
+        },
+        "set-response": {
+          "group": "Hitbox size & response",
+          "rank": 6
+        },
+        "get-last-interaction": {
+          "group": "Recent player interactions",
+          "rank": 1
+        },
+        "get-last-attacker": {
+          "group": "Recent player interactions",
+          "rank": 2
+        }
+      }
+    }
+  },
+  "text": {
+    "text-component": {
+      "groups": [
+        {
+          "name": "Creating & parsing text",
+          "summary": "Build plain, translated, keybind, or selector components, or parse legacy strings and JSON."
+        },
+        {
+          "name": "Children & serialization",
+          "summary": "Append child components or strings, extract plain text, and serialize to NBT or ANSI console."
+        },
+        {
+          "name": "Colors & gradients",
+          "summary": "Apply named colors, custom RGB colors, smooth gradients, rainbows, and shadow colors."
+        },
+        {
+          "name": "Formatting & fonts",
+          "summary": "Toggle bold, italic, underline, strikethrough, obfuscation, custom fonts, or shift-click text."
+        },
+        {
+          "name": "Click actions",
+          "summary": "Trigger commands, chat suggestions, URLs, clipboard copies, or book page jumps on click."
+        },
+        {
+          "name": "Hover tooltips",
+          "summary": "Show a formatted text, item SNBT, or entity tooltip when a player hovers over this text."
+        }
+      ],
+      "calls": {
+        "text": {
+          "group": "Creating & parsing text",
+          "rank": 1
+        },
+        "translate": {
+          "group": "Creating & parsing text",
+          "rank": 2
+        },
+        "translate-cross": {
+          "group": "Creating & parsing text",
+          "rank": 3
+        },
+        "from-legacy-string": {
+          "group": "Creating & parsing text",
+          "rank": 4
+        },
+        "from-legacy-string-with-code": {
+          "group": "Creating & parsing text",
+          "rank": 5
+        },
+        "from-json": {
+          "group": "Creating & parsing text",
+          "rank": 6
+        },
+        "to-json": {
+          "group": "Creating & parsing text",
+          "rank": 7
+        },
+        "keybind": {
+          "group": "Creating & parsing text",
+          "rank": 8
+        },
+        "entity-names": {
+          "group": "Creating & parsing text",
+          "rank": 9
+        },
+        "custom": {
+          "group": "Creating & parsing text",
+          "rank": 10
+        },
+        "add-text": {
+          "group": "Children & serialization",
+          "rank": 1
+        },
+        "add-child": {
+          "group": "Children & serialization",
+          "rank": 2
+        },
+        "get-text": {
+          "group": "Children & serialization",
+          "rank": 3
+        },
+        "to-pretty-console": {
+          "group": "Children & serialization",
+          "rank": 4
+        },
+        "encode": {
+          "group": "Children & serialization",
+          "rank": 5
+        },
+        "color-named": {
+          "group": "Colors & gradients",
+          "rank": 1
+        },
+        "color-rgb": {
+          "group": "Colors & gradients",
+          "rank": 2
+        },
+        "gradient-named": {
+          "group": "Colors & gradients",
+          "rank": 3
+        },
+        "gradient": {
+          "group": "Colors & gradients",
+          "rank": 4
+        },
+        "rainbow": {
+          "group": "Colors & gradients",
+          "rank": 5
+        },
+        "shadow-color": {
+          "group": "Colors & gradients",
+          "rank": 6
+        },
+        "bold": {
+          "group": "Formatting & fonts",
+          "rank": 1
+        },
+        "italic": {
+          "group": "Formatting & fonts",
+          "rank": 2
+        },
+        "underlined": {
+          "group": "Formatting & fonts",
+          "rank": 3
+        },
+        "strikethrough": {
+          "group": "Formatting & fonts",
+          "rank": 4
+        },
+        "obfuscated": {
+          "group": "Formatting & fonts",
+          "rank": 5
+        },
+        "font": {
+          "group": "Formatting & fonts",
+          "rank": 6
+        },
+        "insertion": {
+          "group": "Formatting & fonts",
+          "rank": 7
+        },
+        "click-run-command": {
+          "group": "Click actions",
+          "rank": 1
+        },
+        "click-suggest-command": {
+          "group": "Click actions",
+          "rank": 2
+        },
+        "click-open-url": {
+          "group": "Click actions",
+          "rank": 3
+        },
+        "click-copy-to-clipboard": {
+          "group": "Click actions",
+          "rank": 4
+        },
+        "click-change-page": {
+          "group": "Click actions",
+          "rank": 5
+        },
+        "click-open-file": {
+          "group": "Click actions",
+          "rank": 6
+        },
+        "hover-show-text": {
+          "group": "Hover tooltips",
+          "rank": 1
+        },
+        "hover-show-item": {
+          "group": "Hover tooltips",
+          "rank": 2
+        },
+        "hover-show-entity": {
+          "group": "Hover tooltips",
+          "rank": 3
+        }
+      }
+    },
+    "i18n": {
+      "groups": [
+        {
+          "name": "Loading & reading translations",
+          "summary": "Load localized translation maps from JSON and look up translated strings by key and locale."
+        }
+      ],
+      "calls": {
+        "translate": {
+          "group": "Loading & reading translations",
+          "rank": 1
+        },
+        "load-translations": {
+          "group": "Loading & reading translations",
+          "rank": 2
+        }
+      }
+    }
+  },
+  "scoreboard": {
+    "scoreboard": {
+      "groups": [
+        {
+          "name": "Objectives & display slots",
+          "summary": "Create, update, inspect, or remove scoreboard objectives and assign them to screen display slots."
+        },
+        {
+          "name": "Reading & updating scores",
+          "summary": "Set, increment, read, list, or reset integer scores for players and named entries."
+        },
+        {
+          "name": "Teams & formatting",
+          "summary": "Create and manage scoreboard teams with prefixes, suffixes, colors, and player membership."
+        }
+      ],
+      "calls": {
+        "add-objective": {
+          "group": "Objectives & display slots",
+          "rank": 1
+        },
+        "update-objective": {
+          "group": "Objectives & display slots",
+          "rank": 2
+        },
+        "remove-objective": {
+          "group": "Objectives & display slots",
+          "rank": 3
+        },
+        "get-objectives": {
+          "group": "Objectives & display slots",
+          "rank": 4
+        },
+        "has-objective": {
+          "group": "Objectives & display slots",
+          "rank": 5
+        },
+        "get-objective-criterion": {
+          "group": "Objectives & display slots",
+          "rank": 6
+        },
+        "set-display-slot": {
+          "group": "Objectives & display slots",
+          "rank": 7
+        },
+        "clear-display-slot": {
+          "group": "Objectives & display slots",
+          "rank": 8
+        },
+        "get-objective-at-slot": {
+          "group": "Objectives & display slots",
+          "rank": 9
+        },
+        "update-score": {
+          "group": "Reading & updating scores",
+          "rank": 1
+        },
+        "add-score": {
+          "group": "Reading & updating scores",
+          "rank": 2
+        },
+        "get-score": {
+          "group": "Reading & updating scores",
+          "rank": 3
+        },
+        "get-scores": {
+          "group": "Reading & updating scores",
+          "rank": 4
+        },
+        "get-objective-scores": {
+          "group": "Reading & updating scores",
+          "rank": 5
+        },
+        "get-entries": {
+          "group": "Reading & updating scores",
+          "rank": 6
+        },
+        "remove-score": {
+          "group": "Reading & updating scores",
+          "rank": 7
+        },
+        "reset-entity-scores": {
+          "group": "Reading & updating scores",
+          "rank": 8
+        },
+        "create-team": {
+          "group": "Teams & formatting",
+          "rank": 1
+        },
+        "update-team": {
+          "group": "Teams & formatting",
+          "rank": 2
+        },
+        "remove-team": {
+          "group": "Teams & formatting",
+          "rank": 3
+        },
+        "add-player-to-team": {
+          "group": "Teams & formatting",
+          "rank": 4
+        },
+        "remove-player-from-team": {
+          "group": "Teams & formatting",
+          "rank": 5
+        },
+        "clear-team-players": {
+          "group": "Teams & formatting",
+          "rank": 6
+        },
+        "get-teams": {
+          "group": "Teams & formatting",
+          "rank": 7
+        },
+        "get-team": {
+          "group": "Teams & formatting",
+          "rank": 8
+        },
+        "get-team-players": {
+          "group": "Teams & formatting",
+          "rank": 9
+        },
+        "get-player-team": {
+          "group": "Teams & formatting",
+          "rank": 10
+        }
+      }
+    },
+    "bedrock-scoreboard": {
+      "groups": [
+        {
+          "name": "Objectives & display slots",
+          "summary": "Create, update, check, or remove Bedrock objectives and control where they display on screen."
+        },
+        {
+          "name": "Reading & updating scores",
+          "summary": "Set, add, read, list, or clear entry scores on a player's Bedrock scoreboard."
+        }
+      ],
+      "calls": {
+        "add-objective": {
+          "group": "Objectives & display slots",
+          "rank": 1
+        },
+        "update-objective": {
+          "group": "Objectives & display slots",
+          "rank": 2
+        },
+        "remove-objective": {
+          "group": "Objectives & display slots",
+          "rank": 3
+        },
+        "get-objectives": {
+          "group": "Objectives & display slots",
+          "rank": 4
+        },
+        "has-objective": {
+          "group": "Objectives & display slots",
+          "rank": 5
+        },
+        "set-display-slot": {
+          "group": "Objectives & display slots",
+          "rank": 6
+        },
+        "clear-display-slot": {
+          "group": "Objectives & display slots",
+          "rank": 7
+        },
+        "update-score": {
+          "group": "Reading & updating scores",
+          "rank": 1
+        },
+        "add-score": {
+          "group": "Reading & updating scores",
+          "rank": 2
+        },
+        "get-score": {
+          "group": "Reading & updating scores",
+          "rank": 3
+        },
+        "get-scores": {
+          "group": "Reading & updating scores",
+          "rank": 4
+        },
+        "get-objective-scores": {
+          "group": "Reading & updating scores",
+          "rank": 5
+        },
+        "remove-score": {
+          "group": "Reading & updating scores",
+          "rank": 6
+        },
+        "reset-entity-scores": {
+          "group": "Reading & updating scores",
+          "rank": 7
+        }
+      }
+    },
+    "boss-bar": {
+      "groups": [
+        {
+          "name": "Creating & viewers",
+          "summary": "Create a boss bar and control which online players can see it."
+        },
+        {
+          "name": "Title, progress & style",
+          "summary": "Update the boss bar's title text, health progress, color, notch divisions, and metadata flags."
+        }
+      ],
+      "calls": {
+        "constructor": {
+          "group": "Creating & viewers",
+          "rank": 1
+        },
+        "add-player": {
+          "group": "Creating & viewers",
+          "rank": 2
+        },
+        "remove-player": {
+          "group": "Creating & viewers",
+          "rank": 3
+        },
+        "get-players": {
+          "group": "Creating & viewers",
+          "rank": 4
+        },
+        "remove-all": {
+          "group": "Creating & viewers",
+          "rank": 5
+        },
+        "set-title": {
+          "group": "Title, progress & style",
+          "rank": 1
+        },
+        "get-title": {
+          "group": "Title, progress & style",
+          "rank": 2
+        },
+        "set-health": {
+          "group": "Title, progress & style",
+          "rank": 3
+        },
+        "get-health": {
+          "group": "Title, progress & style",
+          "rank": 4
+        },
+        "set-color": {
+          "group": "Title, progress & style",
+          "rank": 5
+        },
+        "get-color": {
+          "group": "Title, progress & style",
+          "rank": 6
+        },
+        "set-division": {
+          "group": "Title, progress & style",
+          "rank": 7
+        },
+        "get-division": {
+          "group": "Title, progress & style",
+          "rank": 8
+        },
+        "set-metadata": {
+          "group": "Title, progress & style",
+          "rank": 9
+        },
+        "get-metadata": {
+          "group": "Title, progress & style",
+          "rank": 10
+        }
+      }
+    }
+  },
+  "command": {
+    "command-node": {
+      "groups": [
+        {
+          "name": "Building nodes & handlers",
+          "summary": "Create literal or argument nodes, chain child nodes, and bind execution or suggestion handlers."
+        }
+      ],
+      "calls": {
+        "literal": {
+          "group": "Building nodes & handlers",
+          "rank": 1
+        },
+        "argument": {
+          "group": "Building nodes & handlers",
+          "rank": 2
+        },
+        "then": {
+          "group": "Building nodes & handlers",
+          "rank": 3
+        },
+        "execute-with-handler-id": {
+          "group": "Building nodes & handlers",
+          "rank": 4
+        },
+        "suggest-with-handler-id": {
+          "group": "Building nodes & handlers",
+          "rank": 5
+        },
+        "require-with-handler-id": {
+          "group": "Building nodes & handlers",
+          "rank": 6
+        }
+      }
+    },
+    "command-sender": {
+      "groups": [
+        {
+          "name": "Sender identity",
+          "summary": "Check whether the command was run by a player or console, read their name, or unwrap a player."
+        },
+        {
+          "name": "Messages & feedback",
+          "summary": "Send chat, error, or system responses back to the sender and check feedback settings."
+        },
+        {
+          "name": "Sender permissions",
+          "summary": "Check server permission nodes and operator permission levels for the command sender."
+        },
+        {
+          "name": "Location & locale",
+          "summary": "Read the sender's world, 3D coordinates, and client language locale when available."
+        }
+      ],
+      "calls": {
+        "is-player": {
+          "group": "Sender identity",
+          "rank": 1
+        },
+        "is-console": {
+          "group": "Sender identity",
+          "rank": 2
+        },
+        "as-player": {
+          "group": "Sender identity",
+          "rank": 3
+        },
+        "get-name": {
+          "group": "Sender identity",
+          "rank": 4
+        },
+        "get-command-sender-type": {
+          "group": "Sender identity",
+          "rank": 5
+        },
+        "send-message": {
+          "group": "Messages & feedback",
+          "rank": 1
+        },
+        "send-error": {
+          "group": "Messages & feedback",
+          "rank": 2
+        },
+        "send-system-message": {
+          "group": "Messages & feedback",
+          "rank": 3
+        },
+        "set-success-count": {
+          "group": "Messages & feedback",
+          "rank": 4
+        },
+        "should-receive-feedback": {
+          "group": "Messages & feedback",
+          "rank": 5
+        },
+        "should-broadcast-console-to-ops": {
+          "group": "Messages & feedback",
+          "rank": 6
+        },
+        "should-track-output": {
+          "group": "Messages & feedback",
+          "rank": 7
+        },
+        "has-permission": {
+          "group": "Sender permissions",
+          "rank": 1
+        },
+        "has-permission-level": {
+          "group": "Sender permissions",
+          "rank": 2
+        },
+        "permission-level": {
+          "group": "Sender permissions",
+          "rank": 3
+        },
+        "world": {
+          "group": "Location & locale",
+          "rank": 1
+        },
+        "position": {
+          "group": "Location & locale",
+          "rank": 2
+        },
+        "get-locale": {
+          "group": "Location & locale",
+          "rank": 3
+        }
+      }
+    },
+    "consumed-args": {
+      "groups": [
+        {
+          "name": "Reading parsed arguments",
+          "summary": "Look up the parsed string value of a named argument passed to a command handler."
+        }
+      ],
+      "calls": {
+        "get-value": {
+          "group": "Reading parsed arguments",
+          "rank": 1
+        }
+      }
+    },
+    "command": {
+      "groups": [
+        {
+          "name": "Creating & attaching handlers",
+          "summary": "Create a root command with aliases, attach subcommand nodes, or bind a root handler."
+        }
+      ],
+      "calls": {
+        "constructor": {
+          "group": "Creating & attaching handlers",
+          "rank": 1
+        },
+        "then": {
+          "group": "Creating & attaching handlers",
+          "rank": 2
+        },
+        "execute-with-handler-id": {
+          "group": "Creating & attaching handlers",
+          "rank": 3
+        }
+      }
+    }
+  },
+  "context": {
+    "context": {
+      "groups": [
+        {
+          "name": "Events, commands & permissions",
+          "summary": "Register event listeners, commands, and permission nodes during plugin startup."
+        },
+        {
+          "name": "Plugin environment & versions",
+          "summary": "Access the data folder, server handle, marketplace metadata, and supported protocol versions."
+        }
+      ],
+      "calls": {
+        "register-event": {
+          "group": "Events, commands & permissions",
+          "rank": 1
+        },
+        "register-command": {
+          "group": "Events, commands & permissions",
+          "rank": 2
+        },
+        "reload-commands-for-everyone": {
+          "group": "Events, commands & permissions",
+          "rank": 3
+        },
+        "register-permission": {
+          "group": "Events, commands & permissions",
+          "rank": 4
+        },
+        "get-data-folder": {
+          "group": "Plugin environment & versions",
+          "rank": 1
+        },
+        "get-server": {
+          "group": "Plugin environment & versions",
+          "rank": 2
+        },
+        "register-java-versions": {
+          "group": "Plugin environment & versions",
+          "rank": 3
+        },
+        "register-bedrock-versions": {
+          "group": "Plugin environment & versions",
+          "rank": 4
+        },
+        "get-marketplace-metadata": {
+          "group": "Plugin environment & versions",
+          "rank": 5
+        }
+      }
+    },
+    "scheduler": {
+      "groups": [
+        {
+          "name": "Delayed & repeating tasks",
+          "summary": "Schedule one-shot or repeating tick tasks by handler ID and cancel running tasks."
+        }
+      ],
+      "calls": {
+        "schedule-delayed-task": {
+          "group": "Delayed & repeating tasks",
+          "rank": 1
+        },
+        "schedule-repeating-task": {
+          "group": "Delayed & repeating tasks",
+          "rank": 2
+        },
+        "cancel-task": {
+          "group": "Delayed & repeating tasks",
+          "rank": 3
+        }
+      }
+    },
+    "log": {
+      "groups": [
+        {
+          "name": "Writing plugin logs",
+          "summary": "Write general log messages or structured tracing output from your plugin."
+        }
+      ],
+      "calls": {
+        "log": {
+          "group": "Writing plugin logs",
+          "rank": 1
+        },
+        "log-tracing": {
+          "group": "Writing plugin logs",
+          "rank": 2
+        }
+      }
+    },
+    "ipc": {
+      "groups": [
+        {
+          "name": "Cross-plugin messaging",
+          "summary": "Send a message to another loaded plugin and wait for its response."
+        }
+      ],
+      "calls": {
+        "send-ipc-message": {
+          "group": "Cross-plugin messaging",
+          "rank": 1
+        }
+      }
+    },
+    "uuid": {
+      "groups": [
+        {
+          "name": "Generating & parsing UUIDs",
+          "summary": "Generate random v4 UUIDs and convert between UUID values and standard hyphenated strings."
+        }
+      ],
+      "calls": {
+        "generate": {
+          "group": "Generating & parsing UUIDs",
+          "rank": 1
+        },
+        "parse": {
+          "group": "Generating & parsing UUIDs",
+          "rank": 2
+        },
+        "to-string": {
+          "group": "Generating & parsing UUIDs",
+          "rank": 3
+        }
+      }
+    }
+  },
+  "registries": {
+    "datapack-manager": {
+      "groups": [
+        {
+          "name": "Inspecting datapacks",
+          "summary": "List all known, enabled, or available datapacks and check a specific pack's status."
+        },
+        {
+          "name": "Toggling, reloading & functions",
+          "summary": "Enable or disable datapacks, reload packs and recipes, or run mcfunction files and tags."
+        }
+      ],
+      "calls": {
+        "list-all-packs": {
+          "group": "Inspecting datapacks",
+          "rank": 1
+        },
+        "list-enabled-packs": {
+          "group": "Inspecting datapacks",
+          "rank": 2
+        },
+        "list-available-packs": {
+          "group": "Inspecting datapacks",
+          "rank": 3
+        },
+        "get-pack": {
+          "group": "Inspecting datapacks",
+          "rank": 4
+        },
+        "is-enabled": {
+          "group": "Inspecting datapacks",
+          "rank": 5
+        },
+        "enable-pack": {
+          "group": "Toggling, reloading & functions",
+          "rank": 1
+        },
+        "disable-pack": {
+          "group": "Toggling, reloading & functions",
+          "rank": 2
+        },
+        "reload": {
+          "group": "Toggling, reloading & functions",
+          "rank": 3
+        },
+        "execute-function": {
+          "group": "Toggling, reloading & functions",
+          "rank": 4
+        }
+      }
+    },
+    "recipe-manager": {
+      "groups": [
+        {
+          "name": "Registering custom recipes",
+          "summary": "Register shaped, shapeless, and furnace-style cooking recipes on the server."
+        }
+      ],
+      "calls": {
+        "register-shaped": {
+          "group": "Registering custom recipes",
+          "rank": 1
+        },
+        "register-shapeless": {
+          "group": "Registering custom recipes",
+          "rank": 2
+        },
+        "register-cooking": {
+          "group": "Registering custom recipes",
+          "rank": 3
+        }
+      }
+    },
+    "enchantments": {
+      "groups": [
+        {
+          "name": "Custom enchantment registry",
+          "summary": "Register new custom enchantments and query registered enchantment definitions or IDs."
+        }
+      ],
+      "calls": {
+        "register-enchantment": {
+          "group": "Custom enchantment registry",
+          "rank": 1
+        },
+        "get-enchantment": {
+          "group": "Custom enchantment registry",
+          "rank": 2
+        },
+        "has-enchantment": {
+          "group": "Custom enchantment registry",
+          "rank": 3
+        },
+        "get-all-enchantment-ids": {
+          "group": "Custom enchantment registry",
+          "rank": 4
+        }
+      }
+    },
+    "enchantment-manager": {
+      "groups": [
+        {
+          "name": "Custom enchantment registry",
+          "summary": "Register new custom enchantments and query registered enchantment definitions or IDs."
+        }
+      ],
+      "calls": {
+        "register-enchantment": {
+          "group": "Custom enchantment registry",
+          "rank": 1
+        },
+        "get-enchantment": {
+          "group": "Custom enchantment registry",
+          "rank": 2
+        },
+        "has-enchantment": {
+          "group": "Custom enchantment registry",
+          "rank": 3
+        },
+        "get-all-enchantment-ids": {
+          "group": "Custom enchantment registry",
+          "rank": 4
+        }
+      }
+    }
+  },
+  "gametest": {
+    "gametest": {
+      "groups": [
+        {
+          "name": "Registering tests & batches",
+          "summary": "Register sync or async GameTests, configure batch callbacks, and spawn simulated players."
+        }
+      ],
+      "calls": {
+        "register": {
+          "group": "Registering tests & batches",
+          "rank": 1
+        },
+        "register-async": {
+          "group": "Registering tests & batches",
+          "rank": 2
+        },
+        "spawn-simulated-player": {
+          "group": "Registering tests & batches",
+          "rank": 3
+        },
+        "set-before-batch-callback": {
+          "group": "Registering tests & batches",
+          "rank": 4
+        },
+        "set-after-batch-callback": {
+          "group": "Registering tests & batches",
+          "rank": 5
+        }
+      }
+    },
+    "sculk-spreader": {
+      "groups": [
+        {
+          "name": "Sculk cursors & charge",
+          "summary": "Inspect active sculk cursors, read total or max charge, and add new spread cursors."
+        }
+      ],
+      "calls": {
+        "get-number-of-cursors": {
+          "group": "Sculk cursors & charge",
+          "rank": 1
+        },
+        "get-total-charge": {
+          "group": "Sculk cursors & charge",
+          "rank": 2
+        },
+        "get-max-charge": {
+          "group": "Sculk cursors & charge",
+          "rank": 3
+        },
+        "get-cursor-position": {
+          "group": "Sculk cursors & charge",
+          "rank": 4
+        },
+        "add-cursors-with-offset": {
+          "group": "Sculk cursors & charge",
+          "rank": 5
+        }
+      }
+    },
+    "registration-builder": {
+      "groups": [
+        {
+          "name": "Structure & batch setup",
+          "summary": "Configure the test structure template, world location, padding, batch name, and suite tags."
+        },
+        {
+          "name": "Timing, rotation & retries",
+          "summary": "Set tick timeouts, setup delays, structure rotation, required status, and retry limits."
+        }
+      ],
+      "calls": {
+        "structure-name": {
+          "group": "Structure & batch setup",
+          "rank": 1
+        },
+        "structure-location": {
+          "group": "Structure & batch setup",
+          "rank": 2
+        },
+        "batch": {
+          "group": "Structure & batch setup",
+          "rank": 3
+        },
+        "tag": {
+          "group": "Structure & batch setup",
+          "rank": 4
+        },
+        "padding": {
+          "group": "Structure & batch setup",
+          "rank": 5
+        },
+        "max-ticks": {
+          "group": "Timing, rotation & retries",
+          "rank": 1
+        },
+        "setup-ticks": {
+          "group": "Timing, rotation & retries",
+          "rank": 2
+        },
+        "rotate-test": {
+          "group": "Timing, rotation & retries",
+          "rank": 3
+        },
+        "required": {
+          "group": "Timing, rotation & retries",
+          "rank": 4
+        },
+        "max-attempts": {
+          "group": "Timing, rotation & retries",
+          "rank": 5
+        },
+        "required-successful-attempts": {
+          "group": "Timing, rotation & retries",
+          "rank": 6
+        }
+      }
+    },
+    "game-test-sequence": {
+      "groups": [
+        {
+          "name": "Running & waiting steps",
+          "summary": "Chain timed callbacks, tick delays, and polling waits in an ordered GameTest sequence."
+        },
+        {
+          "name": "Completing the sequence",
+          "summary": "Mark the GameTest as passed or failed when the sequence reaches the final step."
+        }
+      ],
+      "calls": {
+        "then-execute": {
+          "group": "Running & waiting steps",
+          "rank": 1
+        },
+        "then-execute-after": {
+          "group": "Running & waiting steps",
+          "rank": 2
+        },
+        "then-execute-for": {
+          "group": "Running & waiting steps",
+          "rank": 3
+        },
+        "then-idle": {
+          "group": "Running & waiting steps",
+          "rank": 4
+        },
+        "then-wait": {
+          "group": "Running & waiting steps",
+          "rank": 5
+        },
+        "then-wait-after": {
+          "group": "Running & waiting steps",
+          "rank": 6
+        },
+        "then-succeed": {
+          "group": "Completing the sequence",
+          "rank": 1
+        },
+        "then-fail": {
+          "group": "Completing the sequence",
+          "rank": 2
+        }
+      }
+    },
+    "simulated-player": {
+      "groups": [
+        {
+          "name": "Player identity & state",
+          "summary": "Unwrap the player handle, send chat, toggle sprinting, check head rotation, or respawn."
+        },
+        {
+          "name": "Movement, jumping & states",
+          "summary": "Drive directional movement, jumping, body rotation, flying, gliding, and swimming states."
+        },
+        {
+          "name": "Navigation & looking",
+          "summary": "Pathfind or walk toward blocks, entities, or coordinates and aim the player's view."
+        },
+        {
+          "name": "Items & inventory",
+          "summary": "Give, set, drop, or right-click use items on blocks or from specific hotbar slots."
+        },
+        {
+          "name": "World & combat actions",
+          "summary": "Attack targets, interact with blocks or entities, break blocks, and build continuously."
+        }
+      ],
+      "calls": {
+        "as-player": {
+          "group": "Player identity & state",
+          "rank": 1
+        },
+        "chat": {
+          "group": "Player identity & state",
+          "rank": 2
+        },
+        "get-head-rotation": {
+          "group": "Player identity & state",
+          "rank": 3
+        },
+        "get-is-sprinting": {
+          "group": "Player identity & state",
+          "rank": 4
+        },
+        "set-is-sprinting": {
+          "group": "Player identity & state",
+          "rank": 5
+        },
+        "respawn": {
+          "group": "Player identity & state",
+          "rank": 6
+        },
+        "disconnect": {
+          "group": "Player identity & state",
+          "rank": 7
+        },
+        "move": {
+          "group": "Movement, jumping & states",
+          "rank": 1
+        },
+        "move-relative": {
+          "group": "Movement, jumping & states",
+          "rank": 2
+        },
+        "jump": {
+          "group": "Movement, jumping & states",
+          "rank": 3
+        },
+        "rotate-body": {
+          "group": "Movement, jumping & states",
+          "rank": 4
+        },
+        "set-body-rotation": {
+          "group": "Movement, jumping & states",
+          "rank": 5
+        },
+        "fly": {
+          "group": "Movement, jumping & states",
+          "rank": 6
+        },
+        "stop-flying": {
+          "group": "Movement, jumping & states",
+          "rank": 7
+        },
+        "glide": {
+          "group": "Movement, jumping & states",
+          "rank": 8
+        },
+        "stop-gliding": {
+          "group": "Movement, jumping & states",
+          "rank": 9
+        },
+        "swim": {
+          "group": "Movement, jumping & states",
+          "rank": 10
+        },
+        "stop-swimming": {
+          "group": "Movement, jumping & states",
+          "rank": 11
+        },
+        "navigate-to-location": {
+          "group": "Navigation & looking",
+          "rank": 1
+        },
+        "navigate-to-block": {
+          "group": "Navigation & looking",
+          "rank": 2
+        },
+        "navigate-to-entity": {
+          "group": "Navigation & looking",
+          "rank": 3
+        },
+        "navigate-to-locations": {
+          "group": "Navigation & looking",
+          "rank": 4
+        },
+        "move-to-location": {
+          "group": "Navigation & looking",
+          "rank": 5
+        },
+        "move-to-block": {
+          "group": "Navigation & looking",
+          "rank": 6
+        },
+        "stop-moving": {
+          "group": "Navigation & looking",
+          "rank": 7
+        },
+        "look-at-location": {
+          "group": "Navigation & looking",
+          "rank": 8
+        },
+        "look-at-block": {
+          "group": "Navigation & looking",
+          "rank": 9
+        },
+        "look-at-entity": {
+          "group": "Navigation & looking",
+          "rank": 10
+        },
+        "give-item": {
+          "group": "Items & inventory",
+          "rank": 1
+        },
+        "set-item": {
+          "group": "Items & inventory",
+          "rank": 2
+        },
+        "drop-selected-item": {
+          "group": "Items & inventory",
+          "rank": 3
+        },
+        "use-item": {
+          "group": "Items & inventory",
+          "rank": 4
+        },
+        "use-item-in-slot": {
+          "group": "Items & inventory",
+          "rank": 5
+        },
+        "use-item-on-block": {
+          "group": "Items & inventory",
+          "rank": 6
+        },
+        "use-item-in-slot-on-block": {
+          "group": "Items & inventory",
+          "rank": 7
+        },
+        "stop-using-item": {
+          "group": "Items & inventory",
+          "rank": 8
+        },
+        "attack": {
+          "group": "World & combat actions",
+          "rank": 1
+        },
+        "attack-entity": {
+          "group": "World & combat actions",
+          "rank": 2
+        },
+        "interact": {
+          "group": "World & combat actions",
+          "rank": 3
+        },
+        "interact-with-block": {
+          "group": "World & combat actions",
+          "rank": 4
+        },
+        "interact-with-entity": {
+          "group": "World & combat actions",
+          "rank": 5
+        },
+        "stop-interacting": {
+          "group": "World & combat actions",
+          "rank": 6
+        },
+        "break-block": {
+          "group": "World & combat actions",
+          "rank": 7
+        },
+        "stop-breaking-block": {
+          "group": "World & combat actions",
+          "rank": 8
+        },
+        "start-build": {
+          "group": "World & combat actions",
+          "rank": 9
+        },
+        "stop-build": {
+          "group": "World & combat actions",
+          "rank": 10
+        }
+      }
+    },
+    "test": {
+      "groups": [
+        {
+          "name": "Test lifecycle & timing",
+          "summary": "Pass or fail tests, schedule delayed callbacks, await tick conditions, and log test output."
+        },
+        {
+          "name": "State & world assertions",
+          "summary": "Assert conditions on blocks, entities, dropped items, containers, redstone, and pathfinding."
+        },
+        {
+          "name": "World, blocks & redstone",
+          "summary": "Place or break blocks, fill cauldrons, trigger buttons or levers, and query world state."
+        },
+        {
+          "name": "Entities & simulated players",
+          "summary": "Spawn or remove mobs, items, and simulated players, command mob movement, or clear entities."
+        },
+        {
+          "name": "Coordinates & rotation",
+          "summary": "Convert between test-relative and world coordinates or rotate directions and vectors."
+        }
+      ],
+      "calls": {
+        "succeed": {
+          "group": "Test lifecycle & timing",
+          "rank": 1
+        },
+        "fail": {
+          "group": "Test lifecycle & timing",
+          "rank": 2
+        },
+        "succeed-if": {
+          "group": "Test lifecycle & timing",
+          "rank": 3
+        },
+        "fail-if": {
+          "group": "Test lifecycle & timing",
+          "rank": 4
+        },
+        "succeed-when": {
+          "group": "Test lifecycle & timing",
+          "rank": 5
+        },
+        "succeed-on-tick": {
+          "group": "Test lifecycle & timing",
+          "rank": 6
+        },
+        "succeed-on-tick-when": {
+          "group": "Test lifecycle & timing",
+          "rank": 7
+        },
+        "succeed-when-block-present": {
+          "group": "Test lifecycle & timing",
+          "rank": 8
+        },
+        "succeed-when-entity-present": {
+          "group": "Test lifecycle & timing",
+          "rank": 9
+        },
+        "succeed-when-entity-has-component": {
+          "group": "Test lifecycle & timing",
+          "rank": 10
+        },
+        "start-sequence": {
+          "group": "Test lifecycle & timing",
+          "rank": 11
+        },
+        "idle": {
+          "group": "Test lifecycle & timing",
+          "rank": 12
+        },
+        "until": {
+          "group": "Test lifecycle & timing",
+          "rank": 13
+        },
+        "run-after-delay": {
+          "group": "Test lifecycle & timing",
+          "rank": 14
+        },
+        "run-at-tick-time": {
+          "group": "Test lifecycle & timing",
+          "rank": 15
+        },
+        "run-on-finish": {
+          "group": "Test lifecycle & timing",
+          "rank": 16
+        },
+        "print": {
+          "group": "Test lifecycle & timing",
+          "rank": 17
+        },
+        "is-completed": {
+          "group": "Test lifecycle & timing",
+          "rank": 18
+        },
+        "is-cleaning-up": {
+          "group": "Test lifecycle & timing",
+          "rank": 19
+        },
+        "assert": {
+          "group": "State & world assertions",
+          "rank": 1
+        },
+        "assert-block-present": {
+          "group": "State & world assertions",
+          "rank": 2
+        },
+        "assert-block-state": {
+          "group": "State & world assertions",
+          "rank": 3
+        },
+        "assert-entity-present": {
+          "group": "State & world assertions",
+          "rank": 4
+        },
+        "assert-entity-present-in-area": {
+          "group": "State & world assertions",
+          "rank": 5
+        },
+        "assert-entity-instance-present": {
+          "group": "State & world assertions",
+          "rank": 6
+        },
+        "assert-entity-instance-present-in-area": {
+          "group": "State & world assertions",
+          "rank": 7
+        },
+        "assert-entity-state": {
+          "group": "State & world assertions",
+          "rank": 8
+        },
+        "assert-entity-has-component": {
+          "group": "State & world assertions",
+          "rank": 9
+        },
+        "assert-entity-has-armor": {
+          "group": "State & world assertions",
+          "rank": 10
+        },
+        "assert-entity-touching": {
+          "group": "State & world assertions",
+          "rank": 11
+        },
+        "assert-item-entity-present": {
+          "group": "State & world assertions",
+          "rank": 12
+        },
+        "assert-item-entity-count-is": {
+          "group": "State & world assertions",
+          "rank": 13
+        },
+        "assert-container-contains": {
+          "group": "State & world assertions",
+          "rank": 14
+        },
+        "assert-container-empty": {
+          "group": "State & world assertions",
+          "rank": 15
+        },
+        "assert-redstone-power": {
+          "group": "State & world assertions",
+          "rank": 16
+        },
+        "assert-is-waterlogged": {
+          "group": "State & world assertions",
+          "rank": 17
+        },
+        "assert-can-reach-location": {
+          "group": "State & world assertions",
+          "rank": 18
+        },
+        "set-block-type": {
+          "group": "World, blocks & redstone",
+          "rank": 1
+        },
+        "set-block-permutation": {
+          "group": "World, blocks & redstone",
+          "rank": 2
+        },
+        "destroy-block": {
+          "group": "World, blocks & redstone",
+          "rank": 3
+        },
+        "set-fluid-container": {
+          "group": "World, blocks & redstone",
+          "rank": 4
+        },
+        "press-button": {
+          "group": "World, blocks & redstone",
+          "rank": 5
+        },
+        "pull-lever": {
+          "group": "World, blocks & redstone",
+          "rank": 6
+        },
+        "pulse-redstone": {
+          "group": "World, blocks & redstone",
+          "rank": 7
+        },
+        "trigger-internal-block-event": {
+          "group": "World, blocks & redstone",
+          "rank": 8
+        },
+        "spread-from-face-toward-direction": {
+          "group": "World, blocks & redstone",
+          "rank": 9
+        },
+        "get-fence-connectivity": {
+          "group": "World, blocks & redstone",
+          "rank": 10
+        },
+        "get-sculk-spreader": {
+          "group": "World, blocks & redstone",
+          "rank": 11
+        },
+        "get-dimension": {
+          "group": "World, blocks & redstone",
+          "rank": 12
+        },
+        "spawn": {
+          "group": "Entities & simulated players",
+          "rank": 1
+        },
+        "spawn-at-location": {
+          "group": "Entities & simulated players",
+          "rank": 2
+        },
+        "spawn-item": {
+          "group": "Entities & simulated players",
+          "rank": 3
+        },
+        "spawn-simulated-player": {
+          "group": "Entities & simulated players",
+          "rank": 4
+        },
+        "remove-simulated-player": {
+          "group": "Entities & simulated players",
+          "rank": 5
+        },
+        "spawn-without-behaviors": {
+          "group": "Entities & simulated players",
+          "rank": 6
+        },
+        "spawn-without-behaviors-at-location": {
+          "group": "Entities & simulated players",
+          "rank": 7
+        },
+        "walk-to": {
+          "group": "Entities & simulated players",
+          "rank": 8
+        },
+        "walk-to-location": {
+          "group": "Entities & simulated players",
+          "rank": 9
+        },
+        "on-player-jump": {
+          "group": "Entities & simulated players",
+          "rank": 10
+        },
+        "set-tnt-fuse": {
+          "group": "Entities & simulated players",
+          "rank": 11
+        },
+        "kill-all-entities": {
+          "group": "Entities & simulated players",
+          "rank": 12
+        },
+        "world-location": {
+          "group": "Coordinates & rotation",
+          "rank": 1
+        },
+        "world-block-location": {
+          "group": "Coordinates & rotation",
+          "rank": 2
+        },
+        "relative-location": {
+          "group": "Coordinates & rotation",
+          "rank": 3
+        },
+        "relative-block-location": {
+          "group": "Coordinates & rotation",
+          "rank": 4
+        },
+        "rotate-vector": {
+          "group": "Coordinates & rotation",
+          "rank": 5
+        },
+        "rotate-direction": {
+          "group": "Coordinates & rotation",
+          "rank": 6
+        },
+        "get-test-direction": {
+          "group": "Coordinates & rotation",
+          "rank": 7
+        }
+      }
+    }
+  }
+}

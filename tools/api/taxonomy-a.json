@@ -1,0 +1,3154 @@
+{
+  "player": {
+    "player": {
+      "groups": [
+        {
+          "name": "Identity & connection",
+          "summary": "Identify a player, customize their name or skin, and manage saving or moderation."
+        },
+        {
+          "name": "Messages, titles & sound",
+          "summary": "Send chat messages, titles, action bars, sounds, or commands as a player."
+        },
+        {
+          "name": "Movement & teleporting",
+          "summary": "Check or change a player's location, rotation, velocity, flight, or respawn point."
+        },
+        {
+          "name": "Health, food & game mode",
+          "summary": "Manage player health, hunger, experience, game mode, abilities, and combat cooldowns."
+        },
+        {
+          "name": "Inventory & items",
+          "summary": "Inspect or modify a player's inventory, held items, ender chest, GUIs, and block mining."
+        },
+        {
+          "name": "Permissions & scores",
+          "summary": "Check or grant permissions, track advancements, read statistics, and query teams."
+        },
+        {
+          "name": "World, effects & visuals",
+          "summary": "Apply potion or shader effects, spawn client visuals, raycast targets, or override time and weather."
+        },
+        {
+          "name": "Networking & client state",
+          "summary": "Check ping, IP, locale, or input, transfer servers, and sync client state or pause links."
+        }
+      ],
+      "calls": {
+        "get-name": {
+          "group": "Identity & connection",
+          "rank": 1
+        },
+        "get-id": {
+          "group": "Identity & connection",
+          "rank": 2
+        },
+        "get-display-name": {
+          "group": "Identity & connection",
+          "rank": 3
+        },
+        "set-display-name": {
+          "group": "Identity & connection",
+          "rank": 4
+        },
+        "clear-display-name": {
+          "group": "Identity & connection",
+          "rank": 5
+        },
+        "get-tab-list-name": {
+          "group": "Identity & connection",
+          "rank": 6
+        },
+        "set-tab-list-name": {
+          "group": "Identity & connection",
+          "rank": 7
+        },
+        "as-entity": {
+          "group": "Identity & connection",
+          "rank": 8
+        },
+        "as-java": {
+          "group": "Identity & connection",
+          "rank": 9
+        },
+        "as-bedrock": {
+          "group": "Identity & connection",
+          "rank": 10
+        },
+        "get-skin": {
+          "group": "Identity & connection",
+          "rank": 11
+        },
+        "set-skin": {
+          "group": "Identity & connection",
+          "rank": 12
+        },
+        "get-skin-parts": {
+          "group": "Identity & connection",
+          "rank": 13
+        },
+        "set-skin-parts": {
+          "group": "Identity & connection",
+          "rank": 14
+        },
+        "get-idle-duration": {
+          "group": "Identity & connection",
+          "rank": 15
+        },
+        "save-data": {
+          "group": "Identity & connection",
+          "rank": 16
+        },
+        "ban": {
+          "group": "Identity & connection",
+          "rank": 17
+        },
+        "ban-ip": {
+          "group": "Identity & connection",
+          "rank": 18
+        },
+        "send-system-message": {
+          "group": "Messages, titles & sound",
+          "rank": 1
+        },
+        "show-title": {
+          "group": "Messages, titles & sound",
+          "rank": 2
+        },
+        "show-subtitle": {
+          "group": "Messages, titles & sound",
+          "rank": 3
+        },
+        "show-actionbar": {
+          "group": "Messages, titles & sound",
+          "rank": 4
+        },
+        "send-title-animation": {
+          "group": "Messages, titles & sound",
+          "rank": 5
+        },
+        "reset-title": {
+          "group": "Messages, titles & sound",
+          "rank": 6
+        },
+        "play-sound": {
+          "group": "Messages, titles & sound",
+          "rank": 7
+        },
+        "play-sound-at": {
+          "group": "Messages, titles & sound",
+          "rank": 8
+        },
+        "stop-sound": {
+          "group": "Messages, titles & sound",
+          "rank": 9
+        },
+        "stop-all-sounds": {
+          "group": "Messages, titles & sound",
+          "rank": 10
+        },
+        "play-custom-sound": {
+          "group": "Messages, titles & sound",
+          "rank": 11
+        },
+        "play-custom-sound-at": {
+          "group": "Messages, titles & sound",
+          "rank": 12
+        },
+        "stop-custom-sound": {
+          "group": "Messages, titles & sound",
+          "rank": 13
+        },
+        "play-sound-at-with-seed": {
+          "group": "Messages, titles & sound",
+          "rank": 14
+        },
+        "play-entity-sound": {
+          "group": "Messages, titles & sound",
+          "rank": 15
+        },
+        "perform-command": {
+          "group": "Messages, titles & sound",
+          "rank": 16
+        },
+        "chat": {
+          "group": "Messages, titles & sound",
+          "rank": 17
+        },
+        "set-tab-list-header-footer": {
+          "group": "Messages, titles & sound",
+          "rank": 18
+        },
+        "set-tab-list-listed": {
+          "group": "Messages, titles & sound",
+          "rank": 19
+        },
+        "set-tab-list-latency": {
+          "group": "Messages, titles & sound",
+          "rank": 20
+        },
+        "set-tab-list-ping": {
+          "group": "Messages, titles & sound",
+          "rank": 21
+        },
+        "set-tab-list-order": {
+          "group": "Messages, titles & sound",
+          "rank": 22
+        },
+        "add-custom-chat-completions": {
+          "group": "Messages, titles & sound",
+          "rank": 23
+        },
+        "remove-custom-chat-completions": {
+          "group": "Messages, titles & sound",
+          "rank": 24
+        },
+        "set-custom-chat-completions": {
+          "group": "Messages, titles & sound",
+          "rank": 25
+        },
+        "delete-message-by-signature": {
+          "group": "Messages, titles & sound",
+          "rank": 26
+        },
+        "delete-message-by-id": {
+          "group": "Messages, titles & sound",
+          "rank": 27
+        },
+        "get-position": {
+          "group": "Movement & teleporting",
+          "rank": 1
+        },
+        "teleport": {
+          "group": "Movement & teleporting",
+          "rank": 2
+        },
+        "teleport-world": {
+          "group": "Movement & teleporting",
+          "rank": 3
+        },
+        "get-world": {
+          "group": "Movement & teleporting",
+          "rank": 4
+        },
+        "get-yaw": {
+          "group": "Movement & teleporting",
+          "rank": 5
+        },
+        "get-pitch": {
+          "group": "Movement & teleporting",
+          "rank": 6
+        },
+        "look-at": {
+          "group": "Movement & teleporting",
+          "rank": 7
+        },
+        "set-velocity": {
+          "group": "Movement & teleporting",
+          "rank": 8
+        },
+        "apply-knockback": {
+          "group": "Movement & teleporting",
+          "rank": 9
+        },
+        "is-on-ground": {
+          "group": "Movement & teleporting",
+          "rank": 10
+        },
+        "is-sneaking": {
+          "group": "Movement & teleporting",
+          "rank": 11
+        },
+        "set-sneaking": {
+          "group": "Movement & teleporting",
+          "rank": 12
+        },
+        "is-sprinting": {
+          "group": "Movement & teleporting",
+          "rank": 13
+        },
+        "set-sprinting": {
+          "group": "Movement & teleporting",
+          "rank": 14
+        },
+        "set-walk-speed": {
+          "group": "Movement & teleporting",
+          "rank": 15
+        },
+        "set-allow-flight": {
+          "group": "Movement & teleporting",
+          "rank": 16
+        },
+        "is-flying": {
+          "group": "Movement & teleporting",
+          "rank": 17
+        },
+        "set-flying": {
+          "group": "Movement & teleporting",
+          "rank": 18
+        },
+        "set-fly-speed": {
+          "group": "Movement & teleporting",
+          "rank": 19
+        },
+        "set-movement-locked": {
+          "group": "Movement & teleporting",
+          "rank": 20
+        },
+        "is-movement-locked": {
+          "group": "Movement & teleporting",
+          "rank": 21
+        },
+        "get-respawn-location": {
+          "group": "Movement & teleporting",
+          "rank": 22
+        },
+        "set-respawn-location": {
+          "group": "Movement & teleporting",
+          "rank": 23
+        },
+        "get-respawn-location-full": {
+          "group": "Movement & teleporting",
+          "rank": 24
+        },
+        "set-respawn-location-full": {
+          "group": "Movement & teleporting",
+          "rank": 25
+        },
+        "clear-respawn-location": {
+          "group": "Movement & teleporting",
+          "rank": 26
+        },
+        "get-last-death-location": {
+          "group": "Movement & teleporting",
+          "rank": 27
+        },
+        "get-compass-target": {
+          "group": "Movement & teleporting",
+          "rank": 28
+        },
+        "set-compass-target": {
+          "group": "Movement & teleporting",
+          "rank": 29
+        },
+        "is-sleeping": {
+          "group": "Movement & teleporting",
+          "rank": 30
+        },
+        "sleep": {
+          "group": "Movement & teleporting",
+          "rank": 31
+        },
+        "wake-up": {
+          "group": "Movement & teleporting",
+          "rank": 32
+        },
+        "is-sleeping-ignored": {
+          "group": "Movement & teleporting",
+          "rank": 33
+        },
+        "set-sleeping-ignored": {
+          "group": "Movement & teleporting",
+          "rank": 34
+        },
+        "get-gamemode": {
+          "group": "Health, food & game mode",
+          "rank": 1
+        },
+        "set-gamemode": {
+          "group": "Health, food & game mode",
+          "rank": 2
+        },
+        "get-health": {
+          "group": "Health, food & game mode",
+          "rank": 3
+        },
+        "set-health": {
+          "group": "Health, food & game mode",
+          "rank": 4
+        },
+        "get-max-health": {
+          "group": "Health, food & game mode",
+          "rank": 5
+        },
+        "set-max-health": {
+          "group": "Health, food & game mode",
+          "rank": 6
+        },
+        "heal": {
+          "group": "Health, food & game mode",
+          "rank": 7
+        },
+        "damage": {
+          "group": "Health, food & game mode",
+          "rank": 8
+        },
+        "kill": {
+          "group": "Health, food & game mode",
+          "rank": 9
+        },
+        "respawn": {
+          "group": "Health, food & game mode",
+          "rank": 10
+        },
+        "get-food-level": {
+          "group": "Health, food & game mode",
+          "rank": 11
+        },
+        "set-food-level": {
+          "group": "Health, food & game mode",
+          "rank": 12
+        },
+        "get-saturation": {
+          "group": "Health, food & game mode",
+          "rank": 13
+        },
+        "set-saturation": {
+          "group": "Health, food & game mode",
+          "rank": 14
+        },
+        "get-exhaustion": {
+          "group": "Health, food & game mode",
+          "rank": 15
+        },
+        "set-exhaustion": {
+          "group": "Health, food & game mode",
+          "rank": 16
+        },
+        "get-absorption": {
+          "group": "Health, food & game mode",
+          "rank": 17
+        },
+        "set-absorption": {
+          "group": "Health, food & game mode",
+          "rank": 18
+        },
+        "set-invulnerable": {
+          "group": "Health, food & game mode",
+          "rank": 19
+        },
+        "get-experience-level": {
+          "group": "Health, food & game mode",
+          "rank": 20
+        },
+        "set-experience-level": {
+          "group": "Health, food & game mode",
+          "rank": 21
+        },
+        "add-experience-levels": {
+          "group": "Health, food & game mode",
+          "rank": 22
+        },
+        "get-experience-points": {
+          "group": "Health, food & game mode",
+          "rank": 23
+        },
+        "set-experience-points": {
+          "group": "Health, food & game mode",
+          "rank": 24
+        },
+        "add-experience-points": {
+          "group": "Health, food & game mode",
+          "rank": 25
+        },
+        "get-experience-progress": {
+          "group": "Health, food & game mode",
+          "rank": 26
+        },
+        "set-experience-progress": {
+          "group": "Health, food & game mode",
+          "rank": 27
+        },
+        "get-exp-to-level": {
+          "group": "Health, food & game mode",
+          "rank": 28
+        },
+        "get-total-experience": {
+          "group": "Health, food & game mode",
+          "rank": 29
+        },
+        "set-total-experience": {
+          "group": "Health, food & game mode",
+          "rank": 30
+        },
+        "get-experience-cooldown": {
+          "group": "Health, food & game mode",
+          "rank": 31
+        },
+        "set-experience-cooldown": {
+          "group": "Health, food & game mode",
+          "rank": 32
+        },
+        "get-abilities": {
+          "group": "Health, food & game mode",
+          "rank": 33
+        },
+        "set-abilities": {
+          "group": "Health, food & game mode",
+          "rank": 34
+        },
+        "get-attack-cooldown": {
+          "group": "Health, food & game mode",
+          "rank": 35
+        },
+        "reset-attack-cooldown": {
+          "group": "Health, food & game mode",
+          "rank": 36
+        },
+        "get-freeze-ticks": {
+          "group": "Health, food & game mode",
+          "rank": 37
+        },
+        "set-freeze-ticks": {
+          "group": "Health, food & game mode",
+          "rank": 38
+        },
+        "get-inventory": {
+          "group": "Inventory & items",
+          "rank": 1
+        },
+        "get-item-in-hand": {
+          "group": "Inventory & items",
+          "rank": 2
+        },
+        "set-item-in-hand": {
+          "group": "Inventory & items",
+          "rank": 3
+        },
+        "get-selected-slot": {
+          "group": "Inventory & items",
+          "rank": 4
+        },
+        "get-inventory-item": {
+          "group": "Inventory & items",
+          "rank": 5
+        },
+        "set-inventory-item": {
+          "group": "Inventory & items",
+          "rank": 6
+        },
+        "open-gui": {
+          "group": "Inventory & items",
+          "rank": 7
+        },
+        "open-inventory": {
+          "group": "Inventory & items",
+          "rank": 8
+        },
+        "close-inventory": {
+          "group": "Inventory & items",
+          "rank": 9
+        },
+        "has-open-inventory": {
+          "group": "Inventory & items",
+          "rank": 10
+        },
+        "drop-held-item": {
+          "group": "Inventory & items",
+          "rank": 11
+        },
+        "drop-item": {
+          "group": "Inventory & items",
+          "rank": 12
+        },
+        "get-ender-chest": {
+          "group": "Inventory & items",
+          "rank": 13
+        },
+        "open-ender-chest": {
+          "group": "Inventory & items",
+          "rank": 14
+        },
+        "get-ender-chest-item": {
+          "group": "Inventory & items",
+          "rank": 15
+        },
+        "set-ender-chest-item": {
+          "group": "Inventory & items",
+          "rank": 16
+        },
+        "clear-ender-chest": {
+          "group": "Inventory & items",
+          "rank": 17
+        },
+        "damage-held-item": {
+          "group": "Inventory & items",
+          "rank": 18
+        },
+        "damage-item-in-slot": {
+          "group": "Inventory & items",
+          "rank": 19
+        },
+        "damage-item-stack": {
+          "group": "Inventory & items",
+          "rank": 20
+        },
+        "start-cooldown": {
+          "group": "Inventory & items",
+          "rank": 21
+        },
+        "get-cooldown": {
+          "group": "Inventory & items",
+          "rank": 22
+        },
+        "is-on-cooldown": {
+          "group": "Inventory & items",
+          "rank": 23
+        },
+        "set-item-cooldown": {
+          "group": "Inventory & items",
+          "rank": 24
+        },
+        "get-item-cooldown": {
+          "group": "Inventory & items",
+          "rank": 25
+        },
+        "has-item-cooldown": {
+          "group": "Inventory & items",
+          "rank": 26
+        },
+        "break-block": {
+          "group": "Inventory & items",
+          "rank": 27
+        },
+        "can-harvest-block": {
+          "group": "Inventory & items",
+          "rank": 28
+        },
+        "get-mining-speed": {
+          "group": "Inventory & items",
+          "rank": 29
+        },
+        "open-book": {
+          "group": "Inventory & items",
+          "rank": 30
+        },
+        "open-sign-editor": {
+          "group": "Inventory & items",
+          "rank": 31
+        },
+        "has-permission": {
+          "group": "Permissions & scores",
+          "rank": 1
+        },
+        "set-permission": {
+          "group": "Permissions & scores",
+          "rank": 2
+        },
+        "unset-permission": {
+          "group": "Permissions & scores",
+          "rank": 3
+        },
+        "has-permission-set": {
+          "group": "Permissions & scores",
+          "rank": 4
+        },
+        "get-permission-level": {
+          "group": "Permissions & scores",
+          "rank": 5
+        },
+        "set-permission-level": {
+          "group": "Permissions & scores",
+          "rank": 6
+        },
+        "has-advancement": {
+          "group": "Permissions & scores",
+          "rank": 7
+        },
+        "award-advancement": {
+          "group": "Permissions & scores",
+          "rank": 8
+        },
+        "revoke-advancement": {
+          "group": "Permissions & scores",
+          "rank": 9
+        },
+        "award-advancement-criterion": {
+          "group": "Permissions & scores",
+          "rank": 10
+        },
+        "revoke-advancement-criterion": {
+          "group": "Permissions & scores",
+          "rank": 11
+        },
+        "get-advancement-progress": {
+          "group": "Permissions & scores",
+          "rank": 12
+        },
+        "get-completed-advancements": {
+          "group": "Permissions & scores",
+          "rank": 13
+        },
+        "get-selected-advancement-tab": {
+          "group": "Permissions & scores",
+          "rank": 14
+        },
+        "set-selected-advancement-tab": {
+          "group": "Permissions & scores",
+          "rank": 15
+        },
+        "get-statistic": {
+          "group": "Permissions & scores",
+          "rank": 16
+        },
+        "set-statistic": {
+          "group": "Permissions & scores",
+          "rank": 17
+        },
+        "increment-statistic": {
+          "group": "Permissions & scores",
+          "rank": 18
+        },
+        "get-custom-statistic": {
+          "group": "Permissions & scores",
+          "rank": 19
+        },
+        "set-custom-statistic": {
+          "group": "Permissions & scores",
+          "rank": 20
+        },
+        "increment-custom-statistic": {
+          "group": "Permissions & scores",
+          "rank": 21
+        },
+        "get-team": {
+          "group": "Permissions & scores",
+          "rank": 22
+        },
+        "add-effect": {
+          "group": "World, effects & visuals",
+          "rank": 1
+        },
+        "remove-effect": {
+          "group": "World, effects & visuals",
+          "rank": 2
+        },
+        "has-effect": {
+          "group": "World, effects & visuals",
+          "rank": 3
+        },
+        "get-effect": {
+          "group": "World, effects & visuals",
+          "rank": 4
+        },
+        "get-active-effects": {
+          "group": "World, effects & visuals",
+          "rank": 5
+        },
+        "clear-effects": {
+          "group": "World, effects & visuals",
+          "rank": 6
+        },
+        "spawn-particles": {
+          "group": "World, effects & visuals",
+          "rank": 7
+        },
+        "spawn-particle-raw": {
+          "group": "World, effects & visuals",
+          "rank": 8
+        },
+        "ray-trace-block": {
+          "group": "World, effects & visuals",
+          "rank": 9
+        },
+        "ray-trace-entity": {
+          "group": "World, effects & visuals",
+          "rank": 10
+        },
+        "get-target-block": {
+          "group": "World, effects & visuals",
+          "rank": 11
+        },
+        "get-target-block-exact": {
+          "group": "World, effects & visuals",
+          "rank": 12
+        },
+        "get-target-entity": {
+          "group": "World, effects & visuals",
+          "rank": 13
+        },
+        "launch-projectile": {
+          "group": "World, effects & visuals",
+          "rank": 14
+        },
+        "hide-player": {
+          "group": "World, effects & visuals",
+          "rank": 15
+        },
+        "show-player": {
+          "group": "World, effects & visuals",
+          "rank": 16
+        },
+        "can-see": {
+          "group": "World, effects & visuals",
+          "rank": 17
+        },
+        "can-see-player": {
+          "group": "World, effects & visuals",
+          "rank": 18
+        },
+        "set-player-time": {
+          "group": "World, effects & visuals",
+          "rank": 19
+        },
+        "get-player-time": {
+          "group": "World, effects & visuals",
+          "rank": 20
+        },
+        "is-player-time-relative": {
+          "group": "World, effects & visuals",
+          "rank": 21
+        },
+        "reset-player-time": {
+          "group": "World, effects & visuals",
+          "rank": 22
+        },
+        "set-player-weather": {
+          "group": "World, effects & visuals",
+          "rank": 23
+        },
+        "get-player-weather": {
+          "group": "World, effects & visuals",
+          "rank": 24
+        },
+        "reset-player-weather": {
+          "group": "World, effects & visuals",
+          "rank": 25
+        },
+        "send-block-change": {
+          "group": "World, effects & visuals",
+          "rank": 26
+        },
+        "reset-block-change": {
+          "group": "World, effects & visuals",
+          "rank": 27
+        },
+        "send-block-damage": {
+          "group": "World, effects & visuals",
+          "rank": 28
+        },
+        "send-equipment-change": {
+          "group": "World, effects & visuals",
+          "rank": 29
+        },
+        "send-hurt-animation": {
+          "group": "World, effects & visuals",
+          "rank": 30
+        },
+        "swing-hand": {
+          "group": "World, effects & visuals",
+          "rank": 31
+        },
+        "set-camera": {
+          "group": "World, effects & visuals",
+          "rank": 32
+        },
+        "set-camera-entity-id": {
+          "group": "World, effects & visuals",
+          "rank": 33
+        },
+        "get-camera-entity-id": {
+          "group": "World, effects & visuals",
+          "rank": 34
+        },
+        "reset-camera": {
+          "group": "World, effects & visuals",
+          "rank": 35
+        },
+        "add-post-effect": {
+          "group": "World, effects & visuals",
+          "rank": 36
+        },
+        "remove-post-effect": {
+          "group": "World, effects & visuals",
+          "rank": 37
+        },
+        "has-post-effect": {
+          "group": "World, effects & visuals",
+          "rank": 38
+        },
+        "get-post-effects": {
+          "group": "World, effects & visuals",
+          "rank": 39
+        },
+        "clear-post-effects": {
+          "group": "World, effects & visuals",
+          "rank": 40
+        },
+        "send-post-effects": {
+          "group": "World, effects & visuals",
+          "rank": 41
+        },
+        "get-ping": {
+          "group": "Networking & client state",
+          "rank": 1
+        },
+        "get-ip": {
+          "group": "Networking & client state",
+          "rank": 2
+        },
+        "get-port": {
+          "group": "Networking & client state",
+          "rank": 3
+        },
+        "get-locale": {
+          "group": "Networking & client state",
+          "rank": 4
+        },
+        "get-client-view-distance": {
+          "group": "Networking & client state",
+          "rank": 5
+        },
+        "get-current-input": {
+          "group": "Networking & client state",
+          "rank": 6
+        },
+        "transfer": {
+          "group": "Networking & client state",
+          "rank": 7
+        },
+        "set-server-links": {
+          "group": "Networking & client state",
+          "rank": 8
+        },
+        "send-bossbar-raw": {
+          "group": "Networking & client state",
+          "rank": 9
+        },
+        "send-health": {
+          "group": "Networking & client state",
+          "rank": 10
+        },
+        "send-stats": {
+          "group": "Networking & client state",
+          "rank": 11
+        },
+        "update-commands": {
+          "group": "Networking & client state",
+          "rank": 12
+        }
+      }
+    },
+    "java-player": {
+      "groups": [
+        {
+          "name": "Client info & moderation",
+          "summary": "Inspect a Java Edition client's version, brand, settings, or connection, or kick the player."
+        },
+        {
+          "name": "Dialogs, packs & scoreboards",
+          "summary": "Show Java dialogs, manage client resource packs, or assign a custom Java scoreboard."
+        },
+        {
+          "name": "Raw packets & payloads",
+          "summary": "Send low-level Java Edition packets, plugin messages, or game and entity events directly."
+        }
+      ],
+      "calls": {
+        "get-version": {
+          "group": "Client info & moderation",
+          "rank": 1
+        },
+        "get-brand": {
+          "group": "Client info & moderation",
+          "rank": 2
+        },
+        "get-settings": {
+          "group": "Client info & moderation",
+          "rank": 3
+        },
+        "get-server-address": {
+          "group": "Client info & moderation",
+          "rank": 4
+        },
+        "get-connection-id": {
+          "group": "Client info & moderation",
+          "rank": 5
+        },
+        "kick": {
+          "group": "Client info & moderation",
+          "rank": 6
+        },
+        "show-dialog": {
+          "group": "Dialogs, packs & scoreboards",
+          "rank": 1
+        },
+        "clear-dialog": {
+          "group": "Dialogs, packs & scoreboards",
+          "rank": 2
+        },
+        "send-resource-pack": {
+          "group": "Dialogs, packs & scoreboards",
+          "rank": 3
+        },
+        "remove-resource-pack": {
+          "group": "Dialogs, packs & scoreboards",
+          "rank": 4
+        },
+        "clear-resource-packs": {
+          "group": "Dialogs, packs & scoreboards",
+          "rank": 5
+        },
+        "get-scoreboard": {
+          "group": "Dialogs, packs & scoreboards",
+          "rank": 6
+        },
+        "reset-scoreboard": {
+          "group": "Dialogs, packs & scoreboards",
+          "rank": 7
+        },
+        "send-custom-payload": {
+          "group": "Raw packets & payloads",
+          "rank": 1
+        },
+        "send-packet": {
+          "group": "Raw packets & payloads",
+          "rank": 2
+        },
+        "send-raw-packet": {
+          "group": "Raw packets & payloads",
+          "rank": 3
+        },
+        "send-raw-packet-data-unobserved": {
+          "group": "Raw packets & payloads",
+          "rank": 4
+        },
+        "send-game-event": {
+          "group": "Raw packets & payloads",
+          "rank": 5
+        },
+        "send-entity-status": {
+          "group": "Raw packets & payloads",
+          "rank": 6
+        }
+      }
+    },
+    "bedrock-player": {
+      "groups": [
+        {
+          "name": "Client info & moderation",
+          "summary": "Check a Bedrock client's version, protocol, settings, or connection ID, or kick the player."
+        },
+        {
+          "name": "Forms, abilities & UI",
+          "summary": "Open Bedrock forms, toggle client abilities or status flags, and manage packs or scoreboards."
+        },
+        {
+          "name": "Bedrock packets",
+          "summary": "Send raw or structured Bedrock Edition clientbound packets directly to the player."
+        }
+      ],
+      "calls": {
+        "get-version": {
+          "group": "Client info & moderation",
+          "rank": 1
+        },
+        "get-protocol-version": {
+          "group": "Client info & moderation",
+          "rank": 2
+        },
+        "get-settings": {
+          "group": "Client info & moderation",
+          "rank": 3
+        },
+        "get-connection-id": {
+          "group": "Client info & moderation",
+          "rank": 4
+        },
+        "kick": {
+          "group": "Client info & moderation",
+          "rank": 5
+        },
+        "open-form": {
+          "group": "Forms, abilities & UI",
+          "rank": 1
+        },
+        "get-ability": {
+          "group": "Forms, abilities & UI",
+          "rank": 2
+        },
+        "set-ability": {
+          "group": "Forms, abilities & UI",
+          "rank": 3
+        },
+        "get-status-flag": {
+          "group": "Forms, abilities & UI",
+          "rank": 4
+        },
+        "set-status-flag": {
+          "group": "Forms, abilities & UI",
+          "rank": 5
+        },
+        "get-scoreboard": {
+          "group": "Forms, abilities & UI",
+          "rank": 6
+        },
+        "reset-scoreboard": {
+          "group": "Forms, abilities & UI",
+          "rank": 7
+        },
+        "send-resource-packs-info": {
+          "group": "Forms, abilities & UI",
+          "rank": 8
+        },
+        "send-packet": {
+          "group": "Bedrock packets",
+          "rank": 1
+        },
+        "send-raw-packet": {
+          "group": "Bedrock packets",
+          "rank": 2
+        }
+      }
+    }
+  },
+  "entity": {
+    "entity": {
+      "groups": [
+        {
+          "name": "Identity & lifecycle",
+          "summary": "Identify an entity, cast it to a living entity or mob, or check and remove it."
+        },
+        {
+          "name": "Position, rotation & raycasting",
+          "summary": "Read or teleport an entity's position, inspect its head or eye angles, and cast rays."
+        },
+        {
+          "name": "Velocity, physics & hitboxes",
+          "summary": "Control velocity, gravity, hitboxes, fall tracking, and movement flags like sneaking."
+        },
+        {
+          "name": "Names, pose & visibility",
+          "summary": "Customize an entity's display name, pose, invisibility, glow outline, and sound muting."
+        },
+        {
+          "name": "Fire, air & environment",
+          "summary": "Check or change burning, freezing, air supply, and contact with water, lava, or rain."
+        },
+        {
+          "name": "Vehicles, leashes & nearby",
+          "summary": "Find nearby entities, manage vehicle passengers, or attach and release leashes."
+        },
+        {
+          "name": "Dropped items & custom data",
+          "summary": "Store tags or custom plugin data on an entity, or inspect and edit dropped item entities."
+        }
+      ],
+      "calls": {
+        "get-type": {
+          "group": "Identity & lifecycle",
+          "rank": 1
+        },
+        "get-uuid": {
+          "group": "Identity & lifecycle",
+          "rank": 2
+        },
+        "get-id": {
+          "group": "Identity & lifecycle",
+          "rank": 3
+        },
+        "get-world": {
+          "group": "Identity & lifecycle",
+          "rank": 4
+        },
+        "is-valid": {
+          "group": "Identity & lifecycle",
+          "rank": 5
+        },
+        "is-dead": {
+          "group": "Identity & lifecycle",
+          "rank": 6
+        },
+        "remove": {
+          "group": "Identity & lifecycle",
+          "rank": 7
+        },
+        "as-living": {
+          "group": "Identity & lifecycle",
+          "rank": 8
+        },
+        "as-mob": {
+          "group": "Identity & lifecycle",
+          "rank": 9
+        },
+        "is-living": {
+          "group": "Identity & lifecycle",
+          "rank": 10
+        },
+        "is-mob": {
+          "group": "Identity & lifecycle",
+          "rank": 11
+        },
+        "get-ticks-lived": {
+          "group": "Identity & lifecycle",
+          "rank": 12
+        },
+        "set-ticks-lived": {
+          "group": "Identity & lifecycle",
+          "rank": 13
+        },
+        "get-position": {
+          "group": "Position, rotation & raycasting",
+          "rank": 1
+        },
+        "teleport": {
+          "group": "Position, rotation & raycasting",
+          "rank": 2
+        },
+        "teleport-with-rotation": {
+          "group": "Position, rotation & raycasting",
+          "rank": 3
+        },
+        "get-yaw": {
+          "group": "Position, rotation & raycasting",
+          "rank": 4
+        },
+        "get-pitch": {
+          "group": "Position, rotation & raycasting",
+          "rank": 5
+        },
+        "set-rotation": {
+          "group": "Position, rotation & raycasting",
+          "rank": 6
+        },
+        "get-head-yaw": {
+          "group": "Position, rotation & raycasting",
+          "rank": 7
+        },
+        "get-body-yaw": {
+          "group": "Position, rotation & raycasting",
+          "rank": 8
+        },
+        "get-eye-position": {
+          "group": "Position, rotation & raycasting",
+          "rank": 9
+        },
+        "get-eye-height": {
+          "group": "Position, rotation & raycasting",
+          "rank": 10
+        },
+        "raycast": {
+          "group": "Position, rotation & raycasting",
+          "rank": 11
+        },
+        "ray-trace-block": {
+          "group": "Position, rotation & raycasting",
+          "rank": 12
+        },
+        "ray-trace-entity": {
+          "group": "Position, rotation & raycasting",
+          "rank": 13
+        },
+        "get-target-entity": {
+          "group": "Position, rotation & raycasting",
+          "rank": 14
+        },
+        "get-velocity": {
+          "group": "Velocity, physics & hitboxes",
+          "rank": 1
+        },
+        "set-velocity": {
+          "group": "Velocity, physics & hitboxes",
+          "rank": 2
+        },
+        "is-on-ground": {
+          "group": "Velocity, physics & hitboxes",
+          "rank": 3
+        },
+        "has-gravity": {
+          "group": "Velocity, physics & hitboxes",
+          "rank": 4
+        },
+        "set-has-gravity": {
+          "group": "Velocity, physics & hitboxes",
+          "rank": 5
+        },
+        "get-bounding-box": {
+          "group": "Velocity, physics & hitboxes",
+          "rank": 6
+        },
+        "get-width": {
+          "group": "Velocity, physics & hitboxes",
+          "rank": 7
+        },
+        "get-height": {
+          "group": "Velocity, physics & hitboxes",
+          "rank": 8
+        },
+        "get-fall-distance": {
+          "group": "Velocity, physics & hitboxes",
+          "rank": 9
+        },
+        "set-fall-distance": {
+          "group": "Velocity, physics & hitboxes",
+          "rank": 10
+        },
+        "is-sneaking": {
+          "group": "Velocity, physics & hitboxes",
+          "rank": 11
+        },
+        "set-sneaking": {
+          "group": "Velocity, physics & hitboxes",
+          "rank": 12
+        },
+        "is-sprinting": {
+          "group": "Velocity, physics & hitboxes",
+          "rank": 13
+        },
+        "set-sprinting": {
+          "group": "Velocity, physics & hitboxes",
+          "rank": 14
+        },
+        "is-swimming": {
+          "group": "Velocity, physics & hitboxes",
+          "rank": 15
+        },
+        "set-swimming": {
+          "group": "Velocity, physics & hitboxes",
+          "rank": 16
+        },
+        "is-fall-flying": {
+          "group": "Velocity, physics & hitboxes",
+          "rank": 17
+        },
+        "set-fall-flying": {
+          "group": "Velocity, physics & hitboxes",
+          "rank": 18
+        },
+        "is-invulnerable": {
+          "group": "Velocity, physics & hitboxes",
+          "rank": 19
+        },
+        "set-invulnerable": {
+          "group": "Velocity, physics & hitboxes",
+          "rank": 20
+        },
+        "get-portal-cooldown": {
+          "group": "Velocity, physics & hitboxes",
+          "rank": 21
+        },
+        "set-portal-cooldown": {
+          "group": "Velocity, physics & hitboxes",
+          "rank": 22
+        },
+        "get-name": {
+          "group": "Names, pose & visibility",
+          "rank": 1
+        },
+        "get-custom-name": {
+          "group": "Names, pose & visibility",
+          "rank": 2
+        },
+        "set-custom-name": {
+          "group": "Names, pose & visibility",
+          "rank": 3
+        },
+        "clear-custom-name": {
+          "group": "Names, pose & visibility",
+          "rank": 4
+        },
+        "is-custom-name-visible": {
+          "group": "Names, pose & visibility",
+          "rank": 5
+        },
+        "set-custom-name-visible": {
+          "group": "Names, pose & visibility",
+          "rank": 6
+        },
+        "get-pose": {
+          "group": "Names, pose & visibility",
+          "rank": 7
+        },
+        "set-pose": {
+          "group": "Names, pose & visibility",
+          "rank": 8
+        },
+        "is-invisible": {
+          "group": "Names, pose & visibility",
+          "rank": 9
+        },
+        "set-invisible": {
+          "group": "Names, pose & visibility",
+          "rank": 10
+        },
+        "is-glowing": {
+          "group": "Names, pose & visibility",
+          "rank": 11
+        },
+        "set-glowing": {
+          "group": "Names, pose & visibility",
+          "rank": 12
+        },
+        "is-silent": {
+          "group": "Names, pose & visibility",
+          "rank": 13
+        },
+        "set-silent": {
+          "group": "Names, pose & visibility",
+          "rank": 14
+        },
+        "is-on-fire": {
+          "group": "Fire, air & environment",
+          "rank": 1
+        },
+        "set-on-fire": {
+          "group": "Fire, air & environment",
+          "rank": 2
+        },
+        "get-fire-ticks": {
+          "group": "Fire, air & environment",
+          "rank": 3
+        },
+        "set-fire-ticks": {
+          "group": "Fire, air & environment",
+          "rank": 4
+        },
+        "has-visual-fire": {
+          "group": "Fire, air & environment",
+          "rank": 5
+        },
+        "set-visual-fire": {
+          "group": "Fire, air & environment",
+          "rank": 6
+        },
+        "is-in-water": {
+          "group": "Fire, air & environment",
+          "rank": 7
+        },
+        "is-under-water": {
+          "group": "Fire, air & environment",
+          "rank": 8
+        },
+        "is-in-lava": {
+          "group": "Fire, air & environment",
+          "rank": 9
+        },
+        "is-in-rain": {
+          "group": "Fire, air & environment",
+          "rank": 10
+        },
+        "is-in-water-or-rain": {
+          "group": "Fire, air & environment",
+          "rank": 11
+        },
+        "is-in-powder-snow": {
+          "group": "Fire, air & environment",
+          "rank": 12
+        },
+        "get-remaining-air": {
+          "group": "Fire, air & environment",
+          "rank": 13
+        },
+        "set-remaining-air": {
+          "group": "Fire, air & environment",
+          "rank": 14
+        },
+        "get-max-air": {
+          "group": "Fire, air & environment",
+          "rank": 15
+        },
+        "get-freeze-ticks": {
+          "group": "Fire, air & environment",
+          "rank": 16
+        },
+        "set-freeze-ticks": {
+          "group": "Fire, air & environment",
+          "rank": 17
+        },
+        "get-max-freeze-ticks": {
+          "group": "Fire, air & environment",
+          "rank": 18
+        },
+        "is-frozen": {
+          "group": "Fire, air & environment",
+          "rank": 19
+        },
+        "get-nearby-entities": {
+          "group": "Vehicles, leashes & nearby",
+          "rank": 1
+        },
+        "get-vehicle": {
+          "group": "Vehicles, leashes & nearby",
+          "rank": 2
+        },
+        "set-vehicle": {
+          "group": "Vehicles, leashes & nearby",
+          "rank": 3
+        },
+        "leave-vehicle": {
+          "group": "Vehicles, leashes & nearby",
+          "rank": 4
+        },
+        "get-passengers": {
+          "group": "Vehicles, leashes & nearby",
+          "rank": 5
+        },
+        "add-passenger": {
+          "group": "Vehicles, leashes & nearby",
+          "rank": 6
+        },
+        "remove-passenger": {
+          "group": "Vehicles, leashes & nearby",
+          "rank": 7
+        },
+        "eject-passengers": {
+          "group": "Vehicles, leashes & nearby",
+          "rank": 8
+        },
+        "get-leash-holder": {
+          "group": "Vehicles, leashes & nearby",
+          "rank": 9
+        },
+        "set-leash-holder": {
+          "group": "Vehicles, leashes & nearby",
+          "rank": 10
+        },
+        "get-custom-data": {
+          "group": "Dropped items & custom data",
+          "rank": 1
+        },
+        "set-custom-data": {
+          "group": "Dropped items & custom data",
+          "rank": 2
+        },
+        "has-custom-data": {
+          "group": "Dropped items & custom data",
+          "rank": 3
+        },
+        "remove-custom-data": {
+          "group": "Dropped items & custom data",
+          "rank": 4
+        },
+        "add-scoreboard-tag": {
+          "group": "Dropped items & custom data",
+          "rank": 5
+        },
+        "remove-scoreboard-tag": {
+          "group": "Dropped items & custom data",
+          "rank": 6
+        },
+        "has-scoreboard-tag": {
+          "group": "Dropped items & custom data",
+          "rank": 7
+        },
+        "get-scoreboard-tags": {
+          "group": "Dropped items & custom data",
+          "rank": 8
+        },
+        "get-item-stack": {
+          "group": "Dropped items & custom data",
+          "rank": 9
+        },
+        "set-item-stack": {
+          "group": "Dropped items & custom data",
+          "rank": 10
+        },
+        "get-pickup-delay": {
+          "group": "Dropped items & custom data",
+          "rank": 11
+        },
+        "set-pickup-delay": {
+          "group": "Dropped items & custom data",
+          "rank": 12
+        }
+      }
+    },
+    "living-entity": {
+      "groups": [
+        {
+          "name": "Health & combat",
+          "summary": "Read, heal, or damage a living entity, manage max health, and check its recent killer."
+        },
+        {
+          "name": "Status effects",
+          "summary": "Apply, inspect, or remove potion status effects on a living entity."
+        },
+        {
+          "name": "Attributes & modifiers",
+          "summary": "Read or tune base attributes like speed or armor and attach named modifiers."
+        },
+        {
+          "name": "Equipment & active item",
+          "summary": "Equip or clear armor and held items, and inspect items currently being used or blocked with."
+        },
+        {
+          "name": "Entity handles, state & visuals",
+          "summary": "Convert to entity or mob handles, check movement states, and update age or visuals."
+        }
+      ],
+      "calls": {
+        "get-health": {
+          "group": "Health & combat",
+          "rank": 1
+        },
+        "set-health": {
+          "group": "Health & combat",
+          "rank": 2
+        },
+        "get-max-health": {
+          "group": "Health & combat",
+          "rank": 3
+        },
+        "set-max-health": {
+          "group": "Health & combat",
+          "rank": 4
+        },
+        "heal": {
+          "group": "Health & combat",
+          "rank": 5
+        },
+        "damage": {
+          "group": "Health & combat",
+          "rank": 6
+        },
+        "is-dead": {
+          "group": "Health & combat",
+          "rank": 7
+        },
+        "get-killer": {
+          "group": "Health & combat",
+          "rank": 8
+        },
+        "get-absorption": {
+          "group": "Health & combat",
+          "rank": 9
+        },
+        "set-absorption": {
+          "group": "Health & combat",
+          "rank": 10
+        },
+        "get-no-damage-ticks": {
+          "group": "Health & combat",
+          "rank": 11
+        },
+        "set-no-damage-ticks": {
+          "group": "Health & combat",
+          "rank": 12
+        },
+        "get-last-damage": {
+          "group": "Health & combat",
+          "rank": 13
+        },
+        "set-last-damage": {
+          "group": "Health & combat",
+          "rank": 14
+        },
+        "add-effect": {
+          "group": "Status effects",
+          "rank": 1
+        },
+        "remove-effect": {
+          "group": "Status effects",
+          "rank": 2
+        },
+        "has-effect": {
+          "group": "Status effects",
+          "rank": 3
+        },
+        "get-effect": {
+          "group": "Status effects",
+          "rank": 4
+        },
+        "get-active-effects": {
+          "group": "Status effects",
+          "rank": 5
+        },
+        "clear-effects": {
+          "group": "Status effects",
+          "rank": 6
+        },
+        "get-attribute-value": {
+          "group": "Attributes & modifiers",
+          "rank": 1
+        },
+        "get-attribute-base": {
+          "group": "Attributes & modifiers",
+          "rank": 2
+        },
+        "set-attribute-base": {
+          "group": "Attributes & modifiers",
+          "rank": 3
+        },
+        "add-attribute-modifier": {
+          "group": "Attributes & modifiers",
+          "rank": 4
+        },
+        "remove-attribute-modifier": {
+          "group": "Attributes & modifiers",
+          "rank": 5
+        },
+        "get-attribute-modifiers": {
+          "group": "Attributes & modifiers",
+          "rank": 6
+        },
+        "reset-attribute": {
+          "group": "Attributes & modifiers",
+          "rank": 7
+        },
+        "reset-all-attributes": {
+          "group": "Attributes & modifiers",
+          "rank": 8
+        },
+        "get-equipment": {
+          "group": "Equipment & active item",
+          "rank": 1
+        },
+        "set-equipment": {
+          "group": "Equipment & active item",
+          "rank": 2
+        },
+        "clear-equipment": {
+          "group": "Equipment & active item",
+          "rank": 3
+        },
+        "get-active-item": {
+          "group": "Equipment & active item",
+          "rank": 4
+        },
+        "get-active-hand": {
+          "group": "Equipment & active item",
+          "rank": 5
+        },
+        "get-active-item-remaining-ticks": {
+          "group": "Equipment & active item",
+          "rank": 6
+        },
+        "as-entity": {
+          "group": "Entity handles, state & visuals",
+          "rank": 1
+        },
+        "as-mob": {
+          "group": "Entity handles, state & visuals",
+          "rank": 2
+        },
+        "is-mob": {
+          "group": "Entity handles, state & visuals",
+          "rank": 3
+        },
+        "swing-hand": {
+          "group": "Entity handles, state & visuals",
+          "rank": 4
+        },
+        "is-blocking": {
+          "group": "Entity handles, state & visuals",
+          "rank": 5
+        },
+        "is-climbing": {
+          "group": "Entity handles, state & visuals",
+          "rank": 6
+        },
+        "is-gliding": {
+          "group": "Entity handles, state & visuals",
+          "rank": 7
+        },
+        "is-riptiding": {
+          "group": "Entity handles, state & visuals",
+          "rank": 8
+        },
+        "is-sleeping": {
+          "group": "Entity handles, state & visuals",
+          "rank": 9
+        },
+        "get-age": {
+          "group": "Entity handles, state & visuals",
+          "rank": 10
+        },
+        "set-age": {
+          "group": "Entity handles, state & visuals",
+          "rank": 11
+        },
+        "get-arrows-in-body": {
+          "group": "Entity handles, state & visuals",
+          "rank": 12
+        },
+        "set-arrows-in-body": {
+          "group": "Entity handles, state & visuals",
+          "rank": 13
+        },
+        "send-system-message": {
+          "group": "Entity handles, state & visuals",
+          "rank": 14
+        }
+      }
+    },
+    "mob": {
+      "groups": [
+        {
+          "name": "AI goals & targeting",
+          "summary": "Toggle a mob's AI brain, configure built-in or custom goals, and set its attack target."
+        },
+        {
+          "name": "Pathfinding & navigation",
+          "summary": "Move a mob toward coordinates or an entity, steer its gaze, and tune pathfinding costs."
+        },
+        {
+          "name": "Mob state & handles",
+          "summary": "Convert to base handles, edit mob-specific data, and manage item pickup or freeze ticks."
+        }
+      ],
+      "calls": {
+        "set-target": {
+          "group": "AI goals & targeting",
+          "rank": 1
+        },
+        "get-target": {
+          "group": "AI goals & targeting",
+          "rank": 2
+        },
+        "add-ai-goal": {
+          "group": "AI goals & targeting",
+          "rank": 3
+        },
+        "add-custom-ai-goal": {
+          "group": "AI goals & targeting",
+          "rank": 4
+        },
+        "clear-ai-goals": {
+          "group": "AI goals & targeting",
+          "rank": 5
+        },
+        "set-ai-disabled": {
+          "group": "AI goals & targeting",
+          "rank": 6
+        },
+        "is-ai-disabled": {
+          "group": "AI goals & targeting",
+          "rank": 7
+        },
+        "navigate-to-pos": {
+          "group": "Pathfinding & navigation",
+          "rank": 1
+        },
+        "navigate-to-entity": {
+          "group": "Pathfinding & navigation",
+          "rank": 2
+        },
+        "stop-navigation": {
+          "group": "Pathfinding & navigation",
+          "rank": 3
+        },
+        "is-navigating": {
+          "group": "Pathfinding & navigation",
+          "rank": 4
+        },
+        "has-reached-destination": {
+          "group": "Pathfinding & navigation",
+          "rank": 5
+        },
+        "set-navigation-speed": {
+          "group": "Pathfinding & navigation",
+          "rank": 6
+        },
+        "can-reach": {
+          "group": "Pathfinding & navigation",
+          "rank": 7
+        },
+        "look-at": {
+          "group": "Pathfinding & navigation",
+          "rank": 8
+        },
+        "look-at-entity": {
+          "group": "Pathfinding & navigation",
+          "rank": 9
+        },
+        "set-pathfinding-malus": {
+          "group": "Pathfinding & navigation",
+          "rank": 10
+        },
+        "get-pathfinding-malus": {
+          "group": "Pathfinding & navigation",
+          "rank": 11
+        },
+        "as-living": {
+          "group": "Mob state & handles",
+          "rank": 1
+        },
+        "as-entity": {
+          "group": "Mob state & handles",
+          "rank": 2
+        },
+        "get-mob-data": {
+          "group": "Mob state & handles",
+          "rank": 3
+        },
+        "set-mob-data": {
+          "group": "Mob state & handles",
+          "rank": 4
+        },
+        "get-can-pick-up-items": {
+          "group": "Mob state & handles",
+          "rank": 5
+        },
+        "set-can-pick-up-items": {
+          "group": "Mob state & handles",
+          "rank": 6
+        },
+        "get-freeze-ticks": {
+          "group": "Mob state & handles",
+          "rank": 7
+        },
+        "set-freeze-ticks": {
+          "group": "Mob state & handles",
+          "rank": 8
+        }
+      }
+    }
+  },
+  "world": {
+    "world": {
+      "groups": [
+        {
+          "name": "Identity, spawn & settings",
+          "summary": "Inspect a world's identity, border, game rules, difficulty, scoreboard, or spawn point."
+        },
+        {
+          "name": "Blocks & block entities",
+          "summary": "Read, place, or break blocks, inspect redstone power, and edit block entities or NBT."
+        },
+        {
+          "name": "Entities, drops & raycasting",
+          "summary": "Spawn mobs, items, or XP orbs, query loaded entities, and trace rays against blocks or entities."
+        },
+        {
+          "name": "Time & weather",
+          "summary": "Read or set the time of day, world age, rain, thunderstorms, and weather durations."
+        },
+        {
+          "name": "Sounds, particles & effects",
+          "summary": "Play world-wide sounds, spawn particles, trigger explosions, or summon lightning bolts."
+        },
+        {
+          "name": "Chunks & world generation",
+          "summary": "Load, inspect, refresh, or force-load chunks, or attach custom terrain generators."
+        },
+        {
+          "name": "Biomes, height & lighting",
+          "summary": "Query world height limits, heightmaps, biomes, sky or block light, and nearby structures."
+        },
+        {
+          "name": "Custom world data",
+          "summary": "Store, read, check, or delete persistent namespaced custom data on a world."
+        }
+      ],
+      "calls": {
+        "get-name": {
+          "group": "Identity, spawn & settings",
+          "rank": 1
+        },
+        "get-dimension": {
+          "group": "Identity, spawn & settings",
+          "rank": 2
+        },
+        "get-id": {
+          "group": "Identity, spawn & settings",
+          "rank": 3
+        },
+        "get-uuid": {
+          "group": "Identity, spawn & settings",
+          "rank": 4
+        },
+        "get-seed": {
+          "group": "Identity, spawn & settings",
+          "rank": 5
+        },
+        "get-spawn-location": {
+          "group": "Identity, spawn & settings",
+          "rank": 6
+        },
+        "set-spawn-location": {
+          "group": "Identity, spawn & settings",
+          "rank": 7
+        },
+        "get-world-border": {
+          "group": "Identity, spawn & settings",
+          "rank": 8
+        },
+        "get-border": {
+          "group": "Identity, spawn & settings",
+          "rank": 9
+        },
+        "get-difficulty": {
+          "group": "Identity, spawn & settings",
+          "rank": 10
+        },
+        "set-difficulty": {
+          "group": "Identity, spawn & settings",
+          "rank": 11
+        },
+        "get-game-rule": {
+          "group": "Identity, spawn & settings",
+          "rank": 12
+        },
+        "set-game-rule": {
+          "group": "Identity, spawn & settings",
+          "rank": 13
+        },
+        "get-scoreboard": {
+          "group": "Identity, spawn & settings",
+          "rank": 14
+        },
+        "broadcast-system-message": {
+          "group": "Identity, spawn & settings",
+          "rank": 15
+        },
+        "save": {
+          "group": "Identity, spawn & settings",
+          "rank": 16
+        },
+        "get-block": {
+          "group": "Blocks & block entities",
+          "rank": 1
+        },
+        "set-block": {
+          "group": "Blocks & block entities",
+          "rank": 2
+        },
+        "get-block-state": {
+          "group": "Blocks & block entities",
+          "rank": 3
+        },
+        "set-block-state": {
+          "group": "Blocks & block entities",
+          "rank": 4
+        },
+        "get-block-state-id": {
+          "group": "Blocks & block entities",
+          "rank": 5
+        },
+        "get-block-id": {
+          "group": "Blocks & block entities",
+          "rank": 6
+        },
+        "set-block-by-id": {
+          "group": "Blocks & block entities",
+          "rank": 7
+        },
+        "set-block-by-name": {
+          "group": "Blocks & block entities",
+          "rank": 8
+        },
+        "break-block": {
+          "group": "Blocks & block entities",
+          "rank": 9
+        },
+        "break-block-naturally": {
+          "group": "Blocks & block entities",
+          "rank": 10
+        },
+        "break-block-as": {
+          "group": "Blocks & block entities",
+          "rank": 11
+        },
+        "get-block-drops": {
+          "group": "Blocks & block entities",
+          "rank": 12
+        },
+        "is-preferred-tool": {
+          "group": "Blocks & block entities",
+          "rank": 13
+        },
+        "apply-bone-meal": {
+          "group": "Blocks & block entities",
+          "rank": 14
+        },
+        "get-block-entity": {
+          "group": "Blocks & block entities",
+          "rank": 15
+        },
+        "remove-block-entity": {
+          "group": "Blocks & block entities",
+          "rank": 16
+        },
+        "get-block-entity-nbt": {
+          "group": "Blocks & block entities",
+          "rank": 17
+        },
+        "set-block-entity-nbt": {
+          "group": "Blocks & block entities",
+          "rank": 18
+        },
+        "get-block-power": {
+          "group": "Blocks & block entities",
+          "rank": 19
+        },
+        "is-block-powered": {
+          "group": "Blocks & block entities",
+          "rank": 20
+        },
+        "is-block-indirectly-powered": {
+          "group": "Blocks & block entities",
+          "rank": 21
+        },
+        "spawn-entity": {
+          "group": "Entities, drops & raycasting",
+          "rank": 1
+        },
+        "spawn-entity-with-uuid": {
+          "group": "Entities, drops & raycasting",
+          "rank": 2
+        },
+        "drop-item": {
+          "group": "Entities, drops & raycasting",
+          "rank": 3
+        },
+        "drop-item-naturally": {
+          "group": "Entities, drops & raycasting",
+          "rank": 4
+        },
+        "drop-stack": {
+          "group": "Entities, drops & raycasting",
+          "rank": 5
+        },
+        "spawn-item-with-uuid": {
+          "group": "Entities, drops & raycasting",
+          "rank": 6
+        },
+        "spawn-experience-orb": {
+          "group": "Entities, drops & raycasting",
+          "rank": 7
+        },
+        "spawn-experience-orb-with-uuid": {
+          "group": "Entities, drops & raycasting",
+          "rank": 8
+        },
+        "get-entities": {
+          "group": "Entities, drops & raycasting",
+          "rank": 9
+        },
+        "get-living-entities": {
+          "group": "Entities, drops & raycasting",
+          "rank": 10
+        },
+        "get-entities-by-type": {
+          "group": "Entities, drops & raycasting",
+          "rank": 11
+        },
+        "get-entities-in-box": {
+          "group": "Entities, drops & raycasting",
+          "rank": 12
+        },
+        "get-nearby-entities-by-type": {
+          "group": "Entities, drops & raycasting",
+          "rank": 13
+        },
+        "get-entity-by-id": {
+          "group": "Entities, drops & raycasting",
+          "rank": 14
+        },
+        "get-entity-by-uuid": {
+          "group": "Entities, drops & raycasting",
+          "rank": 15
+        },
+        "ray-trace-block": {
+          "group": "Entities, drops & raycasting",
+          "rank": 16
+        },
+        "ray-trace-blocks": {
+          "group": "Entities, drops & raycasting",
+          "rank": 17
+        },
+        "ray-trace-entity": {
+          "group": "Entities, drops & raycasting",
+          "rank": 18
+        },
+        "ray-trace-entities": {
+          "group": "Entities, drops & raycasting",
+          "rank": 19
+        },
+        "get-time-of-day": {
+          "group": "Time & weather",
+          "rank": 1
+        },
+        "set-time-of-day": {
+          "group": "Time & weather",
+          "rank": 2
+        },
+        "get-world-age": {
+          "group": "Time & weather",
+          "rank": 3
+        },
+        "set-world-age": {
+          "group": "Time & weather",
+          "rank": 4
+        },
+        "is-raining": {
+          "group": "Time & weather",
+          "rank": 5
+        },
+        "set-raining": {
+          "group": "Time & weather",
+          "rank": 6
+        },
+        "is-thundering": {
+          "group": "Time & weather",
+          "rank": 7
+        },
+        "set-thundering": {
+          "group": "Time & weather",
+          "rank": 8
+        },
+        "get-weather-duration": {
+          "group": "Time & weather",
+          "rank": 9
+        },
+        "set-weather-duration": {
+          "group": "Time & weather",
+          "rank": 10
+        },
+        "get-thunder-duration": {
+          "group": "Time & weather",
+          "rank": 11
+        },
+        "set-thunder-duration": {
+          "group": "Time & weather",
+          "rank": 12
+        },
+        "get-clear-weather-duration": {
+          "group": "Time & weather",
+          "rank": 13
+        },
+        "set-clear-weather-duration": {
+          "group": "Time & weather",
+          "rank": 14
+        },
+        "play-sound": {
+          "group": "Sounds, particles & effects",
+          "rank": 1
+        },
+        "play-custom-sound": {
+          "group": "Sounds, particles & effects",
+          "rank": 2
+        },
+        "play-sound-with-seed": {
+          "group": "Sounds, particles & effects",
+          "rank": 3
+        },
+        "spawn-particle": {
+          "group": "Sounds, particles & effects",
+          "rank": 4
+        },
+        "spawn-particle-raw": {
+          "group": "Sounds, particles & effects",
+          "rank": 5
+        },
+        "create-explosion": {
+          "group": "Sounds, particles & effects",
+          "rank": 6
+        },
+        "strike-lightning": {
+          "group": "Sounds, particles & effects",
+          "rank": 7
+        },
+        "get-chunk": {
+          "group": "Chunks & world generation",
+          "rank": 1
+        },
+        "get-chunk-at-async": {
+          "group": "Chunks & world generation",
+          "rank": 2
+        },
+        "load-chunk": {
+          "group": "Chunks & world generation",
+          "rank": 3
+        },
+        "is-chunk-loaded": {
+          "group": "Chunks & world generation",
+          "rank": 4
+        },
+        "is-chunk-generated": {
+          "group": "Chunks & world generation",
+          "rank": 5
+        },
+        "get-loaded-chunks": {
+          "group": "Chunks & world generation",
+          "rank": 6
+        },
+        "get-loaded-chunk-count": {
+          "group": "Chunks & world generation",
+          "rank": 7
+        },
+        "is-chunk-force-loaded": {
+          "group": "Chunks & world generation",
+          "rank": 8
+        },
+        "set-chunk-force-loaded": {
+          "group": "Chunks & world generation",
+          "rank": 9
+        },
+        "get-force-loaded-chunks": {
+          "group": "Chunks & world generation",
+          "rank": 10
+        },
+        "refresh-chunk": {
+          "group": "Chunks & world generation",
+          "rank": 11
+        },
+        "delete-chunk": {
+          "group": "Chunks & world generation",
+          "rank": 12
+        },
+        "set-chunk-generator": {
+          "group": "Chunks & world generation",
+          "rank": 13
+        },
+        "set-worldgen-worker": {
+          "group": "Chunks & world generation",
+          "rank": 14
+        },
+        "add-worldgen-worker": {
+          "group": "Chunks & world generation",
+          "rank": 15
+        },
+        "remove-worldgen-worker": {
+          "group": "Chunks & world generation",
+          "rank": 16
+        },
+        "get-biome": {
+          "group": "Biomes, height & lighting",
+          "rank": 1
+        },
+        "set-biome": {
+          "group": "Biomes, height & lighting",
+          "rank": 2
+        },
+        "get-biome-raw-id": {
+          "group": "Biomes, height & lighting",
+          "rank": 3
+        },
+        "locate-biome": {
+          "group": "Biomes, height & lighting",
+          "rank": 4
+        },
+        "locate-structure": {
+          "group": "Biomes, height & lighting",
+          "rank": 5
+        },
+        "get-top-block-y": {
+          "group": "Biomes, height & lighting",
+          "rank": 6
+        },
+        "get-highest-block": {
+          "group": "Biomes, height & lighting",
+          "rank": 7
+        },
+        "get-motion-blocking-height": {
+          "group": "Biomes, height & lighting",
+          "rank": 8
+        },
+        "get-heightmap-height": {
+          "group": "Biomes, height & lighting",
+          "rank": 9
+        },
+        "get-min-y": {
+          "group": "Biomes, height & lighting",
+          "rank": 10
+        },
+        "get-max-y": {
+          "group": "Biomes, height & lighting",
+          "rank": 11
+        },
+        "get-height": {
+          "group": "Biomes, height & lighting",
+          "rank": 12
+        },
+        "get-logical-height": {
+          "group": "Biomes, height & lighting",
+          "rank": 13
+        },
+        "get-sea-level": {
+          "group": "Biomes, height & lighting",
+          "rank": 14
+        },
+        "get-sky-light": {
+          "group": "Biomes, height & lighting",
+          "rank": 15
+        },
+        "set-sky-light": {
+          "group": "Biomes, height & lighting",
+          "rank": 16
+        },
+        "get-block-light": {
+          "group": "Biomes, height & lighting",
+          "rank": 17
+        },
+        "set-block-light": {
+          "group": "Biomes, height & lighting",
+          "rank": 18
+        },
+        "get-custom-data": {
+          "group": "Custom world data",
+          "rank": 1
+        },
+        "set-custom-data": {
+          "group": "Custom world data",
+          "rank": 2
+        },
+        "has-custom-data": {
+          "group": "Custom world data",
+          "rank": 3
+        },
+        "remove-custom-data": {
+          "group": "Custom world data",
+          "rank": 4
+        }
+      }
+    },
+    "chunk": {
+      "groups": [
+        {
+          "name": "Coordinates, loading & entities",
+          "summary": "Read a chunk's coordinates and world, toggle force-loading, or inspect entities and inhabited time."
+        },
+        {
+          "name": "Blocks & block entities",
+          "summary": "Read or write blocks, block states, and block entities at chunk-local coordinates."
+        },
+        {
+          "name": "Biomes, height & lighting",
+          "summary": "Query or update biomes, surface height, and sky or block light levels inside a chunk."
+        },
+        {
+          "name": "Custom chunk data",
+          "summary": "Attach, read, check, or remove persistent namespaced custom data on a chunk."
+        }
+      ],
+      "calls": {
+        "get-x": {
+          "group": "Coordinates, loading & entities",
+          "rank": 1
+        },
+        "get-z": {
+          "group": "Coordinates, loading & entities",
+          "rank": 2
+        },
+        "get-world": {
+          "group": "Coordinates, loading & entities",
+          "rank": 3
+        },
+        "is-loaded": {
+          "group": "Coordinates, loading & entities",
+          "rank": 4
+        },
+        "is-force-loaded": {
+          "group": "Coordinates, loading & entities",
+          "rank": 5
+        },
+        "set-force-loaded": {
+          "group": "Coordinates, loading & entities",
+          "rank": 6
+        },
+        "get-entities": {
+          "group": "Coordinates, loading & entities",
+          "rank": 7
+        },
+        "get-inhabited-time": {
+          "group": "Coordinates, loading & entities",
+          "rank": 8
+        },
+        "set-inhabited-time": {
+          "group": "Coordinates, loading & entities",
+          "rank": 9
+        },
+        "get-block": {
+          "group": "Blocks & block entities",
+          "rank": 1
+        },
+        "set-block": {
+          "group": "Blocks & block entities",
+          "rank": 2
+        },
+        "get-block-state": {
+          "group": "Blocks & block entities",
+          "rank": 3
+        },
+        "set-block-state": {
+          "group": "Blocks & block entities",
+          "rank": 4
+        },
+        "get-block-state-id": {
+          "group": "Blocks & block entities",
+          "rank": 5
+        },
+        "set-block-by-id": {
+          "group": "Blocks & block entities",
+          "rank": 6
+        },
+        "get-block-entity": {
+          "group": "Blocks & block entities",
+          "rank": 7
+        },
+        "get-biome": {
+          "group": "Biomes, height & lighting",
+          "rank": 1
+        },
+        "set-biome": {
+          "group": "Biomes, height & lighting",
+          "rank": 2
+        },
+        "get-biome-raw-id": {
+          "group": "Biomes, height & lighting",
+          "rank": 3
+        },
+        "get-top-block-y": {
+          "group": "Biomes, height & lighting",
+          "rank": 4
+        },
+        "get-sky-light": {
+          "group": "Biomes, height & lighting",
+          "rank": 5
+        },
+        "get-block-light": {
+          "group": "Biomes, height & lighting",
+          "rank": 6
+        },
+        "get-custom-data": {
+          "group": "Custom chunk data",
+          "rank": 1
+        },
+        "set-custom-data": {
+          "group": "Custom chunk data",
+          "rank": 2
+        },
+        "has-custom-data": {
+          "group": "Custom chunk data",
+          "rank": 3
+        },
+        "remove-custom-data": {
+          "group": "Custom chunk data",
+          "rank": 4
+        }
+      }
+    },
+    "world-border": {
+      "groups": [
+        {
+          "name": "Center & size",
+          "summary": "Read or move the border center and resize or animate its diameter."
+        },
+        {
+          "name": "Warnings & damage",
+          "summary": "Configure warning distance and delay, safe damage buffer, and outside-border damage."
+        },
+        {
+          "name": "Containment & bounds",
+          "summary": "Check whether positions lie inside the border, limit its center, or reset it."
+        }
+      ],
+      "calls": {
+        "get-center": {
+          "group": "Center & size",
+          "rank": 1
+        },
+        "set-center": {
+          "group": "Center & size",
+          "rank": 2
+        },
+        "get-center-x": {
+          "group": "Center & size",
+          "rank": 3
+        },
+        "get-center-z": {
+          "group": "Center & size",
+          "rank": 4
+        },
+        "get-size": {
+          "group": "Center & size",
+          "rank": 5
+        },
+        "set-size": {
+          "group": "Center & size",
+          "rank": 6
+        },
+        "set-size-transition": {
+          "group": "Center & size",
+          "rank": 7
+        },
+        "get-diameter": {
+          "group": "Center & size",
+          "rank": 8
+        },
+        "set-diameter": {
+          "group": "Center & size",
+          "rank": 9
+        },
+        "get-target-diameter": {
+          "group": "Center & size",
+          "rank": 10
+        },
+        "get-target-speed": {
+          "group": "Center & size",
+          "rank": 11
+        },
+        "get-warning-distance": {
+          "group": "Warnings & damage",
+          "rank": 1
+        },
+        "set-warning-distance": {
+          "group": "Warnings & damage",
+          "rank": 2
+        },
+        "get-warning-time": {
+          "group": "Warnings & damage",
+          "rank": 3
+        },
+        "set-warning-time": {
+          "group": "Warnings & damage",
+          "rank": 4
+        },
+        "get-warning-delay": {
+          "group": "Warnings & damage",
+          "rank": 5
+        },
+        "set-warning-delay": {
+          "group": "Warnings & damage",
+          "rank": 6
+        },
+        "get-damage-buffer": {
+          "group": "Warnings & damage",
+          "rank": 7
+        },
+        "set-damage-buffer": {
+          "group": "Warnings & damage",
+          "rank": 8
+        },
+        "get-damage-amount": {
+          "group": "Warnings & damage",
+          "rank": 9
+        },
+        "set-damage-amount": {
+          "group": "Warnings & damage",
+          "rank": 10
+        },
+        "contains-pos": {
+          "group": "Containment & bounds",
+          "rank": 1
+        },
+        "contains": {
+          "group": "Containment & bounds",
+          "rank": 2
+        },
+        "get-max-center-coordinate": {
+          "group": "Containment & bounds",
+          "rank": 3
+        },
+        "set-max-center-coordinate": {
+          "group": "Containment & bounds",
+          "rank": 4
+        },
+        "reset": {
+          "group": "Containment & bounds",
+          "rank": 5
+        }
+      }
+    },
+    "chunk-buffer": {
+      "groups": [
+        {
+          "name": "Dimensions & coordinates",
+          "summary": "Read the chunk coordinates, minimum Y, and vertical height during world generation."
+        },
+        {
+          "name": "Blocks & biomes",
+          "summary": "Read, set, or bulk-fill block states and biomes inside a generating chunk buffer."
+        }
+      ],
+      "calls": {
+        "get-x": {
+          "group": "Dimensions & coordinates",
+          "rank": 1
+        },
+        "get-z": {
+          "group": "Dimensions & coordinates",
+          "rank": 2
+        },
+        "get-min-y": {
+          "group": "Dimensions & coordinates",
+          "rank": 3
+        },
+        "get-height": {
+          "group": "Dimensions & coordinates",
+          "rank": 4
+        },
+        "set-block-state-id": {
+          "group": "Blocks & biomes",
+          "rank": 1
+        },
+        "get-block-state-id": {
+          "group": "Blocks & biomes",
+          "rank": 2
+        },
+        "fill-layer": {
+          "group": "Blocks & biomes",
+          "rank": 3
+        },
+        "fill-range": {
+          "group": "Blocks & biomes",
+          "rank": 4
+        },
+        "fill-cuboid": {
+          "group": "Blocks & biomes",
+          "rank": 5
+        },
+        "set-biome": {
+          "group": "Blocks & biomes",
+          "rank": 6
+        },
+        "fill-biome": {
+          "group": "Blocks & biomes",
+          "rank": 7
+        }
+      }
+    }
+  },
+  "server": {
+    "server": {
+      "groups": [
+        {
+          "name": "Online players & broadcasts",
+          "summary": "Find online or offline players, check player counts, and broadcast server-wide messages."
+        },
+        {
+          "name": "Worlds & dimensions",
+          "summary": "List, look up, create, or unload worlds and inspect allowed dimensions."
+        },
+        {
+          "name": "Difficulty & gameplay rules",
+          "summary": "Read or update server difficulty, default game mode, PvP, whitelist, and server settings."
+        },
+        {
+          "name": "Commands & console",
+          "summary": "Run server or player commands programmatically from a plugin."
+        },
+        {
+          "name": "Performance & system info",
+          "summary": "Monitor TPS, MSPT, tick state, network bindings, server version, and system resources."
+        },
+        {
+          "name": "Bans, ops & managers",
+          "summary": "Access server managers for operators, bans, whitelists, recipes, enchantments, and datapacks."
+        },
+        {
+          "name": "Server lifecycle & registries",
+          "summary": "Save or shut down the server, list plugins and permissions, or inspect and register content."
+        }
+      ],
+      "calls": {
+        "get-all-players": {
+          "group": "Online players & broadcasts",
+          "rank": 1
+        },
+        "get-player-by-name": {
+          "group": "Online players & broadcasts",
+          "rank": 2
+        },
+        "get-player-by-uuid": {
+          "group": "Online players & broadcasts",
+          "rank": 3
+        },
+        "get-player-count": {
+          "group": "Online players & broadcasts",
+          "rank": 4
+        },
+        "get-players-in-world": {
+          "group": "Online players & broadcasts",
+          "rank": 5
+        },
+        "get-player-count-in-world": {
+          "group": "Online players & broadcasts",
+          "rank": 6
+        },
+        "broadcast-message": {
+          "group": "Online players & broadcasts",
+          "rank": 7
+        },
+        "broadcast-tab-list-header-footer": {
+          "group": "Online players & broadcasts",
+          "rank": 8
+        },
+        "set-server-links": {
+          "group": "Online players & broadcasts",
+          "rank": 9
+        },
+        "get-offline-player-by-name": {
+          "group": "Online players & broadcasts",
+          "rank": 10
+        },
+        "get-offline-player-by-uuid": {
+          "group": "Online players & broadcasts",
+          "rank": 11
+        },
+        "get-offline-players": {
+          "group": "Online players & broadcasts",
+          "rank": 12
+        },
+        "delete-message-by-signature": {
+          "group": "Online players & broadcasts",
+          "rank": 13
+        },
+        "delete-message-by-id": {
+          "group": "Online players & broadcasts",
+          "rank": 14
+        },
+        "get-all-worlds": {
+          "group": "Worlds & dimensions",
+          "rank": 1
+        },
+        "get-world-by-name": {
+          "group": "Worlds & dimensions",
+          "rank": 2
+        },
+        "has-world": {
+          "group": "Worlds & dimensions",
+          "rank": 3
+        },
+        "create-world": {
+          "group": "Worlds & dimensions",
+          "rank": 4
+        },
+        "create-world-with-seed": {
+          "group": "Worlds & dimensions",
+          "rank": 5
+        },
+        "create-world-with-worker": {
+          "group": "Worlds & dimensions",
+          "rank": 6
+        },
+        "unload-world": {
+          "group": "Worlds & dimensions",
+          "rank": 7
+        },
+        "get-allow-nether": {
+          "group": "Worlds & dimensions",
+          "rank": 8
+        },
+        "get-allow-end": {
+          "group": "Worlds & dimensions",
+          "rank": 9
+        },
+        "get-difficulty": {
+          "group": "Difficulty & gameplay rules",
+          "rank": 1
+        },
+        "set-difficulty": {
+          "group": "Difficulty & gameplay rules",
+          "rank": 2
+        },
+        "is-difficulty-locked": {
+          "group": "Difficulty & gameplay rules",
+          "rank": 3
+        },
+        "set-difficulty-locked": {
+          "group": "Difficulty & gameplay rules",
+          "rank": 4
+        },
+        "get-default-gamemode": {
+          "group": "Difficulty & gameplay rules",
+          "rank": 5
+        },
+        "set-default-gamemode": {
+          "group": "Difficulty & gameplay rules",
+          "rank": 6
+        },
+        "is-pvp-enabled": {
+          "group": "Difficulty & gameplay rules",
+          "rank": 7
+        },
+        "is-hardcore": {
+          "group": "Difficulty & gameplay rules",
+          "rank": 8
+        },
+        "get-max-players": {
+          "group": "Difficulty & gameplay rules",
+          "rank": 9
+        },
+        "get-motd": {
+          "group": "Difficulty & gameplay rules",
+          "rank": 10
+        },
+        "is-online-mode": {
+          "group": "Difficulty & gameplay rules",
+          "rank": 11
+        },
+        "has-whitelist": {
+          "group": "Difficulty & gameplay rules",
+          "rank": 12
+        },
+        "is-whitelist-enforced": {
+          "group": "Difficulty & gameplay rules",
+          "rank": 13
+        },
+        "get-spawn-protection-radius": {
+          "group": "Difficulty & gameplay rules",
+          "rank": 14
+        },
+        "get-idle-timeout": {
+          "group": "Difficulty & gameplay rules",
+          "rank": 15
+        },
+        "set-idle-timeout": {
+          "group": "Difficulty & gameplay rules",
+          "rank": 16
+        },
+        "get-op-permission-level": {
+          "group": "Difficulty & gameplay rules",
+          "rank": 17
+        },
+        "execute-command": {
+          "group": "Commands & console",
+          "rank": 1
+        },
+        "dispatch-command": {
+          "group": "Commands & console",
+          "rank": 2
+        },
+        "get-tps": {
+          "group": "Performance & system info",
+          "rank": 1
+        },
+        "get-mspt": {
+          "group": "Performance & system info",
+          "rank": 2
+        },
+        "get-tick-info": {
+          "group": "Performance & system info",
+          "rank": 3
+        },
+        "set-tick-rate": {
+          "group": "Performance & system info",
+          "rank": 4
+        },
+        "set-tick-frozen": {
+          "group": "Performance & system info",
+          "rank": 5
+        },
+        "get-sys-info": {
+          "group": "Performance & system info",
+          "rank": 6
+        },
+        "get-minecraft-version": {
+          "group": "Performance & system info",
+          "rank": 7
+        },
+        "get-view-distance": {
+          "group": "Performance & system info",
+          "rank": 8
+        },
+        "get-simulation-distance": {
+          "group": "Performance & system info",
+          "rank": 9
+        },
+        "get-port": {
+          "group": "Performance & system info",
+          "rank": 10
+        },
+        "get-java-ip": {
+          "group": "Performance & system info",
+          "rank": 11
+        },
+        "get-bedrock-ip": {
+          "group": "Performance & system info",
+          "rank": 12
+        },
+        "get-op-manager": {
+          "group": "Bans, ops & managers",
+          "rank": 1
+        },
+        "get-ban-manager": {
+          "group": "Bans, ops & managers",
+          "rank": 2
+        },
+        "get-whitelist-manager": {
+          "group": "Bans, ops & managers",
+          "rank": 3
+        },
+        "get-recipe-manager": {
+          "group": "Bans, ops & managers",
+          "rank": 4
+        },
+        "get-enchantment-manager": {
+          "group": "Bans, ops & managers",
+          "rank": 5
+        },
+        "get-datapack-manager": {
+          "group": "Bans, ops & managers",
+          "rank": 6
+        },
+        "save-all": {
+          "group": "Server lifecycle & registries",
+          "rank": 1
+        },
+        "shutdown": {
+          "group": "Server lifecycle & registries",
+          "rank": 2
+        },
+        "get-plugin-names": {
+          "group": "Server lifecycle & registries",
+          "rank": 3
+        },
+        "get-all-permissions": {
+          "group": "Server lifecycle & registries",
+          "rank": 4
+        },
+        "get-advancement": {
+          "group": "Server lifecycle & registries",
+          "rank": 5
+        },
+        "get-all-advancement-ids": {
+          "group": "Server lifecycle & registries",
+          "rank": 6
+        },
+        "get-enchantment": {
+          "group": "Server lifecycle & registries",
+          "rank": 7
+        },
+        "get-all-enchantment-ids": {
+          "group": "Server lifecycle & registries",
+          "rank": 8
+        },
+        "list-sounds": {
+          "group": "Server lifecycle & registries",
+          "rank": 9
+        },
+        "register-custom-biome": {
+          "group": "Server lifecycle & registries",
+          "rank": 10
+        },
+        "get-biome-raw-id": {
+          "group": "Server lifecycle & registries",
+          "rank": 11
+        }
+      }
+    },
+    "op-manager": {
+      "groups": [
+        {
+          "name": "Checking operators",
+          "summary": "Check whether a player is an operator, read their permission level, or list all operators."
+        },
+        {
+          "name": "Granting & revoking ops",
+          "summary": "Promote a player to operator status or revoke their operator privileges."
+        }
+      ],
+      "calls": {
+        "is-op": {
+          "group": "Checking operators",
+          "rank": 1
+        },
+        "get-op": {
+          "group": "Checking operators",
+          "rank": 2
+        },
+        "get-permission-level": {
+          "group": "Checking operators",
+          "rank": 3
+        },
+        "list-ops": {
+          "group": "Checking operators",
+          "rank": 4
+        },
+        "op-player": {
+          "group": "Granting & revoking ops",
+          "rank": 1
+        },
+        "deop-player": {
+          "group": "Granting & revoking ops",
+          "rank": 2
+        }
+      }
+    },
+    "ban-manager": {
+      "groups": [
+        {
+          "name": "Player bans",
+          "summary": "Ban or unban players by UUID and inspect active player ban entries."
+        },
+        {
+          "name": "IP bans",
+          "summary": "Ban or unban IP addresses and look up active IP ban entries."
+        }
+      ],
+      "calls": {
+        "is-player-banned": {
+          "group": "Player bans",
+          "rank": 1
+        },
+        "ban-player": {
+          "group": "Player bans",
+          "rank": 2
+        },
+        "unban-player": {
+          "group": "Player bans",
+          "rank": 3
+        },
+        "get-player-ban": {
+          "group": "Player bans",
+          "rank": 4
+        },
+        "list-player-bans": {
+          "group": "Player bans",
+          "rank": 5
+        },
+        "is-ip-banned": {
+          "group": "IP bans",
+          "rank": 1
+        },
+        "ban-ip": {
+          "group": "IP bans",
+          "rank": 2
+        },
+        "unban-ip": {
+          "group": "IP bans",
+          "rank": 3
+        },
+        "get-ip-ban": {
+          "group": "IP bans",
+          "rank": 4
+        },
+        "list-ip-bans": {
+          "group": "IP bans",
+          "rank": 5
+        }
+      }
+    },
+    "whitelist-manager": {
+      "groups": [
+        {
+          "name": "Whitelist settings",
+          "summary": "Check whether the server whitelist is active and enable or disable it."
+        },
+        {
+          "name": "Whitelist members",
+          "summary": "Check if a player is whitelisted, add or remove players, and list entries."
+        }
+      ],
+      "calls": {
+        "is-enabled": {
+          "group": "Whitelist settings",
+          "rank": 1
+        },
+        "set-enabled": {
+          "group": "Whitelist settings",
+          "rank": 2
+        },
+        "is-whitelisted": {
+          "group": "Whitelist members",
+          "rank": 1
+        },
+        "add-player": {
+          "group": "Whitelist members",
+          "rank": 2
+        },
+        "remove-player": {
+          "group": "Whitelist members",
+          "rank": 3
+        },
+        "list-entries": {
+          "group": "Whitelist members",
+          "rank": 4
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1836 @@
+{
+  "player": {
+    "groups": [
+      "Joining, login & leaving",
+      "Chat & commands",
+      "Movement & worlds",
+      "Combat, health & death",
+      "Interactions & items",
+      "Experience, beds & progression",
+      "Menus, crafting & dialogs",
+      "Visibility, spectating & client"
+    ],
+    "events": {
+      "player-join": {
+        "title": "Player joins the server",
+        "group": "Joining, login & leaving",
+        "rank": 1
+      },
+      "player-leave": {
+        "title": "Player leaves the server",
+        "group": "Joining, login & leaving",
+        "rank": 2
+      },
+      "player-login": {
+        "title": "Player logs in",
+        "group": "Joining, login & leaving",
+        "rank": 3
+      },
+      "async-player-pre-login": {
+        "title": "Player pre-login check (async)",
+        "group": "Joining, login & leaving",
+        "rank": 4
+      },
+      "player-pre-login": {
+        "title": "Player pre-login check",
+        "group": "Joining, login & leaving",
+        "rank": 5
+      },
+      "player-kick": {
+        "title": "Player is kicked",
+        "group": "Joining, login & leaving",
+        "rank": 6
+      },
+      "player-server-full-check": {
+        "title": "Server full check on login",
+        "group": "Joining, login & leaving",
+        "rank": 7
+      },
+      "player-connection-close": {
+        "title": "Player connection closes",
+        "group": "Joining, login & leaving",
+        "rank": 8
+      },
+      "player-transfer": {
+        "title": "Player transferred to another server",
+        "group": "Joining, login & leaving",
+        "rank": 9
+      },
+      "async-player-chat": {
+        "title": "Player sends chat message (async)",
+        "group": "Chat & commands",
+        "rank": 1
+      },
+      "player-chat": {
+        "title": "Player sends chat message",
+        "group": "Chat & commands",
+        "rank": 2
+      },
+      "player-command-preprocess": {
+        "title": "Player runs a command",
+        "group": "Chat & commands",
+        "rank": 3
+      },
+      "player-command-send": {
+        "title": "Command list sent to player",
+        "group": "Chat & commands",
+        "rank": 4
+      },
+      "player-sign-command-preprocess": {
+        "title": "Player runs command from sign",
+        "group": "Chat & commands",
+        "rank": 5
+      },
+      "player-permission-check": {
+        "title": "Player permission is checked",
+        "group": "Chat & commands",
+        "rank": 6
+      },
+      "player-move": {
+        "title": "Player moves",
+        "group": "Movement & worlds",
+        "rank": 1
+      },
+      "player-teleport": {
+        "title": "Player teleports",
+        "group": "Movement & worlds",
+        "rank": 2
+      },
+      "player-portal": {
+        "title": "Player enters a portal",
+        "group": "Movement & worlds",
+        "rank": 3
+      },
+      "player-change-world": {
+        "title": "Player moves to another world",
+        "group": "Movement & worlds",
+        "rank": 4
+      },
+      "player-changed-world": {
+        "title": "Player arrived in another world",
+        "group": "Movement & worlds",
+        "rank": 5
+      },
+      "player-jump": {
+        "title": "Player jumps",
+        "group": "Movement & worlds",
+        "rank": 6
+      },
+      "player-toggle-sneak": {
+        "title": "Player toggles sneaking",
+        "group": "Movement & worlds",
+        "rank": 7
+      },
+      "player-toggle-sprint": {
+        "title": "Player toggles sprinting",
+        "group": "Movement & worlds",
+        "rank": 8
+      },
+      "player-toggle-flight": {
+        "title": "Player toggles flying",
+        "group": "Movement & worlds",
+        "rank": 9
+      },
+      "player-elytra-boost": {
+        "title": "Player boosts elytra with firework",
+        "group": "Movement & worlds",
+        "rank": 10
+      },
+      "player-riptide": {
+        "title": "Player launches with Riptide trident",
+        "group": "Movement & worlds",
+        "rank": 11
+      },
+      "player-velocity": {
+        "title": "Player velocity changes",
+        "group": "Movement & worlds",
+        "rank": 12
+      },
+      "player-fail-move": {
+        "title": "Server rejects player movement",
+        "group": "Movement & worlds",
+        "rank": 13
+      },
+      "player-input": {
+        "title": "Client sends movement keys",
+        "group": "Movement & worlds",
+        "rank": 14
+      },
+      "player-respawn": {
+        "title": "Player respawns after death",
+        "group": "Combat, health & death",
+        "rank": 1
+      },
+      "player-post-respawn": {
+        "title": "Player finishes respawning",
+        "group": "Combat, health & death",
+        "rank": 2
+      },
+      "pre-player-attack-entity": {
+        "title": "Player about to attack entity",
+        "group": "Combat, health & death",
+        "rank": 3
+      },
+      "player-shield-disable": {
+        "title": "Player shield is disabled",
+        "group": "Combat, health & death",
+        "rank": 4
+      },
+      "player-spawn-location": {
+        "title": "Respawn position is chosen",
+        "group": "Combat, health & death",
+        "rank": 5
+      },
+      "player-spawn-change": {
+        "title": "Player respawn point changes",
+        "group": "Combat, health & death",
+        "rank": 6
+      },
+      "player-pickup-arrow": {
+        "title": "Player picks up stuck arrow",
+        "group": "Combat, health & death",
+        "rank": 7
+      },
+      "player-interact": {
+        "title": "Player clicks block or air",
+        "group": "Interactions & items",
+        "rank": 1
+      },
+      "player-interact-entity": {
+        "title": "Player interacts with an entity",
+        "group": "Interactions & items",
+        "rank": 2
+      },
+      "player-interact-at-entity": {
+        "title": "Player clicks exact spot on entity",
+        "group": "Interactions & items",
+        "rank": 3
+      },
+      "player-drop-item": {
+        "title": "Player drops held item",
+        "group": "Interactions & items",
+        "rank": 4
+      },
+      "player-attempt-pickup-item": {
+        "title": "Player touches dropped item",
+        "group": "Interactions & items",
+        "rank": 5
+      },
+      "player-item-held": {
+        "title": "Player switches hotbar slot",
+        "group": "Interactions & items",
+        "rank": 6
+      },
+      "player-swap-hands": {
+        "title": "Player swaps main and off-hand",
+        "group": "Interactions & items",
+        "rank": 7
+      },
+      "player-item-consume": {
+        "title": "Player eats or drinks item",
+        "group": "Interactions & items",
+        "rank": 8
+      },
+      "player-stop-using-item": {
+        "title": "Player stops using held item",
+        "group": "Interactions & items",
+        "rank": 9
+      },
+      "player-launch-projectile": {
+        "title": "Player throws projectile or item",
+        "group": "Interactions & items",
+        "rank": 10
+      },
+      "player-egg-throw": {
+        "title": "Thrown player egg hits target",
+        "group": "Interactions & items",
+        "rank": 11
+      },
+      "player-fish": {
+        "title": "Player fishes with rod",
+        "group": "Interactions & items",
+        "rank": 12
+      },
+      "player-item-damage": {
+        "title": "Item loses durability",
+        "group": "Interactions & items",
+        "rank": 13
+      },
+      "player-item-break": {
+        "title": "Tool or armor breaks",
+        "group": "Interactions & items",
+        "rank": 14
+      },
+      "player-item-mend": {
+        "title": "Mending repairs an item",
+        "group": "Interactions & items",
+        "rank": 15
+      },
+      "player-item-cooldown": {
+        "title": "Item cooldown starts",
+        "group": "Interactions & items",
+        "rank": 16
+      },
+      "player-armor-change": {
+        "title": "Player armor slot changes",
+        "group": "Interactions & items",
+        "rank": 17
+      },
+      "player-inventory-slot-change": {
+        "title": "Player inventory slot changes",
+        "group": "Interactions & items",
+        "rank": 18
+      },
+      "player-bucket-fill": {
+        "title": "Player fills a bucket",
+        "group": "Interactions & items",
+        "rank": 19
+      },
+      "player-bucket-empty": {
+        "title": "Player empties a bucket",
+        "group": "Interactions & items",
+        "rank": 20
+      },
+      "player-bucket-entity": {
+        "title": "Player scoops mob into bucket",
+        "group": "Interactions & items",
+        "rank": 21
+      },
+      "player-shear-block": {
+        "title": "Player carves pumpkin or shears hive",
+        "group": "Interactions & items",
+        "rank": 22
+      },
+      "player-shear-entity": {
+        "title": "Player shears a mob",
+        "group": "Interactions & items",
+        "rank": 23
+      },
+      "player-harvest-block": {
+        "title": "Player harvests berries or beehive",
+        "group": "Interactions & items",
+        "rank": 24
+      },
+      "player-name-entity": {
+        "title": "Player renames entity with tag",
+        "group": "Interactions & items",
+        "rank": 25
+      },
+      "player-leash-entity": {
+        "title": "Player attaches lead to entity",
+        "group": "Interactions & items",
+        "rank": 26
+      },
+      "player-unleash-entity": {
+        "title": "Player removes lead from entity",
+        "group": "Interactions & items",
+        "rank": 27
+      },
+      "player-edit-book": {
+        "title": "Player edits or signs book",
+        "group": "Interactions & items",
+        "rank": 28
+      },
+      "player-insert-lectern-book": {
+        "title": "Player puts book on lectern",
+        "group": "Interactions & items",
+        "rank": 29
+      },
+      "player-take-lectern-book": {
+        "title": "Player takes book from lectern",
+        "group": "Interactions & items",
+        "rank": 30
+      },
+      "player-lectern-page-change": {
+        "title": "Player turns lectern page",
+        "group": "Interactions & items",
+        "rank": 31
+      },
+      "player-open-sign": {
+        "title": "Sign editor opens for player",
+        "group": "Interactions & items",
+        "rank": 32
+      },
+      "player-item-frame-change": {
+        "title": "Player changes an item frame",
+        "group": "Interactions & items",
+        "rank": 33
+      },
+      "player-flower-pot-manipulate": {
+        "title": "Player changes a flower pot",
+        "group": "Interactions & items",
+        "rank": 34
+      },
+      "player-armor-stand-manipulate": {
+        "title": "Player changes an armor stand",
+        "group": "Interactions & items",
+        "rank": 35
+      },
+      "player-map-filled": {
+        "title": "Player fills an empty map",
+        "group": "Interactions & items",
+        "rank": 36
+      },
+      "player-pick-block": {
+        "title": "Player middle-clicks a block",
+        "group": "Interactions & items",
+        "rank": 37
+      },
+      "player-pick-entity": {
+        "title": "Player middle-clicks an entity",
+        "group": "Interactions & items",
+        "rank": 38
+      },
+      "player-interact-unknown-entity": {
+        "title": "Client clicks unknown entity ID",
+        "group": "Interactions & items",
+        "rank": 39
+      },
+      "player-animation": {
+        "title": "Player swings an arm",
+        "group": "Interactions & items",
+        "rank": 40
+      },
+      "player-exp-change": {
+        "title": "Player gains experience points",
+        "group": "Experience, beds & progression",
+        "rank": 1
+      },
+      "player-level-change": {
+        "title": "Player experience level changes",
+        "group": "Experience, beds & progression",
+        "rank": 2
+      },
+      "player-pickup-experience": {
+        "title": "Player collects experience orb",
+        "group": "Experience, beds & progression",
+        "rank": 3
+      },
+      "player-exp-cooldown-change": {
+        "title": "Experience orb pickup cooldown changes",
+        "group": "Experience, beds & progression",
+        "rank": 4
+      },
+      "player-advancement-done": {
+        "title": "Player completes an advancement",
+        "group": "Experience, beds & progression",
+        "rank": 5
+      },
+      "player-gamemode-change": {
+        "title": "Player gamemode changes",
+        "group": "Experience, beds & progression",
+        "rank": 6
+      },
+      "player-bed-enter": {
+        "title": "Player enters a bed",
+        "group": "Experience, beds & progression",
+        "rank": 7
+      },
+      "player-deep-sleep": {
+        "title": "Player enters deep sleep",
+        "group": "Experience, beds & progression",
+        "rank": 8
+      },
+      "player-bed-leave": {
+        "title": "Player leaves a bed",
+        "group": "Experience, beds & progression",
+        "rank": 9
+      },
+      "player-statistic-increment": {
+        "title": "Player statistic increases",
+        "group": "Experience, beds & progression",
+        "rank": 10
+      },
+      "inventory-click": {
+        "title": "Player clicks in an inventory",
+        "group": "Menus, crafting & dialogs",
+        "rank": 1
+      },
+      "inventory-close": {
+        "title": "Player inventory screen closes",
+        "group": "Menus, crafting & dialogs",
+        "rank": 2
+      },
+      "player-trade": {
+        "title": "Player trades with a villager",
+        "group": "Menus, crafting & dialogs",
+        "rank": 3
+      },
+      "player-stonecutter-recipe-select": {
+        "title": "Player selects stonecutter recipe",
+        "group": "Menus, crafting & dialogs",
+        "rank": 4
+      },
+      "player-loom-pattern-select": {
+        "title": "Player selects loom banner pattern",
+        "group": "Menus, crafting & dialogs",
+        "rank": 5
+      },
+      "player-recipe-book-click": {
+        "title": "Player clicks recipe book entry",
+        "group": "Menus, crafting & dialogs",
+        "rank": 6
+      },
+      "player-recipe-book-settings-change": {
+        "title": "Player toggles recipe book settings",
+        "group": "Menus, crafting & dialogs",
+        "rank": 7
+      },
+      "player-recipe-discover": {
+        "title": "Client sees new recipe",
+        "group": "Menus, crafting & dialogs",
+        "rank": 8
+      },
+      "dialog-click-action": {
+        "title": "Player clicks custom dialog action",
+        "group": "Menus, crafting & dialogs",
+        "rank": 9
+      },
+      "dialog-show": {
+        "title": "Plugin shows dialog to player",
+        "group": "Menus, crafting & dialogs",
+        "rank": 10
+      },
+      "dialog-clear": {
+        "title": "Player dialog is cleared",
+        "group": "Menus, crafting & dialogs",
+        "rank": 11
+      },
+      "bedrock-form-response": {
+        "title": "Bedrock player submits custom form",
+        "group": "Menus, crafting & dialogs",
+        "rank": 12
+      },
+      "player-hide-entity": {
+        "title": "Player hidden from another player",
+        "group": "Visibility, spectating & client",
+        "rank": 1
+      },
+      "player-show-entity": {
+        "title": "Hidden player shown again",
+        "group": "Visibility, spectating & client",
+        "rank": 2
+      },
+      "player-track-entity": {
+        "title": "Entity shown to player",
+        "group": "Visibility, spectating & client",
+        "rank": 3
+      },
+      "player-untrack-entity": {
+        "title": "Entity hidden from player",
+        "group": "Visibility, spectating & client",
+        "rank": 4
+      },
+      "player-start-spectating-entity": {
+        "title": "Spectator views through entity",
+        "group": "Visibility, spectating & client",
+        "rank": 5
+      },
+      "player-stop-spectating-entity": {
+        "title": "Spectator stops viewing entity",
+        "group": "Visibility, spectating & client",
+        "rank": 6
+      },
+      "player-chunk-load": {
+        "title": "Chunk sent to player",
+        "group": "Visibility, spectating & client",
+        "rank": 7
+      },
+      "player-chunk-unload": {
+        "title": "Chunk unloaded for player",
+        "group": "Visibility, spectating & client",
+        "rank": 8
+      },
+      "player-client-loaded-world": {
+        "title": "Client finishes loading world",
+        "group": "Visibility, spectating & client",
+        "rank": 9
+      },
+      "player-locale-change": {
+        "title": "Client changes language setting",
+        "group": "Visibility, spectating & client",
+        "rank": 10
+      },
+      "player-changed-main-hand": {
+        "title": "Client changes main hand setting",
+        "group": "Visibility, spectating & client",
+        "rank": 11
+      },
+      "player-resource-pack-status": {
+        "title": "Client reports resource pack status",
+        "group": "Visibility, spectating & client",
+        "rank": 12
+      },
+      "player-links-send": {
+        "title": "Server links sent to player",
+        "group": "Visibility, spectating & client",
+        "rank": 13
+      },
+      "player-register-channel": {
+        "title": "Client registers plugin channel",
+        "group": "Visibility, spectating & client",
+        "rank": 14
+      },
+      "player-unregister-channel": {
+        "title": "Client unregisters plugin channel",
+        "group": "Visibility, spectating & client",
+        "rank": 15
+      },
+      "player-channel": {
+        "title": "Plugin messaging channel active",
+        "group": "Visibility, spectating & client",
+        "rank": 16
+      },
+      "player-custom-payload": {
+        "title": "Client sends custom payload packet",
+        "group": "Visibility, spectating & client",
+        "rank": 17
+      }
+    }
+  },
+  "entity": {
+    "groups": [
+      "Spawning & removal",
+      "Combat, damage & death",
+      "Health, food & effects",
+      "Movement, portals & teleporting",
+      "Projectiles & shooting",
+      "Mob AI & targeting",
+      "Animals, breeding & taming",
+      "Villagers, items & hanging"
+    ],
+    "events": {
+      "entity-spawn": {
+        "title": "Entity spawns in the world",
+        "group": "Spawning & removal",
+        "rank": 1
+      },
+      "creature-spawn": {
+        "title": "Creature spawns from egg or bucket",
+        "group": "Spawning & removal",
+        "rank": 2
+      },
+      "pre-creature-spawn": {
+        "title": "Natural mob spawn check",
+        "group": "Spawning & removal",
+        "rank": 3
+      },
+      "spawner-spawn": {
+        "title": "Monster spawner spawns a mob",
+        "group": "Spawning & removal",
+        "rank": 4
+      },
+      "trial-spawner-spawn": {
+        "title": "Trial spawner spawns a mob",
+        "group": "Spawning & removal",
+        "rank": 5
+      },
+      "entity-add-to-world": {
+        "title": "Entity added to world",
+        "group": "Spawning & removal",
+        "rank": 6
+      },
+      "entity-remove": {
+        "title": "Non-player entity is removed",
+        "group": "Spawning & removal",
+        "rank": 7
+      },
+      "entity-remove-from-world": {
+        "title": "Entity leaves a world",
+        "group": "Spawning & removal",
+        "rank": 8
+      },
+      "slime-split": {
+        "title": "Slime or magma cube splits",
+        "group": "Spawning & removal",
+        "rank": 9
+      },
+      "entity-transform": {
+        "title": "Entity transforms into another",
+        "group": "Spawning & removal",
+        "rank": 10
+      },
+      "entity-zap": {
+        "title": "Lightning converts a mob",
+        "group": "Spawning & removal",
+        "rank": 11
+      },
+      "pig-zap": {
+        "title": "Lightning turns pig into piglin",
+        "group": "Spawning & removal",
+        "rank": 12
+      },
+      "creeper-power": {
+        "title": "Lightning charges a creeper",
+        "group": "Spawning & removal",
+        "rank": 13
+      },
+      "entity-damage": {
+        "title": "Entity takes damage",
+        "group": "Combat, damage & death",
+        "rank": 1
+      },
+      "entity-damage-by-entity": {
+        "title": "Entity hit by another entity",
+        "group": "Combat, damage & death",
+        "rank": 2
+      },
+      "entity-damage-by-block": {
+        "title": "Entity damaged by a block",
+        "group": "Combat, damage & death",
+        "rank": 3
+      },
+      "entity-death": {
+        "title": "Living entity dies",
+        "group": "Combat, damage & death",
+        "rank": 4
+      },
+      "player-death": {
+        "title": "Player dies",
+        "group": "Combat, damage & death",
+        "rank": 5
+      },
+      "entity-resurrect": {
+        "title": "Totem saves entity from death",
+        "group": "Combat, damage & death",
+        "rank": 6
+      },
+      "entity-knockback": {
+        "title": "Entity is knocked back",
+        "group": "Combat, damage & death",
+        "rank": 7
+      },
+      "entity-knockback-by-entity": {
+        "title": "Attacker knocks back entity",
+        "group": "Combat, damage & death",
+        "rank": 8
+      },
+      "entity-combust": {
+        "title": "Entity catches fire",
+        "group": "Combat, damage & death",
+        "rank": 9
+      },
+      "entity-combust-by-block": {
+        "title": "Block sets entity on fire",
+        "group": "Combat, damage & death",
+        "rank": 10
+      },
+      "entity-combust-by-entity": {
+        "title": "Entity sets another on fire",
+        "group": "Combat, damage & death",
+        "rank": 11
+      },
+      "entity-explode": {
+        "title": "Entity explodes",
+        "group": "Combat, damage & death",
+        "rank": 12
+      },
+      "explosion-prime": {
+        "title": "TNT entity is primed",
+        "group": "Combat, damage & death",
+        "rank": 13
+      },
+      "creeper-ignite": {
+        "title": "Creeper ignited or calmed",
+        "group": "Combat, damage & death",
+        "rank": 14
+      },
+      "entity-regain-health": {
+        "title": "Living entity heals",
+        "group": "Health, food & effects",
+        "rank": 1
+      },
+      "food-level-change": {
+        "title": "Player hunger level changes",
+        "group": "Health, food & effects",
+        "rank": 2
+      },
+      "entity-exhaustion": {
+        "title": "Player gains hunger exhaustion",
+        "group": "Health, food & effects",
+        "rank": 3
+      },
+      "entity-potion-effect": {
+        "title": "Entity receives status effect",
+        "group": "Health, food & effects",
+        "rank": 4
+      },
+      "entity-air-change": {
+        "title": "Entity air supply changes",
+        "group": "Health, food & effects",
+        "rank": 5
+      },
+      "area-effect-cloud-apply": {
+        "title": "Lingering cloud applies effects",
+        "group": "Health, food & effects",
+        "rank": 6
+      },
+      "entity-equipment-changed": {
+        "title": "Entity equipment slot changes",
+        "group": "Health, food & effects",
+        "rank": 7
+      },
+      "arrow-body-count-change": {
+        "title": "Stuck arrow count changes",
+        "group": "Health, food & effects",
+        "rank": 8
+      },
+      "entity-move": {
+        "title": "Living mob moves",
+        "group": "Movement, portals & teleporting",
+        "rank": 1
+      },
+      "entity-teleport": {
+        "title": "Entity teleports",
+        "group": "Movement, portals & teleporting",
+        "rank": 2
+      },
+      "entity-portal": {
+        "title": "Entity touches a portal",
+        "group": "Movement, portals & teleporting",
+        "rank": 3
+      },
+      "entity-portal-enter": {
+        "title": "Entity enters a portal",
+        "group": "Movement, portals & teleporting",
+        "rank": 4
+      },
+      "entity-portal-exit": {
+        "title": "Entity exits a portal",
+        "group": "Movement, portals & teleporting",
+        "rank": 5
+      },
+      "entity-mount": {
+        "title": "Entity rides another entity",
+        "group": "Movement, portals & teleporting",
+        "rank": 6
+      },
+      "entity-dismount": {
+        "title": "Rider dismounts an entity",
+        "group": "Movement, portals & teleporting",
+        "rank": 7
+      },
+      "entity-jump": {
+        "title": "Mob jumps",
+        "group": "Movement, portals & teleporting",
+        "rank": 8
+      },
+      "entity-toggle-glide": {
+        "title": "Player toggles elytra gliding",
+        "group": "Movement, portals & teleporting",
+        "rank": 9
+      },
+      "entity-toggle-swim": {
+        "title": "Entity toggles swimming",
+        "group": "Movement, portals & teleporting",
+        "rank": 10
+      },
+      "entity-pose-change": {
+        "title": "Entity changes pose",
+        "group": "Movement, portals & teleporting",
+        "rank": 11
+      },
+      "enderman-escape": {
+        "title": "Enderman teleports away",
+        "group": "Movement, portals & teleporting",
+        "rank": 12
+      },
+      "projectile-launch": {
+        "title": "Projectile is launched",
+        "group": "Projectiles & shooting",
+        "rank": 1
+      },
+      "projectile-hit": {
+        "title": "Arrow or trident hits target",
+        "group": "Projectiles & shooting",
+        "rank": 2
+      },
+      "entity-shoot-bow": {
+        "title": "Mob shoots bow or crossbow",
+        "group": "Projectiles & shooting",
+        "rank": 3
+      },
+      "entity-load-crossbow": {
+        "title": "Entity loads a crossbow",
+        "group": "Projectiles & shooting",
+        "rank": 4
+      },
+      "potion-splash": {
+        "title": "Splash potion hits",
+        "group": "Projectiles & shooting",
+        "rank": 5
+      },
+      "lingering-potion-splash": {
+        "title": "Lingering potion leaves cloud",
+        "group": "Projectiles & shooting",
+        "rank": 6
+      },
+      "exp-bottle": {
+        "title": "Bottle o' enchanting breaks",
+        "group": "Projectiles & shooting",
+        "rank": 7
+      },
+      "thrown-egg-hatch": {
+        "title": "Thrown egg hatches",
+        "group": "Projectiles & shooting",
+        "rank": 8
+      },
+      "firework-explode": {
+        "title": "Firework rocket bursts",
+        "group": "Projectiles & shooting",
+        "rank": 9
+      },
+      "entity-target": {
+        "title": "Mob changes target",
+        "group": "Mob AI & targeting",
+        "rank": 1
+      },
+      "entity-target-living-entity": {
+        "title": "Mob targets living entity",
+        "group": "Mob AI & targeting",
+        "rank": 2
+      },
+      "entity-target-block": {
+        "title": "Mob heads toward block",
+        "group": "Mob AI & targeting",
+        "rank": 3
+      },
+      "entity-change-block": {
+        "title": "Mob or falling block alters world",
+        "group": "Mob AI & targeting",
+        "rank": 4
+      },
+      "entity-break-door": {
+        "title": "Mob breaks down a door",
+        "group": "Mob AI & targeting",
+        "rank": 5
+      },
+      "entity-interact": {
+        "title": "Mob interacts with a block",
+        "group": "Mob AI & targeting",
+        "rank": 6
+      },
+      "entity-enter-block": {
+        "title": "Entity enters a block",
+        "group": "Mob AI & targeting",
+        "rank": 7
+      },
+      "enderman-attack-player": {
+        "title": "Enderman angered by player gaze",
+        "group": "Mob AI & targeting",
+        "rank": 8
+      },
+      "pig-zombie-anger": {
+        "title": "Zombified piglin becomes angry",
+        "group": "Mob AI & targeting",
+        "rank": 9
+      },
+      "warden-anger-change": {
+        "title": "Warden anger level changes",
+        "group": "Mob AI & targeting",
+        "rank": 10
+      },
+      "entity-spell-cast": {
+        "title": "Illager casts a spell",
+        "group": "Mob AI & targeting",
+        "rank": 11
+      },
+      "ender-dragon-change-phase": {
+        "title": "Ender Dragon changes phase",
+        "group": "Mob AI & targeting",
+        "rank": 12
+      },
+      "entity-tame": {
+        "title": "Player tames an animal",
+        "group": "Animals, breeding & taming",
+        "rank": 1
+      },
+      "entity-breed": {
+        "title": "Two animals breed",
+        "group": "Animals, breeding & taming",
+        "rank": 2
+      },
+      "entity-enter-love-mode": {
+        "title": "Animal enters love mode",
+        "group": "Animals, breeding & taming",
+        "rank": 3
+      },
+      "entity-toggle-sit": {
+        "title": "Pet sits or stands",
+        "group": "Animals, breeding & taming",
+        "rank": 4
+      },
+      "tameable-death-message": {
+        "title": "Owner notified of pet death",
+        "group": "Animals, breeding & taming",
+        "rank": 5
+      },
+      "horse-jump": {
+        "title": "Ridden horse jumps",
+        "group": "Animals, breeding & taming",
+        "rank": 6
+      },
+      "sheep-dye-wool": {
+        "title": "Sheep wool is dyed",
+        "group": "Animals, breeding & taming",
+        "rank": 7
+      },
+      "sheep-regrow-wool": {
+        "title": "Sheep regrows its wool",
+        "group": "Animals, breeding & taming",
+        "rank": 8
+      },
+      "turtle-lay-egg": {
+        "title": "Turtle lays eggs",
+        "group": "Animals, breeding & taming",
+        "rank": 9
+      },
+      "bat-toggle-sleep": {
+        "title": "Bat hangs or wakes",
+        "group": "Animals, breeding & taming",
+        "rank": 10
+      },
+      "strider-temperature-change": {
+        "title": "Strider shivers or warms up",
+        "group": "Animals, breeding & taming",
+        "rank": 11
+      },
+      "entity-dye": {
+        "title": "Entity is dyed",
+        "group": "Animals, breeding & taming",
+        "rank": 12
+      },
+      "entity-pickup-item": {
+        "title": "Entity picks up an item",
+        "group": "Villagers, items & hanging",
+        "rank": 1
+      },
+      "entity-drop-item": {
+        "title": "Mob drops an item",
+        "group": "Villagers, items & hanging",
+        "rank": 2
+      },
+      "item-spawn": {
+        "title": "Dropped item appears",
+        "group": "Villagers, items & hanging",
+        "rank": 3
+      },
+      "item-merge": {
+        "title": "Dropped item stacks merge",
+        "group": "Villagers, items & hanging",
+        "rank": 4
+      },
+      "item-despawn": {
+        "title": "Dropped item despawns",
+        "group": "Villagers, items & hanging",
+        "rank": 5
+      },
+      "experience-orb-merge": {
+        "title": "Experience orbs merge",
+        "group": "Villagers, items & hanging",
+        "rank": 6
+      },
+      "villager-career-change": {
+        "title": "Villager changes profession",
+        "group": "Villagers, items & hanging",
+        "rank": 7
+      },
+      "villager-acquire-trade": {
+        "title": "Villager unlocks a new trade",
+        "group": "Villagers, items & hanging",
+        "rank": 8
+      },
+      "villager-replenish-trade": {
+        "title": "Villager restocks trades",
+        "group": "Villagers, items & hanging",
+        "rank": 9
+      },
+      "villager-reputation-change": {
+        "title": "Villager reputation changes",
+        "group": "Villagers, items & hanging",
+        "rank": 10
+      },
+      "piglin-barter": {
+        "title": "Piglin barters with player",
+        "group": "Villagers, items & hanging",
+        "rank": 11
+      },
+      "entity-unleash": {
+        "title": "Lead comes off an entity",
+        "group": "Villagers, items & hanging",
+        "rank": 12
+      },
+      "hanging-place": {
+        "title": "Player hangs frame or painting",
+        "group": "Villagers, items & hanging",
+        "rank": 13
+      },
+      "hanging-break": {
+        "title": "Item frame or painting breaks",
+        "group": "Villagers, items & hanging",
+        "rank": 14
+      },
+      "hanging-break-by-entity": {
+        "title": "Entity breaks hanging item",
+        "group": "Villagers, items & hanging",
+        "rank": 15
+      },
+      "entity-place": {
+        "title": "Player places boat or armor stand",
+        "group": "Villagers, items & hanging",
+        "rank": 16
+      }
+    }
+  },
+  "block": {
+    "groups": [
+      "Breaking & placing",
+      "Redstone, pistons & mechanisms",
+      "Fire, explosions & fading",
+      "Fluids, growth & physics",
+      "Furnaces, brewing & campfires",
+      "Signs, bells & interactive blocks",
+      "Dispensers, vaults & drops"
+    ],
+    "events": {
+      "block-break": {
+        "title": "Player breaks a block",
+        "group": "Breaking & placing",
+        "rank": 1
+      },
+      "block-place": {
+        "title": "Player places a block",
+        "group": "Breaking & placing",
+        "rank": 2
+      },
+      "block-can-build": {
+        "title": "Check if block can be placed",
+        "group": "Breaking & placing",
+        "rank": 3
+      },
+      "block-multi-place": {
+        "title": "Player places multi-block item",
+        "group": "Breaking & placing",
+        "rank": 4
+      },
+      "block-damage": {
+        "title": "Player starts digging a block",
+        "group": "Breaking & placing",
+        "rank": 5
+      },
+      "block-damage-abort": {
+        "title": "Player stops digging a block",
+        "group": "Breaking & placing",
+        "rank": 6
+      },
+      "block-destroy": {
+        "title": "Block breaks from losing support",
+        "group": "Breaking & placing",
+        "rank": 7
+      },
+      "block-exp": {
+        "title": "Broken block drops experience",
+        "group": "Breaking & placing",
+        "rank": 8
+      },
+      "block-brush": {
+        "title": "Player brushes a block",
+        "group": "Breaking & placing",
+        "rank": 9
+      },
+      "block-redstone": {
+        "title": "Block redstone power changes",
+        "group": "Redstone, pistons & mechanisms",
+        "rank": 1
+      },
+      "block-piston-extend": {
+        "title": "Piston extends",
+        "group": "Redstone, pistons & mechanisms",
+        "rank": 2
+      },
+      "block-piston-retract": {
+        "title": "Piston retracts",
+        "group": "Redstone, pistons & mechanisms",
+        "rank": 3
+      },
+      "target-hit": {
+        "title": "Projectile hits target block",
+        "group": "Redstone, pistons & mechanisms",
+        "rank": 4
+      },
+      "block-receive-game": {
+        "title": "Sculk sensor receives vibration",
+        "group": "Redstone, pistons & mechanisms",
+        "rank": 5
+      },
+      "sculk-bloom": {
+        "title": "Sculk catalyst blooms",
+        "group": "Redstone, pistons & mechanisms",
+        "rank": 6
+      },
+      "note-play": {
+        "title": "Note block plays",
+        "group": "Redstone, pistons & mechanisms",
+        "rank": 7
+      },
+      "block-ignite": {
+        "title": "Player ignites a block",
+        "group": "Fire, explosions & fading",
+        "rank": 1
+      },
+      "block-burn": {
+        "title": "Fire burns away a block",
+        "group": "Fire, explosions & fading",
+        "rank": 2
+      },
+      "block-spread": {
+        "title": "Fire spreads to a block",
+        "group": "Fire, explosions & fading",
+        "rank": 3
+      },
+      "block-explode": {
+        "title": "Block explosion happens",
+        "group": "Fire, explosions & fading",
+        "rank": 4
+      },
+      "tnt-prime": {
+        "title": "TNT block is primed",
+        "group": "Fire, explosions & fading",
+        "rank": 5
+      },
+      "block-fade": {
+        "title": "Block melts, dries or fades",
+        "group": "Fire, explosions & fading",
+        "rank": 6
+      },
+      "block-from-to": {
+        "title": "Liquid flows or egg teleports",
+        "group": "Fluids, growth & physics",
+        "rank": 1
+      },
+      "fluid-level-change": {
+        "title": "Fluid block changes level",
+        "group": "Fluids, growth & physics",
+        "rank": 2
+      },
+      "block-form": {
+        "title": "Snow settles or lava cools",
+        "group": "Fluids, growth & physics",
+        "rank": 3
+      },
+      "entity-block-form": {
+        "title": "Snow golem leaves snow trail",
+        "group": "Fluids, growth & physics",
+        "rank": 4
+      },
+      "block-grow": {
+        "title": "Crop grows naturally",
+        "group": "Fluids, growth & physics",
+        "rank": 5
+      },
+      "block-fertilize": {
+        "title": "Bone meal grows a block",
+        "group": "Fluids, growth & physics",
+        "rank": 6
+      },
+      "leaves-decay": {
+        "title": "Tree leaves decay",
+        "group": "Fluids, growth & physics",
+        "rank": 7
+      },
+      "moisture-change": {
+        "title": "Farmland moisture changes",
+        "group": "Fluids, growth & physics",
+        "rank": 8
+      },
+      "sponge-absorb": {
+        "title": "Sponge absorbs nearby water",
+        "group": "Fluids, growth & physics",
+        "rank": 9
+      },
+      "cauldron-level-change": {
+        "title": "Cauldron fill level changes",
+        "group": "Fluids, growth & physics",
+        "rank": 10
+      },
+      "block-physics": {
+        "title": "Block reacts to neighbor update",
+        "group": "Fluids, growth & physics",
+        "rank": 11
+      },
+      "dragon-egg-form": {
+        "title": "Dragon egg forms on exit portal",
+        "group": "Fluids, growth & physics",
+        "rank": 12
+      },
+      "inventory-block-start": {
+        "title": "Workstation starts processing item",
+        "group": "Furnaces, brewing & campfires",
+        "rank": 1
+      },
+      "campfire-start": {
+        "title": "Campfire starts cooking an item",
+        "group": "Furnaces, brewing & campfires",
+        "rank": 2
+      },
+      "block-cook": {
+        "title": "Campfire finishes cooking item",
+        "group": "Furnaces, brewing & campfires",
+        "rank": 3
+      },
+      "brewing-start": {
+        "title": "Brewing stand starts brewing",
+        "group": "Furnaces, brewing & campfires",
+        "rank": 4
+      },
+      "crafter-craft": {
+        "title": "Crafter outputs crafted item",
+        "group": "Furnaces, brewing & campfires",
+        "rank": 5
+      },
+      "entity-compost-item": {
+        "title": "Entity puts item in composter",
+        "group": "Furnaces, brewing & campfires",
+        "rank": 6
+      },
+      "compost-item": {
+        "title": "Hopper puts item in composter",
+        "group": "Furnaces, brewing & campfires",
+        "rank": 7
+      },
+      "sign-change": {
+        "title": "Player saves text on sign",
+        "group": "Signs, bells & interactive blocks",
+        "rank": 1
+      },
+      "anvil-damaged": {
+        "title": "Anvil takes use damage",
+        "group": "Signs, bells & interactive blocks",
+        "rank": 2
+      },
+      "bell-ring": {
+        "title": "Bell rings",
+        "group": "Signs, bells & interactive blocks",
+        "rank": 3
+      },
+      "bell-resonate": {
+        "title": "Bell highlights nearby raiders",
+        "group": "Signs, bells & interactive blocks",
+        "rank": 4
+      },
+      "beacon-activated": {
+        "title": "Beacon activates",
+        "group": "Signs, bells & interactive blocks",
+        "rank": 5
+      },
+      "beacon-deactivated": {
+        "title": "Beacon deactivates or breaks",
+        "group": "Signs, bells & interactive blocks",
+        "rank": 6
+      },
+      "block-drop-item": {
+        "title": "Broken block drops items",
+        "group": "Dispensers, vaults & drops",
+        "rank": 1
+      },
+      "block-dispense": {
+        "title": "Dispenser ejects an item",
+        "group": "Dispensers, vaults & drops",
+        "rank": 2
+      },
+      "block-dispense-armor": {
+        "title": "Dispenser equips armor on entity",
+        "group": "Dispensers, vaults & drops",
+        "rank": 3
+      },
+      "block-shear-entity": {
+        "title": "Dispenser shears an entity",
+        "group": "Dispensers, vaults & drops",
+        "rank": 4
+      },
+      "block-dispense-loot": {
+        "title": "Vault or spawner ejects loot",
+        "group": "Dispensers, vaults & drops",
+        "rank": 5
+      },
+      "vault-change-state": {
+        "title": "Player unlocks a vault",
+        "group": "Dispensers, vaults & drops",
+        "rank": 6
+      },
+      "vault-display-item": {
+        "title": "Vault changes displayed item",
+        "group": "Dispensers, vaults & drops",
+        "rank": 7
+      }
+    }
+  },
+  "world": {
+    "groups": [
+      "Worlds",
+      "Time & weather",
+      "Chunks & entities",
+      "Rules, difficulty & border",
+      "Structures & portals"
+    ],
+    "events": {
+      "world-load": {
+        "title": "World loads at startup",
+        "group": "Worlds",
+        "rank": 1
+      },
+      "world-init": {
+        "title": "World is created",
+        "group": "Worlds",
+        "rank": 2
+      },
+      "world-save": {
+        "title": "World finishes saving",
+        "group": "Worlds",
+        "rank": 3
+      },
+      "world-unload": {
+        "title": "World is unloaded",
+        "group": "Worlds",
+        "rank": 4
+      },
+      "spawn-change": {
+        "title": "World spawn point moves",
+        "group": "Worlds",
+        "rank": 5
+      },
+      "weather-change": {
+        "title": "Plugin changes rain state",
+        "group": "Time & weather",
+        "rank": 1
+      },
+      "thunder-change": {
+        "title": "Plugin changes thunder state",
+        "group": "Time & weather",
+        "rank": 2
+      },
+      "lightning-strike": {
+        "title": "Lightning strikes",
+        "group": "Time & weather",
+        "rank": 3
+      },
+      "time-skip": {
+        "title": "World time skips ahead",
+        "group": "Time & weather",
+        "rank": 4
+      },
+      "chunk-send": {
+        "title": "Chunk sent to client",
+        "group": "Chunks & entities",
+        "rank": 1
+      },
+      "chunk-load": {
+        "title": "Chunk is loaded",
+        "group": "Chunks & entities",
+        "rank": 2
+      },
+      "chunk-unload": {
+        "title": "Chunk is unloaded",
+        "group": "Chunks & entities",
+        "rank": 3
+      },
+      "chunk-populate": {
+        "title": "New chunk is decorated",
+        "group": "Chunks & entities",
+        "rank": 4
+      },
+      "chunk-save": {
+        "title": "Chunk is saved to disk",
+        "group": "Chunks & entities",
+        "rank": 5
+      },
+      "entities-load": {
+        "title": "Chunk entities are loaded",
+        "group": "Chunks & entities",
+        "rank": 6
+      },
+      "entities-unload": {
+        "title": "Chunk entities are unloaded",
+        "group": "Chunks & entities",
+        "rank": 7
+      },
+      "generic-game": {
+        "title": "Sculk game signal dispatched",
+        "group": "Chunks & entities",
+        "rank": 8
+      },
+      "world-game-rule-change": {
+        "title": "Game rule changes",
+        "group": "Rules, difficulty & border",
+        "rank": 1
+      },
+      "world-difficulty-change": {
+        "title": "World difficulty changes",
+        "group": "Rules, difficulty & border",
+        "rank": 2
+      },
+      "world-border-bounds-change": {
+        "title": "World border size changes",
+        "group": "Rules, difficulty & border",
+        "rank": 3
+      },
+      "world-border-center-change": {
+        "title": "World border center moves",
+        "group": "Rules, difficulty & border",
+        "rank": 4
+      },
+      "structure-grow": {
+        "title": "Sapling or mushroom grows",
+        "group": "Structures & portals",
+        "rank": 1
+      },
+      "portal-create": {
+        "title": "Player tries lighting a portal",
+        "group": "Structures & portals",
+        "rank": 2
+      },
+      "loot-generate": {
+        "title": "Chest loot table is filled",
+        "group": "Structures & portals",
+        "rank": 3
+      },
+      "async-structure-generate": {
+        "title": "Structure generates off main tick",
+        "group": "Structures & portals",
+        "rank": 4
+      },
+      "async-structure-spawn": {
+        "title": "Generated structure placed in world",
+        "group": "Structures & portals",
+        "rank": 5
+      }
+    }
+  },
+  "inventory": {
+    "groups": [
+      "Opening, clicking & dragging",
+      "Crafting, trading & smithing",
+      "Enchanting, brewing & furnaces",
+      "Hoppers & item transfer"
+    ],
+    "events": {
+      "inventory-open": {
+        "title": "Container or mount screen opens",
+        "group": "Opening, clicking & dragging",
+        "rank": 1
+      },
+      "inventory-interact": {
+        "title": "Player clicks in inventory",
+        "group": "Opening, clicking & dragging",
+        "rank": 2
+      },
+      "inventory-drag": {
+        "title": "Player drags items across slots",
+        "group": "Opening, clicking & dragging",
+        "rank": 3
+      },
+      "inventory-creative": {
+        "title": "Creative player sets or drops item",
+        "group": "Opening, clicking & dragging",
+        "rank": 4
+      },
+      "prepare-inventory-result": {
+        "title": "Player clicks slot in window",
+        "group": "Opening, clicking & dragging",
+        "rank": 5
+      },
+      "craft-item": {
+        "title": "Player crafts item in slot 0",
+        "group": "Crafting, trading & smithing",
+        "rank": 1
+      },
+      "prepare-item-craft": {
+        "title": "Player prepares crafted item",
+        "group": "Crafting, trading & smithing",
+        "rank": 2
+      },
+      "prepare-anvil": {
+        "title": "Player renames item in anvil",
+        "group": "Crafting, trading & smithing",
+        "rank": 3
+      },
+      "prepare-grindstone": {
+        "title": "Player clicks slot in grindstone",
+        "group": "Crafting, trading & smithing",
+        "rank": 4
+      },
+      "smith-item": {
+        "title": "Player takes smithed item",
+        "group": "Crafting, trading & smithing",
+        "rank": 5
+      },
+      "prepare-smithing": {
+        "title": "Player clicks smithing result",
+        "group": "Crafting, trading & smithing",
+        "rank": 6
+      },
+      "trade-select": {
+        "title": "Player selects merchant trade",
+        "group": "Crafting, trading & smithing",
+        "rank": 7
+      },
+      "enchant-item": {
+        "title": "Player enchants an item",
+        "group": "Enchanting, brewing & furnaces",
+        "rank": 1
+      },
+      "prepare-item-enchant": {
+        "title": "Enchanting table computes offers",
+        "group": "Enchanting, brewing & furnaces",
+        "rank": 2
+      },
+      "brew": {
+        "title": "Brewing stand brews potions",
+        "group": "Enchanting, brewing & furnaces",
+        "rank": 3
+      },
+      "brewing-stand-fuel": {
+        "title": "Brewing stand takes fuel",
+        "group": "Enchanting, brewing & furnaces",
+        "rank": 4
+      },
+      "furnace-start-smelt": {
+        "title": "Furnace starts smelting item",
+        "group": "Enchanting, brewing & furnaces",
+        "rank": 5
+      },
+      "furnace-smelt": {
+        "title": "Furnace finishes smelting item",
+        "group": "Enchanting, brewing & furnaces",
+        "rank": 6
+      },
+      "furnace-burn": {
+        "title": "Furnace consumes fuel item",
+        "group": "Enchanting, brewing & furnaces",
+        "rank": 7
+      },
+      "furnace-extract": {
+        "title": "Player takes smelted items",
+        "group": "Enchanting, brewing & furnaces",
+        "rank": 8
+      },
+      "inventory-move-item": {
+        "title": "Hopper moves item between containers",
+        "group": "Hoppers & item transfer",
+        "rank": 1
+      },
+      "inventory-pickup-item": {
+        "title": "Hopper picks up dropped item",
+        "group": "Hoppers & item transfer",
+        "rank": 2
+      },
+      "hopper-inventory-search": {
+        "title": "Hopper searches above for items",
+        "group": "Hoppers & item transfer",
+        "rank": 3
+      }
+    }
+  },
+  "vehicle": {
+    "groups": [
+      "Entering & exiting",
+      "Creation & destruction",
+      "Movement & collisions"
+    ],
+    "events": {
+      "vehicle-enter": {
+        "title": "Entity mounts vehicle or mob",
+        "group": "Entering & exiting",
+        "rank": 1
+      },
+      "vehicle-exit": {
+        "title": "Rider dismounts vehicle or mob",
+        "group": "Entering & exiting",
+        "rank": 2
+      },
+      "vehicle-damage": {
+        "title": "Boat or minecart takes damage",
+        "group": "Creation & destruction",
+        "rank": 1
+      },
+      "vehicle-destroy": {
+        "title": "Boat or minecart is destroyed",
+        "group": "Creation & destruction",
+        "rank": 2
+      },
+      "vehicle-create": {
+        "title": "Boat or minecart is created",
+        "group": "Creation & destruction",
+        "rank": 3
+      },
+      "vehicle-update": {
+        "title": "Vehicle updates every tick",
+        "group": "Movement & collisions",
+        "rank": 1
+      },
+      "vehicle-move": {
+        "title": "Boat or minecart moves",
+        "group": "Movement & collisions",
+        "rank": 2
+      },
+      "vehicle-collision": {
+        "title": "Vehicle collides with anything",
+        "group": "Movement & collisions",
+        "rank": 3
+      },
+      "vehicle-block-collision": {
+        "title": "Vehicle hits a block",
+        "group": "Movement & collisions",
+        "rank": 4
+      },
+      "vehicle-entity-collision": {
+        "title": "Vehicle bumps into an entity",
+        "group": "Movement & collisions",
+        "rank": 5
+      }
+    }
+  },
+  "raid": {
+    "groups": [
+      "Raid lifecycle"
+    ],
+    "events": {
+      "raid-trigger": {
+        "title": "Player starts a raid",
+        "group": "Raid lifecycle",
+        "rank": 1
+      },
+      "raid-spawn-wave": {
+        "title": "New raid wave spawns",
+        "group": "Raid lifecycle",
+        "rank": 2
+      },
+      "raid-finish": {
+        "title": "Raid ends in win or loss",
+        "group": "Raid lifecycle",
+        "rank": 3
+      },
+      "raid-stop": {
+        "title": "Raid stops before finishing",
+        "group": "Raid lifecycle",
+        "rank": 4
+      }
+    }
+  },
+  "server": {
+    "groups": [
+      "Startup & plugins",
+      "Commands & tab completion",
+      "Broadcasts & server ping",
+      "Resources & whitelist",
+      "Network packets (advanced)"
+    ],
+    "events": {
+      "server-load": {
+        "title": "Server finishes starting up",
+        "group": "Startup & plugins",
+        "rank": 1
+      },
+      "server-tick-start": {
+        "title": "Server tick starts",
+        "group": "Startup & plugins",
+        "rank": 2
+      },
+      "server-tick-end": {
+        "title": "Server tick finishes",
+        "group": "Startup & plugins",
+        "rank": 3
+      },
+      "plugin-enable": {
+        "title": "Plugin is enabled",
+        "group": "Startup & plugins",
+        "rank": 4
+      },
+      "plugin-disable": {
+        "title": "Plugin is disabled",
+        "group": "Startup & plugins",
+        "rank": 5
+      },
+      "service-register": {
+        "title": "Plugin service is registered",
+        "group": "Startup & plugins",
+        "rank": 6
+      },
+      "service-unregister": {
+        "title": "Plugin service is unregistered",
+        "group": "Startup & plugins",
+        "rank": 7
+      },
+      "server-command": {
+        "title": "Console runs a command",
+        "group": "Commands & tab completion",
+        "rank": 1
+      },
+      "unknown-command": {
+        "title": "Unknown or disabled command run",
+        "group": "Commands & tab completion",
+        "rank": 2
+      },
+      "tab-complete": {
+        "title": "Command tab completion requested",
+        "group": "Commands & tab completion",
+        "rank": 3
+      },
+      "server-list-ping": {
+        "title": "Multiplayer server list ping",
+        "group": "Broadcasts & server ping",
+        "rank": 1
+      },
+      "server-broadcast": {
+        "title": "Server broadcasts a message",
+        "group": "Broadcasts & server ping",
+        "rank": 2
+      },
+      "whitelist-toggle": {
+        "title": "Whitelist toggled on or off",
+        "group": "Resources & whitelist",
+        "rank": 1
+      },
+      "server-resources-reloaded": {
+        "title": "Data packs reloaded",
+        "group": "Resources & whitelist",
+        "rank": 2
+      },
+      "map-initialize": {
+        "title": "New filled map gets ID",
+        "group": "Resources & whitelist",
+        "rank": 3
+      },
+      "packet-received": {
+        "title": "Raw packet received from client",
+        "group": "Network packets (advanced)",
+        "rank": 1
+      },
+      "packet-sent": {
+        "title": "Raw packet sent to client",
+        "group": "Network packets (advanced)",
+        "rank": 2
+      },
+      "java-connection-packet-received": {
+        "title": "Legacy Java login packet received",
+        "group": "Network packets (advanced)",
+        "rank": 3
+      },
+      "java-connection-packet-sent": {
+        "title": "Legacy Java login packet sent",
+        "group": "Network packets (advanced)",
+        "rank": 4
+      },
+      "bedrock-connection-packet-received": {
+        "title": "Legacy Bedrock login packet received",
+        "group": "Network packets (advanced)",
+        "rank": 5
+      },
+      "bedrock-connection-packet-sent": {
+        "title": "Legacy Bedrock login packet sent",
+        "group": "Network packets (advanced)",
+        "rank": 6
+      }
+    }
+  }
+}

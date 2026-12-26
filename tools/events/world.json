@@ -1,0 +1,158 @@
+{
+  "async-structure-generate": {
+    "summary": "Meant for a structure being generated off the main tick. Not fired yet.",
+    "cancel": "Nothing happens, since the server never fires it.",
+    "bukkit": "AsyncStructureGenerateEvent",
+    "fired": false
+  },
+  "async-structure-spawn": {
+    "summary": "Meant for a generated structure being placed in the world. Not fired yet.",
+    "cancel": "Nothing happens, since the server never fires it.",
+    "bukkit": "AsyncStructureSpawnEvent",
+    "fired": false
+  },
+  "chunk-load": {
+    "summary": "Meant for a chunk being loaded. Not fired yet.",
+    "cancel": "Nothing happens, since the server never fires it.",
+    "bukkit": "ChunkLoadEvent",
+    "fired": false
+  },
+  "chunk-populate": {
+    "summary": "Meant for a new chunk being decorated. Not fired yet.",
+    "cancel": "Nothing happens, since the server never fires it.",
+    "bukkit": "ChunkPopulateEvent",
+    "fired": false
+  },
+  "chunk-save": {
+    "summary": "Meant for a chunk being written to disk. Not fired yet.",
+    "cancel": "Nothing happens, since the server never fires it.",
+    "bukkit": "",
+    "fired": false
+  },
+  "chunk-send": {
+    "summary": "A chunk is about to be sent to a client. Fires once per chunk and per player, so keep the handler cheap. The event does not say which player.",
+    "cancel": "The chunk is held back and offered again about a second later.",
+    "bukkit": "",
+    "fired": true
+  },
+  "chunk-unload": {
+    "summary": "Meant for a chunk being unloaded. Not fired yet.",
+    "cancel": "Nothing happens, since the server never fires it.",
+    "bukkit": "ChunkUnloadEvent",
+    "fired": false
+  },
+  "entities-load": {
+    "summary": "Meant for a chunk's entities being loaded. Not fired yet.",
+    "cancel": "Nothing happens, since the server never fires it.",
+    "bukkit": "EntitiesLoadEvent",
+    "fired": false
+  },
+  "entities-unload": {
+    "summary": "Meant for a chunk's entities being unloaded. Not fired yet.",
+    "cancel": "Nothing happens, since the server never fires it.",
+    "bukkit": "EntitiesUnloadEvent",
+    "fired": false
+  },
+  "generic-game": {
+    "summary": "A game event (the signal sculk listens to) is about to be dispatched. Fires very often; you can change its name and position.",
+    "cancel": "No listener receives the game event. What caused it still happens.",
+    "bukkit": "GenericGameEvent",
+    "fired": true
+  },
+  "lightning-strike": {
+    "summary": "Lightning is about to strike. is-effect marks a bolt that is only visual.",
+    "cancel": "No bolt appears.",
+    "bukkit": "LightningStrikeEvent",
+    "fired": true
+  },
+  "loot-generate": {
+    "summary": "A chest with a loot table is about to be filled. Only the loot table id is given, not the items.",
+    "cancel": "The chest stays empty and its loot table is used up.",
+    "bukkit": "LootGenerateEvent",
+    "fired": true
+  },
+  "portal-create": {
+    "summary": "A player uses flint and steel or a fire charge. Fires even when no portal would form.",
+    "cancel": "The block is not ignited and no portal forms.",
+    "bukkit": "PortalCreateEvent",
+    "fired": true
+  },
+  "spawn-change": {
+    "summary": "The world spawn is about to be moved with /setworldspawn.",
+    "cancel": "",
+    "bukkit": "SpawnChangeEvent",
+    "fired": true
+  },
+  "structure-grow": {
+    "summary": "A sapling, mangrove propagule or mushroom is about to grow into a tree or huge mushroom. bone-meal tells why.",
+    "cancel": "Nothing grows.",
+    "bukkit": "StructureGrowEvent",
+    "fired": true
+  },
+  "thunder-change": {
+    "summary": "A plugin is changing the thunder state. The natural weather cycle and /weather do not fire it.",
+    "cancel": "The thunder state does not change.",
+    "bukkit": "ThunderChangeEvent",
+    "fired": false
+  },
+  "time-skip": {
+    "summary": "Meant for world time jumping ahead, as after sleeping. Not fired yet.",
+    "cancel": "Nothing happens, since the server never fires it.",
+    "bukkit": "TimeSkipEvent",
+    "fired": false
+  },
+  "weather-change": {
+    "summary": "A plugin is changing the rain state. The natural weather cycle and /weather do not fire it.",
+    "cancel": "The rain state does not change.",
+    "bukkit": "WeatherChangeEvent",
+    "fired": false
+  },
+  "world-border-bounds-change": {
+    "summary": "The world border size is about to change; you can change the new size and must keep it within range.",
+    "cancel": "The border keeps its size.",
+    "bukkit": "WorldBorderBoundsChangeEvent",
+    "fired": true
+  },
+  "world-border-center-change": {
+    "summary": "The world border center is about to move; you can change the new position.",
+    "cancel": "The border does not move.",
+    "bukkit": "WorldBorderCenterChangeEvent",
+    "fired": true
+  },
+  "world-difficulty-change": {
+    "summary": "A world's difficulty has changed. Notification only.",
+    "cancel": "",
+    "bukkit": "WorldDifficultyChangeEvent",
+    "fired": true
+  },
+  "world-game-rule-change": {
+    "summary": "A game rule is about to change; you can edit the value. sender-name can be empty.",
+    "cancel": "The rule keeps its old value.",
+    "bukkit": "WorldGameRuleChangeEvent",
+    "fired": true
+  },
+  "world-init": {
+    "summary": "A world has been created, at startup or later at runtime.",
+    "cancel": "",
+    "bukkit": "WorldInitEvent",
+    "fired": true
+  },
+  "world-load": {
+    "summary": "A world is loaded at server startup. Worlds created later do not fire it.",
+    "cancel": "",
+    "bukkit": "WorldLoadEvent",
+    "fired": true
+  },
+  "world-save": {
+    "summary": "Runs at the end of a world save, such as /save-all. world-name holds the dimension, not the world's name.",
+    "cancel": "Nothing: the cancel is ignored and the world is still saved.",
+    "bukkit": "WorldSaveEvent",
+    "fired": true
+  },
+  "world-unload": {
+    "summary": "A plugin is unloading a world, before it is saved and closed.",
+    "cancel": "Nothing: the cancel is ignored and the world unloads.",
+    "bukkit": "WorldUnloadEvent",
+    "fired": true
+  }
+}

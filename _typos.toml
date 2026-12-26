@@ -1,0 +1,6 @@
+[default.extend-words]
+ba = "ba"
+
+[default.extend-identifiers]
+# Library name in the Lua plugin linker
+lod_dylib = "lod_dylib"

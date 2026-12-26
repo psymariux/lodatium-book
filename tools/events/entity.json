@@ -1,0 +1,578 @@
+{
+  "area-effect-cloud-apply": {
+    "summary": "A lingering cloud is about to apply its effects. You can remove ids from the affected list.",
+    "cancel": "No entity in the list is affected on this pass.",
+    "bukkit": "AreaEffectCloudApplyEvent",
+    "fired": true
+  },
+  "arrow-body-count-change": {
+    "summary": "The number of arrows stuck in a living entity is about to change. You can change the new amount.",
+    "cancel": "The count stays the same.",
+    "bukkit": "ArrowBodyCountChangeEvent",
+    "fired": true
+  },
+  "bat-toggle-sleep": {
+    "summary": "A bat is about to start or stop hanging from a block.",
+    "cancel": "The bat stays in its current state.",
+    "bukkit": "BatToggleSleepEvent",
+    "fired": true
+  },
+  "creature-spawn": {
+    "summary": "A creature is about to spawn from a spawn egg, a bucket or a dispenser. Natural spawns do not fire it.",
+    "cancel": "The creature does not spawn.",
+    "bukkit": "CreatureSpawnEvent",
+    "fired": true
+  },
+  "creeper-ignite": {
+    "summary": "A creeper is about to be ignited or calmed.",
+    "cancel": "The ignited state does not change.",
+    "bukkit": "CreeperIgniteEvent",
+    "fired": true
+  },
+  "creeper-power": {
+    "summary": "Lightning is about to charge a creeper.",
+    "cancel": "The creeper is not charged.",
+    "bukkit": "CreeperPowerEvent",
+    "fired": true
+  },
+  "ender-dragon-change-phase": {
+    "summary": "The Ender Dragon is about to switch phase.",
+    "cancel": "The dragon stays in its current phase.",
+    "bukkit": "EnderDragonChangePhaseEvent",
+    "fired": true
+  },
+  "enderman-attack-player": {
+    "summary": "An enderman is about to get angry because a player looked at it. Other attack causes do not fire it.",
+    "cancel": "The enderman ignores the stare.",
+    "bukkit": "EndermanAttackPlayerEvent",
+    "fired": true
+  },
+  "enderman-escape": {
+    "summary": "An enderman is about to teleport away, with the reason why.",
+    "cancel": "The enderman does not escape.",
+    "bukkit": "EndermanEscapeEvent",
+    "fired": true
+  },
+  "entity-add-to-world": {
+    "summary": "An entity was added to a world. Fires for every kind of entity, so it can be frequent.",
+    "cancel": "",
+    "bukkit": "EntityAddToWorldEvent",
+    "fired": true
+  },
+  "entity-air-change": {
+    "summary": "An entity's air supply is about to change. Fires often while diving or surfacing; you can change the amount.",
+    "cancel": "The air supply stays the same.",
+    "bukkit": "EntityAirChangeEvent",
+    "fired": true
+  },
+  "entity-break-door": {
+    "summary": "A mob has finished breaking a door and is about to remove it.",
+    "cancel": "The door stays.",
+    "bukkit": "EntityBreakDoorEvent",
+    "fired": true
+  },
+  "entity-breed": {
+    "summary": "Two animals are about to breed; you can change the experience.",
+    "cancel": "No baby is born and no experience drops.",
+    "bukkit": "EntityBreedEvent",
+    "fired": true
+  },
+  "entity-change-block": {
+    "summary": "A mob or falling block is about to change a block, such as an enderman taking one or sand landing.",
+    "cancel": "The block is not changed.",
+    "bukkit": "EntityChangeBlockEvent",
+    "fired": true
+  },
+  "entity-combust": {
+    "summary": "An entity is about to catch fire. Changing the duration has no effect.",
+    "cancel": "The entity does not catch fire.",
+    "bukkit": "EntityCombustEvent",
+    "fired": true
+  },
+  "entity-combust-by-block": {
+    "summary": "A block is about to set an entity on fire; you can change the duration.",
+    "cancel": "This block does not ignite it.",
+    "bukkit": "EntityCombustByBlockEvent",
+    "fired": true
+  },
+  "entity-combust-by-entity": {
+    "summary": "Another entity is about to set an entity on fire; you can change the duration.",
+    "cancel": "This entity does not ignite it.",
+    "bukkit": "EntityCombustByEntityEvent",
+    "fired": true
+  },
+  "entity-damage": {
+    "summary": "An entity, including a dropped item or experience orb, is about to take damage. You can change the amount.",
+    "cancel": "No damage is taken.",
+    "bukkit": "EntityDamageEvent",
+    "fired": true
+  },
+  "entity-damage-by-block": {
+    "summary": "A living entity is about to take damage from a block or position. Runs after entity-damage.",
+    "cancel": "No damage is taken.",
+    "bukkit": "EntityDamageByBlockEvent",
+    "fired": true
+  },
+  "entity-damage-by-entity": {
+    "summary": "A living entity is about to take damage from an entity or projectile. Runs after entity-damage.",
+    "cancel": "No damage is taken.",
+    "bukkit": "EntityDamageByEntityEvent",
+    "fired": true
+  },
+  "entity-death": {
+    "summary": "A living entity has just died, before drops are handled. dropped-exp is always 0.",
+    "cancel": "",
+    "bukkit": "EntityDeathEvent",
+    "fired": true
+  },
+  "entity-dismount": {
+    "summary": "A rider is about to leave what it is riding. vehicle-exit fires alongside it.",
+    "cancel": "The rider stays mounted.",
+    "bukkit": "EntityDismountEvent",
+    "fired": true
+  },
+  "entity-drop-item": {
+    "summary": "A mob is about to drop a gift or held item (dolphin, panda, gift loot). Ordinary death drops do not fire it.",
+    "cancel": "That item is not dropped.",
+    "bukkit": "EntityDropItemEvent",
+    "fired": true
+  },
+  "entity-dye": {
+    "summary": "Meant for dyeing an entity. Not fired yet; see sheep-dye-wool for sheep.",
+    "cancel": "Nothing happens, since the server never fires it.",
+    "bukkit": "EntityDyeEvent",
+    "fired": false
+  },
+  "entity-enter-block": {
+    "summary": "Meant for an entity moving into a block, like a bee into a hive. Not fired yet.",
+    "cancel": "Nothing happens, since the server never fires it.",
+    "bukkit": "EntityEnterBlockEvent",
+    "fired": false
+  },
+  "entity-enter-love-mode": {
+    "summary": "An animal is about to enter love mode after being fed; you can change the duration.",
+    "cancel": "The animal does not enter love mode.",
+    "bukkit": "EntityEnterLoveModeEvent",
+    "fired": true
+  },
+  "entity-equipment-changed": {
+    "summary": "A living entity's equipment slot has changed, with the old and new item. Runs after the change.",
+    "cancel": "",
+    "bukkit": "EntityEquipmentChangedEvent",
+    "fired": true
+  },
+  "entity-exhaustion": {
+    "summary": "A player is about to gain hunger exhaustion. Fires very often; you can change the amount.",
+    "cancel": "No exhaustion is added.",
+    "bukkit": "EntityExhaustionEvent",
+    "fired": true
+  },
+  "entity-explode": {
+    "summary": "An entity such as a creeper or TNT is about to explode. You can edit the block list; yield-rate edits are ignored.",
+    "cancel": "The whole explosion is dropped: no blocks broken and no damage.",
+    "bukkit": "EntityExplodeEvent",
+    "fired": true
+  },
+  "entity-interact": {
+    "summary": "Meant for a non-player entity using a block. Not fired yet.",
+    "cancel": "Nothing happens, since the server never fires it.",
+    "bukkit": "EntityInteractEvent",
+    "fired": false
+  },
+  "entity-jump": {
+    "summary": "A mob is about to jump. Fires often.",
+    "cancel": "The mob does not jump.",
+    "bukkit": "EntityJumpEvent",
+    "fired": true
+  },
+  "entity-knockback": {
+    "summary": "An entity is about to be knocked back; you can change the velocity.",
+    "cancel": "No knockback, unless the knockback-by-entity handler turns it back on.",
+    "bukkit": "EntityKnockbackEvent",
+    "fired": true
+  },
+  "entity-knockback-by-entity": {
+    "summary": "Knockback from an attacker is about to apply. Runs after entity-knockback; you can change x, y and z.",
+    "cancel": "No knockback is applied.",
+    "bukkit": "EntityKnockbackByEntityEvent",
+    "fired": true
+  },
+  "entity-load-crossbow": {
+    "summary": "An entity is about to load a crossbow. You can choose whether the ammunition is consumed.",
+    "cancel": "The crossbow is not loaded.",
+    "bukkit": "EntityLoadCrossbowEvent",
+    "fired": true
+  },
+  "entity-mount": {
+    "summary": "An entity is about to start riding another. vehicle-enter fires alongside it.",
+    "cancel": "The entity does not mount.",
+    "bukkit": "EntityMountEvent",
+    "fired": true
+  },
+  "entity-move": {
+    "summary": "A living non-player entity has moved this tick. Fires constantly; you can change the destination.",
+    "cancel": "The entity is put back where it started.",
+    "bukkit": "EntityMoveEvent",
+    "fired": true
+  },
+  "entity-pickup-item": {
+    "summary": "A player or mob is about to pick up an item. Also fires when players collect arrows, tridents and orbs.",
+    "cancel": "Nothing is picked up.",
+    "bukkit": "EntityPickupItemEvent",
+    "fired": true
+  },
+  "entity-place": {
+    "summary": "Meant for an entity placed by a player, such as a boat or armor stand. Not fired yet.",
+    "cancel": "Nothing happens, since the server never fires it.",
+    "bukkit": "EntityPlaceEvent",
+    "fired": false
+  },
+  "entity-portal": {
+    "summary": "An entity is touching a portal. Fires every tick while inside, even during the portal cooldown.",
+    "cancel": "The portal does nothing this tick.",
+    "bukkit": "EntityPortalEvent",
+    "fired": true
+  },
+  "entity-portal-enter": {
+    "summary": "An entity steps into a new portal.",
+    "cancel": "The entry is ignored. The event fires again while the entity stays inside.",
+    "bukkit": "EntityPortalEnterEvent",
+    "fired": true
+  },
+  "entity-portal-exit": {
+    "summary": "A non-player entity is about to arrive through a portal; you can change the destination.",
+    "cancel": "The entity does not travel.",
+    "bukkit": "EntityPortalExitEvent",
+    "fired": true
+  },
+  "entity-pose-change": {
+    "summary": "An entity is about to change pose. pose is a number as text; editing it has no effect.",
+    "cancel": "The pose stays the same.",
+    "bukkit": "EntityPoseChangeEvent",
+    "fired": true
+  },
+  "entity-potion-effect": {
+    "summary": "A living entity is about to receive a status effect. Editing duration or amplifier has no effect.",
+    "cancel": "The effect is not added.",
+    "bukkit": "EntityPotionEffectEvent",
+    "fired": true
+  },
+  "entity-regain-health": {
+    "summary": "A living entity is about to heal. Fires often; changing the amount has no effect.",
+    "cancel": "No health is restored.",
+    "bukkit": "EntityRegainHealthEvent",
+    "fired": true
+  },
+  "entity-remove": {
+    "summary": "A non-player entity is being removed, with the cause.",
+    "cancel": "Nothing: the cancel is ignored and the entity is still removed.",
+    "bukkit": "EntityRemoveEvent",
+    "fired": true
+  },
+  "entity-remove-from-world": {
+    "summary": "An entity is leaving a world, including when it is unloaded.",
+    "cancel": "",
+    "bukkit": "EntityRemoveFromWorldEvent",
+    "fired": true
+  },
+  "entity-resurrect": {
+    "summary": "A totem of undying is about to save an entity from death.",
+    "cancel": "The totem is not used and the entity dies.",
+    "bukkit": "EntityResurrectEvent",
+    "fired": true
+  },
+  "entity-shoot-bow": {
+    "summary": "A mob is about to shoot a bow or crossbow. Players' shots do not fire it.",
+    "cancel": "No shot is fired.",
+    "bukkit": "EntityShootBowEvent",
+    "fired": true
+  },
+  "entity-spawn": {
+    "summary": "An entity is about to be added to the world. Fires for projectiles and items too, so filter by type.",
+    "cancel": "The entity is not spawned.",
+    "bukkit": "EntitySpawnEvent",
+    "fired": true
+  },
+  "entity-spell-cast": {
+    "summary": "A spellcasting illager is about to cast a spell.",
+    "cancel": "The spell is not cast.",
+    "bukkit": "EntitySpellCastEvent",
+    "fired": true
+  },
+  "entity-tame": {
+    "summary": "A player is about to tame an animal.",
+    "cancel": "The animal stays untamed.",
+    "bukkit": "EntityTameEvent",
+    "fired": true
+  },
+  "entity-target": {
+    "summary": "A mob is about to change its target, with the reason. The target can be empty when it is cleared.",
+    "cancel": "The target does not change.",
+    "bukkit": "EntityTargetEvent",
+    "fired": true
+  },
+  "entity-target-block": {
+    "summary": "A mob is about to head for a block it chose; you can change the position.",
+    "cancel": "The block is not targeted.",
+    "bukkit": "EntityTargetBlockEvent",
+    "fired": true
+  },
+  "entity-target-living-entity": {
+    "summary": "Runs right after entity-target with the same data, before the new target is applied.",
+    "cancel": "The target does not change.",
+    "bukkit": "EntityTargetLivingEntityEvent",
+    "fired": true
+  },
+  "entity-teleport": {
+    "summary": "A non-player entity, or a living one hopping at random, is about to teleport. New to-position is ignored for random hops.",
+    "cancel": "The entity stays where it is.",
+    "bukkit": "EntityTeleportEvent",
+    "fired": true
+  },
+  "entity-toggle-glide": {
+    "summary": "A player is about to start or stop elytra gliding.",
+    "cancel": "The gliding state does not change.",
+    "bukkit": "EntityToggleGlideEvent",
+    "fired": true
+  },
+  "entity-toggle-sit": {
+    "summary": "A tameable pet is about to be told to sit or stand.",
+    "cancel": "The pet keeps its current order.",
+    "bukkit": "EntityToggleSitEvent",
+    "fired": true
+  },
+  "entity-toggle-swim": {
+    "summary": "An entity is about to start or stop swimming.",
+    "cancel": "The swimming state does not change.",
+    "bukkit": "EntityToggleSwimEvent",
+    "fired": true
+  },
+  "entity-transform": {
+    "summary": "Meant for an entity converting into another. Not fired yet.",
+    "cancel": "Nothing happens, since the server never fires it.",
+    "bukkit": "EntityTransformEvent",
+    "fired": false
+  },
+  "entity-unleash": {
+    "summary": "A leash is about to come off an entity. reason is always \"unleashed\".",
+    "cancel": "The entity stays leashed.",
+    "bukkit": "EntityUnleashEvent",
+    "fired": true
+  },
+  "entity-zap": {
+    "summary": "Lightning is about to convert a villager or pig, or change a mooshroom's color.",
+    "cancel": "No conversion or change happens.",
+    "bukkit": "EntityZapEvent",
+    "fired": true
+  },
+  "exp-bottle": {
+    "summary": "A bottle o' enchanting hits something; you can change the experience and the break effect.",
+    "cancel": "No experience or effect.",
+    "bukkit": "ExpBottleEvent",
+    "fired": true
+  },
+  "experience-orb-merge": {
+    "summary": "Meant for two experience orbs merging. Not fired yet.",
+    "cancel": "Nothing happens, since the server never fires it.",
+    "bukkit": "ExperienceOrbMergeEvent",
+    "fired": false
+  },
+  "explosion-prime": {
+    "summary": "A TNT block is about to be primed, right after tnt-prime. Editing radius or fire has no effect.",
+    "cancel": "No primed TNT appears.",
+    "bukkit": "ExplosionPrimeEvent",
+    "fired": true
+  },
+  "firework-explode": {
+    "summary": "A firework rocket is about to burst.",
+    "cancel": "No burst or damage. The rocket stays and the event can fire again.",
+    "bukkit": "FireworkExplodeEvent",
+    "fired": true
+  },
+  "food-level-change": {
+    "summary": "A player's food level is set by a plugin. Eating and hunger do not fire it.",
+    "cancel": "The food level stays the same.",
+    "bukkit": "FoodLevelChangeEvent",
+    "fired": false
+  },
+  "hanging-break": {
+    "summary": "A hanging entity such as an item frame, painting or leash knot is about to break.",
+    "cancel": "It stays in place.",
+    "bukkit": "HangingBreakEvent",
+    "fired": true
+  },
+  "hanging-break-by-entity": {
+    "summary": "An entity is about to break a hanging entity. Runs after hanging-break.",
+    "cancel": "It stays in place.",
+    "bukkit": "HangingBreakByEntityEvent",
+    "fired": true
+  },
+  "hanging-place": {
+    "summary": "A player is about to hang an item frame, painting or leash knot.",
+    "cancel": "Nothing is hung.",
+    "bukkit": "HangingPlaceEvent",
+    "fired": true
+  },
+  "horse-jump": {
+    "summary": "A player riding a horse releases a charged jump.",
+    "cancel": "The horse does not jump.",
+    "bukkit": "HorseJumpEvent",
+    "fired": true
+  },
+  "item-despawn": {
+    "summary": "A dropped item reaches its lifetime and is about to disappear.",
+    "cancel": "The item stays, but the event then fires every tick.",
+    "bukkit": "ItemDespawnEvent",
+    "fired": true
+  },
+  "item-merge": {
+    "summary": "Two dropped item stacks are about to merge.",
+    "cancel": "The stacks stay separate.",
+    "bukkit": "ItemMergeEvent",
+    "fired": true
+  },
+  "item-spawn": {
+    "summary": "A dropped item is about to appear in the world.",
+    "cancel": "The item is not spawned.",
+    "bukkit": "ItemSpawnEvent",
+    "fired": true
+  },
+  "lingering-potion-splash": {
+    "summary": "A lingering potion hits and is about to leave a cloud.",
+    "cancel": "No cloud is created.",
+    "bukkit": "LingeringPotionSplashEvent",
+    "fired": true
+  },
+  "pig-zap": {
+    "summary": "Lightning is about to turn a pig into a zombified piglin. Runs after entity-zap.",
+    "cancel": "The pig is not converted.",
+    "bukkit": "PigZapEvent",
+    "fired": true
+  },
+  "pig-zombie-anger": {
+    "summary": "A zombified piglin is about to get angry at a target; you can change the duration.",
+    "cancel": "It does not get angry.",
+    "bukkit": "PigZombieAngerEvent",
+    "fired": true
+  },
+  "piglin-barter": {
+    "summary": "A piglin is about to hand out the result of a barter; you can change the items.",
+    "cancel": "Nothing is thrown out.",
+    "bukkit": "PiglinBarterEvent",
+    "fired": true
+  },
+  "player-death": {
+    "summary": "A player has just died; you can change the death message. keep-inventory and dropped-exp edits are ignored.",
+    "cancel": "The player still dies. Message and drops are skipped, and without keepInventory the items are lost on respawn.",
+    "bukkit": "PlayerDeathEvent",
+    "fired": true
+  },
+  "potion-splash": {
+    "summary": "A splash potion hits; you can remove ids from the affected list.",
+    "cancel": "No entity gets the effects.",
+    "bukkit": "PotionSplashEvent",
+    "fired": true
+  },
+  "pre-creature-spawn": {
+    "summary": "A natural spawn, phantoms included, is about to happen, before the entity is created. Fires very often.",
+    "cancel": "The creature is not spawned.",
+    "bukkit": "PreCreatureSpawnEvent",
+    "fired": true
+  },
+  "projectile-hit": {
+    "summary": "An arrow or trident hits a block or entity. Other projectiles do not fire it.",
+    "cancel": "Nothing: the cancel is ignored and the hit goes ahead.",
+    "bukkit": "ProjectileHitEvent",
+    "fired": true
+  },
+  "projectile-launch": {
+    "summary": "An arrow, trident or shulker bullet is launched. Snowballs, eggs and pearls do not fire it.",
+    "cancel": "Only shulker bullets are stopped. Arrows and tridents still launch.",
+    "bukkit": "ProjectileLaunchEvent",
+    "fired": true
+  },
+  "sheep-dye-wool": {
+    "summary": "A sheep is about to be dyed; you can change the color.",
+    "cancel": "The sheep keeps its color.",
+    "bukkit": "SheepDyeWoolEvent",
+    "fired": true
+  },
+  "sheep-regrow-wool": {
+    "summary": "A sheared sheep is about to grow its wool back after eating.",
+    "cancel": "The sheep stays sheared.",
+    "bukkit": "SheepRegrowWoolEvent",
+    "fired": true
+  },
+  "slime-split": {
+    "summary": "A slime or magma cube is about to split on death; you can change the count.",
+    "cancel": "No smaller cubes appear.",
+    "bukkit": "SlimeSplitEvent",
+    "fired": true
+  },
+  "spawner-spawn": {
+    "summary": "A monster spawner is about to spawn a mob.",
+    "cancel": "The mob is not spawned and the spawner resets its delay.",
+    "bukkit": "SpawnerSpawnEvent",
+    "fired": true
+  },
+  "strider-temperature-change": {
+    "summary": "A strider is about to start or stop shivering.",
+    "cancel": "The shivering state does not change.",
+    "bukkit": "StriderTemperatureChangeEvent",
+    "fired": true
+  },
+  "tameable-death-message": {
+    "summary": "A pet died and its online owner is about to be told; you can change the message.",
+    "cancel": "The owner gets no message.",
+    "bukkit": "TameableDeathMessageEvent",
+    "fired": true
+  },
+  "thrown-egg-hatch": {
+    "summary": "A thrown egg hits; you can change whether it hatches, how many and which entity type.",
+    "cancel": "",
+    "bukkit": "ThrownEggHatchEvent",
+    "fired": true
+  },
+  "trial-spawner-spawn": {
+    "summary": "A trial spawner is about to spawn a mob.",
+    "cancel": "The mob is not spawned and the spawner waits before retrying.",
+    "bukkit": "TrialSpawnerSpawnEvent",
+    "fired": true
+  },
+  "turtle-lay-egg": {
+    "summary": "A turtle is about to lay eggs; you can change the egg count.",
+    "cancel": "No eggs are placed and the turtle does not try again.",
+    "bukkit": "TurtleLayEggEvent",
+    "fired": true
+  },
+  "villager-acquire-trade": {
+    "summary": "A villager is about to unlock a new trade. Fires once per offer.",
+    "cancel": "That trade is not added.",
+    "bukkit": "VillagerAcquireTradeEvent",
+    "fired": true
+  },
+  "villager-career-change": {
+    "summary": "A villager is about to change profession; you can change the new one.",
+    "cancel": "The profession stays the same.",
+    "bukkit": "VillagerCareerChangeEvent",
+    "fired": true
+  },
+  "villager-replenish-trade": {
+    "summary": "A villager is about to restock. restock-quantity is the restock count for the day.",
+    "cancel": "The trades are not restocked.",
+    "bukkit": "VillagerReplenishTradeEvent",
+    "fired": true
+  },
+  "villager-reputation-change": {
+    "summary": "A villager's opinion of an entity is about to change; you can change the amount.",
+    "cancel": "The reputation stays the same.",
+    "bukkit": "VillagerReputationChangeEvent",
+    "fired": true
+  },
+  "warden-anger-change": {
+    "summary": "A warden's anger at a target is about to rise; you can change the new value.",
+    "cancel": "The anger does not change.",
+    "bukkit": "WardenAngerChangeEvent",
+    "fired": true
+  }
+}

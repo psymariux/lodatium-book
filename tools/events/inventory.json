@@ -1,0 +1,140 @@
+{
+  "brew": {
+    "summary": "A brewing stand is about to turn its ingredient into potions. Runs before any slot changes.",
+    "cancel": "Nothing is brewed and the ingredient is kept. The stand can start a new brew afterwards.",
+    "bukkit": "BrewEvent",
+    "fired": true
+  },
+  "brewing-stand-fuel": {
+    "summary": "An empty brewing stand is about to take a fuel item. A blocking handler can change the fuel power.",
+    "cancel": "The fuel item is not consumed. The stand retries on later ticks, so the event repeats.",
+    "bukkit": "BrewingStandFuelEvent",
+    "fired": true
+  },
+  "craft-item": {
+    "summary": "A player clicks a filled slot 0, normally a crafting result. It also fires for slot 0 of chests and other windows, and recipe-id is the item id.",
+    "cancel": "The click is rejected and the inventory is resent.",
+    "bukkit": "CraftItemEvent",
+    "fired": true
+  },
+  "enchant-item": {
+    "summary": "A player picks an offer at an enchanting table. Runs before levels and lapis are spent; a blocking handler can change the enchantments added.",
+    "cancel": "The item is not enchanted and nothing is spent.",
+    "bukkit": "EnchantItemEvent",
+    "fired": true
+  },
+  "furnace-burn": {
+    "summary": "A furnace, smoker or blast furnace is about to consume fuel. A blocking handler can change the burn time.",
+    "cancel": "The fuel is kept and the furnace does not light. It retries every tick, so the event repeats.",
+    "bukkit": "FurnaceBurnEvent",
+    "fired": true
+  },
+  "furnace-extract": {
+    "summary": "A player clicks a filled furnace output slot, before the items move. block-pos is always 0 0 0 and exp-gained is always 0.",
+    "cancel": "",
+    "bukkit": "FurnaceExtractEvent",
+    "fired": true
+  },
+  "furnace-smelt": {
+    "summary": "A furnace, smoker or blast furnace finishes cooking an item. Runs before the output is created.",
+    "cancel": "No output is made, the input is kept and cooking starts over.",
+    "bukkit": "FurnaceSmeltEvent",
+    "fired": true
+  },
+  "furnace-start-smelt": {
+    "summary": "A furnace, smoker or blast furnace starts cooking an item. A blocking handler can change the cooking time.",
+    "cancel": "Cooking does not advance. The event fires again every tick while the furnace stays lit.",
+    "bukkit": "FurnaceStartSmeltEvent",
+    "fired": true
+  },
+  "hopper-inventory-search": {
+    "summary": "A hopper looks above itself for items to pull. Fires very often, even when nothing is there.",
+    "cancel": "The hopper pulls nothing this time, from containers or from the ground.",
+    "bukkit": "HopperInventorySearchEvent",
+    "fired": true
+  },
+  "inventory-creative": {
+    "summary": "A creative player sets or drops an inventory item. Runs before the change; slot -1 means a drop.",
+    "cancel": "The change is ignored. The client is not resynced and may still show the item.",
+    "bukkit": "InventoryCreativeEvent",
+    "fired": true
+  },
+  "inventory-drag": {
+    "summary": "A player drags items across slots. Fires for each packet of the drag, so several times per drag, after inventory-click.",
+    "cancel": "The packet is rejected and the inventory is resent.",
+    "bukkit": "InventoryDragEvent",
+    "fired": true
+  },
+  "inventory-interact": {
+    "summary": "A player clicks in an inventory. Fires right after inventory-click, only if that one was not cancelled.",
+    "cancel": "The click is rejected and the inventory is resent.",
+    "bukkit": "InventoryInteractEvent",
+    "fired": true
+  },
+  "inventory-move-item": {
+    "summary": "A hopper is about to move an item to or from a container. Fires before it knows the item fits, so expect repeats.",
+    "cancel": "That item stays where it is and the hopper tries the next slot.",
+    "bukkit": "InventoryMoveItemEvent",
+    "fired": true
+  },
+  "inventory-open": {
+    "summary": "A container or mount screen is about to open for a player. For mount screens, block-pos and window-type are empty.",
+    "cancel": "The screen does not open. Any screen open before has already been closed.",
+    "bukkit": "InventoryOpenEvent",
+    "fired": true
+  },
+  "inventory-pickup-item": {
+    "summary": "A hopper is about to pick up an item lying above it. Fires even if the item then does not fit.",
+    "cancel": "The item stays on the ground.",
+    "bukkit": "InventoryPickupItemEvent",
+    "fired": true
+  },
+  "prepare-anvil": {
+    "summary": "A player types a new name in an anvil. It does not fire when items are placed, repair-cost is always 1 and changes are ignored.",
+    "cancel": "",
+    "bukkit": "PrepareAnvilEvent",
+    "fired": true
+  },
+  "prepare-grindstone": {
+    "summary": "A player clicks a slot while a grindstone is open. result-item is the clicked item, which may not be the result.",
+    "cancel": "",
+    "bukkit": "PrepareGrindstoneEvent",
+    "fired": true
+  },
+  "prepare-inventory-result": {
+    "summary": "A player clicks a slot in any window. result-item is the clicked item, not a computed result.",
+    "cancel": "",
+    "bukkit": "PrepareInventoryResultEvent",
+    "fired": true
+  },
+  "prepare-item-craft": {
+    "summary": "Fires together with craft-item when slot 0 is clicked, not when the recipe appears. It also fires for slot 0 of other windows.",
+    "cancel": "The click is rejected and the inventory is resent.",
+    "bukkit": "PrepareItemCraftEvent",
+    "fired": true
+  },
+  "prepare-item-enchant": {
+    "summary": "An enchanting table computes its three offers. A blocking handler can change levels and enchantments.",
+    "cancel": "All three offers are cleared.",
+    "bukkit": "PrepareItemEnchantEvent",
+    "fired": true
+  },
+  "prepare-smithing": {
+    "summary": "A player clicks a filled smithing table result. It does not fire when the ingredients are placed.",
+    "cancel": "",
+    "bukkit": "PrepareSmithingEvent",
+    "fired": true
+  },
+  "smith-item": {
+    "summary": "A player clicks a filled smithing table result, before taking it. recipe-id is the result item id.",
+    "cancel": "The click is rejected and the inventory is resent.",
+    "bukkit": "SmithItemEvent",
+    "fired": true
+  },
+  "trade-select": {
+    "summary": "A player selects a trade in a merchant screen. Runs before the server applies the selection.",
+    "cancel": "The server ignores the selection.",
+    "bukkit": "TradeSelectEvent",
+    "fired": true
+  }
+}
