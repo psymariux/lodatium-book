@@ -372,10 +372,10 @@
     "fired": true
   },
   "experience-orb-merge": {
-    "summary": "Meant for two experience orbs merging. Orbs do not merge on the server yet, so it never fires.",
-    "cancel": "Nothing happens, since the server never fires it.",
+    "summary": "An experience orb is about to absorb another one of the same value close to it. New experience that joins an orb already on the ground does not fire it.",
+    "cancel": "The two orbs stay apart, and may try again a second later.",
     "bukkit": "ExperienceOrbMergeEvent",
-    "fired": false
+    "fired": true
   },
   "explosion-prime": {
     "summary": "A TNT block is about to be primed, right after tnt-prime. Editing radius or fire has no effect.",

@@ -66,8 +66,8 @@
     "fired": true
   },
   "loot-generate": {
-    "summary": "A chest with a loot table is about to be filled. Only the loot table id is given, not the items.",
-    "cancel": "The chest stays empty and its loot table is used up.",
+    "summary": "A container with a loot table (chest, barrel, dispenser, dropper, hopper, crafter or shulker box) is about to be filled. Only the loot table id is given, not the items.",
+    "cancel": "The container stays empty and its loot table is used up.",
     "bukkit": "LootGenerateEvent",
     "fired": true
   },

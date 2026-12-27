@@ -528,9 +528,9 @@ A player uses flint and steel or a fire charge. Fires even when no portal would 
 
 **Event name:** `loot-generate`
 
-A chest with a loot table is about to be filled. Only the loot table id is given, not the items.
+A container with a loot table (chest, barrel, dispenser, dropper, hopper, crafter or shulker box) is about to be filled. Only the loot table id is given, not the items.
 
-**If cancelled:** The chest stays empty and its loot table is used up.
+**If cancelled:** The container stays empty and its loot table is used up.
 
 **Bukkit and Paper:** `LootGenerateEvent`
 

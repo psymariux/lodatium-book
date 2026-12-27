@@ -31,7 +31,7 @@ Each event has a plain title and a contract slug (`kebab-case`). Here is how a c
 | `player-join` | `PlayerJoinEvent` | `EventType.PLAYER_JOIN` | `'player-join'` | `EventType_PlayerJoin` |
 
 {% hint style="info" %}
-4 events are defined but not fired yet: [player-armor-stand-manipulate](player.md#player-armor-stand-manipulate), [experience-orb-merge](entity.md#experience-orb-merge), [sculk-bloom](block.md#sculk-bloom), [vault-display-item](block.md#vault-display-item).
+2 events are defined but not fired yet: [player-armor-stand-manipulate](player.md#player-armor-stand-manipulate), [sculk-bloom](block.md#sculk-bloom).
 {% endhint %}
 
 ## Full list
@@ -238,7 +238,7 @@ Each event has a plain title and a contract slug (`kebab-case`). Here is how a c
 | [Dropped item appears](entity.md#item-spawn)<br>`item-spawn` | A dropped item is about to appear in the world. | yes | `ItemSpawnEvent` |
 | [Dropped item stacks merge](entity.md#item-merge)<br>`item-merge` | Two dropped item stacks are about to merge. | yes | `ItemMergeEvent` |
 | [Dropped item despawns](entity.md#item-despawn)<br>`item-despawn` | A dropped item reaches its lifetime and is about to disappear. | yes | `ItemDespawnEvent` |
-| [Experience orbs merge](entity.md#experience-orb-merge)<br>`experience-orb-merge` | Meant for two experience orbs merging. Orbs do not merge on the server yet, so it never fires. | yes | `ExperienceOrbMergeEvent` |
+| [Experience orbs merge](entity.md#experience-orb-merge)<br>`experience-orb-merge` | An experience orb is about to absorb another one of the same value close to it. New experience that joins an orb already on the ground does not fire it. | yes | `ExperienceOrbMergeEvent` |
 | [Villager changes profession](entity.md#villager-career-change)<br>`villager-career-change` | A villager is about to change profession; you can change the new one. | yes | `VillagerCareerChangeEvent` |
 | [Villager unlocks a new trade](entity.md#villager-acquire-trade)<br>`villager-acquire-trade` | A villager is about to unlock a new trade. Fires once per offer. | yes | `VillagerAcquireTradeEvent` |
 | [Villager restocks trades](entity.md#villager-replenish-trade)<br>`villager-replenish-trade` | A villager is about to restock. restock-quantity is the restock count for the day. | yes | `VillagerReplenishTradeEvent` |
@@ -301,8 +301,8 @@ Each event has a plain title and a contract slug (`kebab-case`). Here is how a c
 | [Dispenser equips armor on entity](block.md#block-dispense-armor)<br>`block-dispense-armor` | A dispenser is about to equip armor or gear on an entity. You can change the item. | yes | `BlockDispenseArmorEvent` |
 | [Dispenser shears an entity](block.md#block-shear-entity)<br>`block-shear-entity` | A dispenser with shears is about to shear an entity. | yes | `BlockShearEntityEvent` |
 | [Vault or spawner ejects loot](block.md#block-dispense-loot)<br>`block-dispense-loot` | A trial spawner or a vault is about to eject loot. You can change the item list. | yes | `BlockDispenseLootEvent` |
-| [Player unlocks a vault](block.md#vault-change-state)<br>`vault-change-state` | A player inserts a valid key and the vault is about to start ejecting. Other state changes do not fire it. | yes | `VaultChangeStateEvent` |
-| [Vault changes displayed item](block.md#vault-display-item)<br>`vault-display-item` | Meant for a vault changing the item it shows. Vaults do not show a rotating item on the server yet, so it never fires. | yes | `VaultDisplayItemEvent` |
+| [Player unlocks a vault](block.md#vault-change-state)<br>`vault-change-state` | A vault is about to change state: inactive, active, unlocking or ejecting. The player is set only when a key is inserted, which moves it from active to unlocking. | yes | `VaultChangeStateEvent` |
+| [Vault changes displayed item](block.md#vault-display-item)<br>`vault-display-item` | A vault is about to change the item it shows. An active vault picks a new one every second. | yes | `VaultDisplayItemEvent` |
 | [World loads at startup](world.md#world-load)<br>`world-load` | A world is loaded at server startup. Worlds created later do not fire it. |  | `WorldLoadEvent` |
 | [World is created](world.md#world-init)<br>`world-init` | A world has been created, at startup or later at runtime. |  | `WorldInitEvent` |
 | [World finishes saving](world.md#world-save)<br>`world-save` | Runs at the end of a world save, such as /save-all. world-name holds the dimension, not the world's name. | yes | `WorldSaveEvent` |
@@ -326,7 +326,7 @@ Each event has a plain title and a contract slug (`kebab-case`). Here is how a c
 | [World border center moves](world.md#world-border-center-change)<br>`world-border-center-change` | The world border center is about to move; you can change the new position. | yes | `WorldBorderCenterChangeEvent` |
 | [Sapling or mushroom grows](world.md#structure-grow)<br>`structure-grow` | A sapling, mangrove propagule or mushroom is about to grow into a tree or huge mushroom. bone-meal tells why. | yes | `StructureGrowEvent` |
 | [Player tries lighting a portal](world.md#portal-create)<br>`portal-create` | A player uses flint and steel or a fire charge. Fires even when no portal would form. | yes | `PortalCreateEvent` |
-| [Chest loot table is filled](world.md#loot-generate)<br>`loot-generate` | A chest with a loot table is about to be filled. Only the loot table id is given, not the items. | yes | `LootGenerateEvent` |
+| [Chest loot table is filled](world.md#loot-generate)<br>`loot-generate` | A container with a loot table (chest, barrel, dispenser, dropper, hopper, crafter or shulker box) is about to be filled. Only the loot table id is given, not the items. | yes | `LootGenerateEvent` |
 | [Structure generates off main tick](world.md#async-structure-generate)<br>`async-structure-generate` | A structure is placed into a chunk during generation. Fires on the next tick, after the structure exists. | yes | `AsyncStructureGenerateEvent` |
 | [Generated structure placed in world](world.md#async-structure-spawn)<br>`async-structure-spawn` | Generation finds a structure start at a position. Fires on the next tick, after generation has found it. | yes | `AsyncStructureSpawnEvent` |
 | [Container or mount screen opens](inventory.md#inventory-open)<br>`inventory-open` | A container or mount screen is about to open for a player. For mount screens, block-pos and window-type are empty. | yes | `InventoryOpenEvent` |

@@ -312,15 +312,15 @@
     "fired": true
   },
   "vault-change-state": {
-    "summary": "A player inserts a valid key and the vault is about to start ejecting. Other state changes do not fire it.",
-    "cancel": "The vault stays closed and the key is not used.",
+    "summary": "A vault is about to change state: inactive, active, unlocking or ejecting. The player is set only when a key is inserted, which moves it from active to unlocking.",
+    "cancel": "The vault keeps its state. When a player inserts a key, the key is not used. A change that comes from the timer is tried again later.",
     "bukkit": "VaultChangeStateEvent",
     "fired": true
   },
   "vault-display-item": {
-    "summary": "Meant for a vault changing the item it shows. Vaults do not show a rotating item on the server yet, so it never fires.",
-    "cancel": "Nothing happens, since the server never fires it.",
+    "summary": "A vault is about to change the item it shows. An active vault picks a new one every second.",
+    "cancel": "The vault keeps showing the item it had.",
     "bukkit": "VaultDisplayItemEvent",
-    "fired": false
+    "fired": true
   }
 }
